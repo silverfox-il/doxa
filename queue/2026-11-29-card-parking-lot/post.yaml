@@ -33,10 +33,10 @@ pillar: mind
 approved_hash: sha256:dbedac2e3986d464ae84d07d05738b4310883d27d414ee27f35223b85beb12ec
 approved_by: auto
 approved_at: '2026-11-24T21:25:52+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '18114749720189890'
+permalink: https://www.instagram.com/reel/DgUZGnORuEN/
+published_at: 2026-11-29T08:24:00+0000
 error: null
 story_id: null
 story_error: null
