@@ -118,12 +118,17 @@ the most views and were approved (`2026-11-14-card-who-reacts`,
   (the jab is aimed at the man), no exact ages.
 - Reference week: queue ids from `2026-11-25-card-waiting-for-orders` to
   `2026-12-01-card-dance-floor`.
-- **Owner, 2026-11-30: "להעלות את רמת הבוטות, ללכת עד הסוף".** Every card has at
-  least one hard jab at the reader's mistake ("מזל טוב, ביקשת אותו כמו פקיד בבנק.",
-  "מה אתה, שוטר תנועה?", "גאון."), and no line only explains. Sex stays in street slang
-  and innuendo, masked, never graphic: Instagram stops recommending sexually explicit
-  reels to non followers (the two kiss cards of 11-26 got 22 and 25 views). Reference:
-  `2026-12-02-card-only-an-hour` to `2026-12-08-card-write-yours`.
+- **Owner, 2026-11-30, overrides point 6 above and the brief's "no generalizing about
+  women": "לדבוק ממש בדיבור של הספר ובניסוחים שלו... כולל הבוטות, כולל כל מה שנאמר
+  על נשים, זה הכי מדויק וזה אותנטי". "הספר, טכניקות דייטינג, זה הסגנון האהוב עליי."**
+  - Card lines are the book's own sentences, trimmed at natural breaks, in his words.
+    Do not soften, paraphrase or balance them. Cut only to fit 4 to 6 lines.
+  - Topics: dating technique, sex technique (chapter 07), and what the book says about
+    women (chapters 02, 06, 07, 11). One book section per card.
+  - Still in force: crude words masked (the validator blocks the raw word), no exact
+    ages (drop the line or the number), consent lines from the book stay in, Efi's life
+    story never appears. If `doxa rules` flags a word for review, rephrase that one word.
+  - Reference week: `2026-12-02-card-cheap-seed` to `2026-12-08-card-to-the-sky`.
 
 **Text reel on footage**: the same reel post with `video:` and no `style`.
 - The clip must have **no faces**: a night drive, hands on a wheel, a watch, morning
