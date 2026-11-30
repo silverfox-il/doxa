@@ -118,6 +118,12 @@ the most views and were approved (`2026-11-14-card-who-reacts`,
   (the jab is aimed at the man), no exact ages.
 - Reference week: queue ids from `2026-11-25-card-waiting-for-orders` to
   `2026-12-01-card-dance-floor`.
+- **Owner, 2026-11-30: "להעלות את רמת הבוטות, ללכת עד הסוף".** Every card has at
+  least one hard jab at the reader's mistake ("מזל טוב, ביקשת אותו כמו פקיד בבנק.",
+  "מה אתה, שוטר תנועה?", "גאון."), and no line only explains. Sex stays in street slang
+  and innuendo, masked, never graphic: Instagram stops recommending sexually explicit
+  reels to non followers (the two kiss cards of 11-26 got 22 and 25 views). Reference:
+  `2026-12-02-card-only-an-hour` to `2026-12-08-card-write-yours`.
 
 **Text reel on footage**: the same reel post with `video:` and no `style`.
 - The clip must have **no faces**: a night drive, hands on a wheel, a watch, morning
