@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-11-30-card-just-a-peek` at 2026-11-30 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 2/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -24,7 +24,7 @@
 | 2026-12-01 | `2026-12-01-card-dance-floor` | ✅ | rendered | — | — |
 | 2026-12-01 | `2026-12-01-card-old-photos` | ✅ | rendered | — | — |
 | 2026-11-30 | `2026-11-30-card-just-a-peek` | ✅ | rendered | — | — |
-| 2026-11-30 | `2026-11-30-card-fell-in-love` | ✅ | publishing | — | — |
+| 2026-11-30 | `2026-11-30-card-fell-in-love` | ✅ | published | [link](https://www.instagram.com/reel/DgW95J2sW6r/) | — |
 | 2026-11-29 | `2026-11-29-card-podcast` | ✅ | published | [link](https://www.instagram.com/reel/DgVd1q-BUk2/) | — |
 | 2026-11-29 | `2026-11-29-card-parking-lot` | ✅ | published | [link](https://www.instagram.com/reel/DgUZGnORuEN/) | — |
 | 2026-11-28 | `2026-11-28-card-job-interview` | ✅ | published | [link](https://www.instagram.com/reel/DgS48r0vhhv/) | — |
