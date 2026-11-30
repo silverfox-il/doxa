@@ -1,6 +1,6 @@
 id: 2026-12-06-card-not-about-you
 publish_at: 2026-12-06 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא הייתה קרירה בטלפון? "עשיתי משהו." היא ביטלה? "היא לא רוצה אותי."
@@ -30,9 +30,9 @@ source:
   section: ההורמונים, בלי דוקטורט
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:4dc43aed7f132fe5e2a5eea1e98713695e693aac13c9a781b96b6a8eb0220cbd
+approved_by: auto
+approved_at: '2026-11-30T10:54:18+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

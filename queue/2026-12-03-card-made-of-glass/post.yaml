@@ -1,6 +1,6 @@
 id: 2026-12-03-card-made-of-glass
 publish_at: 2026-12-03 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   הוא משכיב אותה על המיטה כאילו היא אגרטל עתיק.
@@ -30,9 +30,9 @@ source:
   section: 'הטעות השנייה: לגעת בה כאילו היא עשויה מזכוכית'
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:450e6e7bc9a7d6223f3a24cda5ea2f1d0062432a54a83d78302b42516389acd4
+approved_by: auto
+approved_at: '2026-11-30T10:54:18+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

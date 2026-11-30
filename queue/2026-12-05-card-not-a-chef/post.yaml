@@ -1,6 +1,6 @@
 id: 2026-12-05-card-not-a-chef
 publish_at: 2026-12-05 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "תן לי את שלך, אני אכתוב לך." תרגום: אולי כן, כנראה לא.
@@ -30,9 +30,9 @@ source:
   section: כשהיא לא נותנת
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:e51939880c312b5479441553261441ba2be07f536b866a2501a9c20a567f69df
+approved_by: auto
+approved_at: '2026-11-30T10:54:18+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

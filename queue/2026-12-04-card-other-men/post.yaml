@@ -1,6 +1,6 @@
 id: 2026-12-04-card-other-men
 publish_at: 2026-12-04 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אתם יוצאים כמה שבועות, ואתה מגלה שהיא יוצאת עם עוד גברים. והבטן מתהפכת.
@@ -30,9 +30,9 @@ source:
   section: כשהיא רואה עוד גברים
 format: null
 pillar: second-round
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:1bedb2d11a5b5a29a7b03afa78063a68780a50d3c51299610e0e6310fad081cd
+approved_by: auto
+approved_at: '2026-11-30T10:54:18+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2026-12-08-card-the-parliament
 publish_at: 2026-12-08 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   יש לה קבוצת ווטסאפ. אולי שלוש. ואחת מהן נקראת כנראה "הגרושות השמחות".
@@ -30,9 +30,9 @@ source:
   section: 'נורה 27: הפרלמנט שלה'
 format: null
 pillar: second-round
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:839e702afff0fba8a2792f042bf4936b5a23f6f8e418f5a116520af324890822
+approved_by: auto
+approved_at: '2026-11-30T10:54:18+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
