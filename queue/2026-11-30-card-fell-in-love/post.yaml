@@ -32,7 +32,7 @@ pillar: second-round
 approved_hash: sha256:bd23414bb37b468c71044ca59b4ee9a165528239f7e8a6a62b94b395fe1f2f1c
 approved_by: auto
 approved_at: '2026-11-24T21:25:52+02:00'
-status: rendered
+status: publishing
 ig_media_id: null
 permalink: null
 published_at: null
