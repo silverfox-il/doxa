@@ -1,6 +1,6 @@
 id: 2026-12-08-card-write-yours
 publish_at: 2026-12-08 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "תן לי את שלך, אני אכתוב לך."
@@ -30,9 +30,9 @@ source:
   section: כשהיא לא נותנת
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:558741db0925d71975cb311f92232dcdf483c31ce4c3e5db460d208b698ec6a3
+approved_by: auto
+approved_at: '2026-11-30T10:42:08+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

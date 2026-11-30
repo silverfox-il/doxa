@@ -1,6 +1,6 @@
 id: 2026-12-06-card-croissant
 publish_at: 2026-12-06 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "נכון, לגמרי, גם אני חושב ככה." כבר שעה אתה מהנהן כמו כלב על הדשבורד.
@@ -30,9 +30,9 @@ source:
   section: מה כבר יכול לקרות?
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:6c252758aded4bf9008fb427080e44c69db772e0fcd5200ec3ece60a39f0d49b
+approved_by: auto
+approved_at: '2026-11-30T10:42:07+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

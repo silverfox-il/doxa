@@ -1,6 +1,6 @@
 id: 2026-12-02-card-only-an-hour
 publish_at: 2026-12-02 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "רק שתדע, יש לי רק שעה." עוד לפני שהמשקה הגיע.
@@ -30,9 +30,9 @@ source:
   section: '"יש לי רק שעה"'
 format: null
 pillar: second-round
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:5f26d032b6a06e35c0d76bbf045f758d7fb05dd5b9f9c5a53d74ccb54e1f950d
+approved_by: auto
+approved_at: '2026-11-30T10:42:07+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2026-12-07-let-her-miss-you
 publish_at: 2026-12-07 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   עשרים וארבע שעות איתה בשבוע הראשון? מבחינתה אין לך לאן ללכת.
@@ -29,9 +29,9 @@ source:
   section: תן לה להתגעגע
 format: null
 pillar: second-round
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:bf619a53aa1efed5112a52ad150eb99262ae89d03256a8b47cc6d672e9ac83ba
+approved_by: auto
+approved_at: '2026-11-30T10:42:08+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

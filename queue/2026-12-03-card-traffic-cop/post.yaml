@@ -1,6 +1,6 @@
 id: 2026-12-03-card-traffic-cop
 publish_at: 2026-12-03 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא כבר עם המעיל, המפתחות ביד, מנשקת את בעלת השמחה.
@@ -29,9 +29,9 @@ source:
   section: כשהיא כבר בדרך החוצה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:15f2e9fadb14e46d8e232a68a47bbb0adb20c4172fd62e553ccad51cf9d49ee4
+approved_by: auto
+approved_at: '2026-11-30T10:42:07+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

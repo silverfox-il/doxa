@@ -1,6 +1,6 @@
 id: 2026-12-02-card-pass-the-salt
 publish_at: 2026-12-02 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "אפשר את המספר שלך? רק אם נוח לך, אם זה בסדר מבחינתך?"
@@ -30,9 +30,9 @@ source:
   section: המספר שלה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:49d02ea146c7c1be7eab658eeec30ba21057bd4dc3c760d7f41e28f87252ae56
+approved_by: auto
+approved_at: '2026-11-30T10:42:07+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

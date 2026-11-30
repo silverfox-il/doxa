@@ -1,6 +1,6 @@
 id: 2026-12-04-card-pick-you-up
 publish_at: 2026-12-04 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אספת אותה בשמונה. במושב האחורי שקיות, בקבוק ריק וכיסא הבטיחות של הנכד.
@@ -29,9 +29,9 @@ source:
   section: לאסוף אותה, או לא
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:23ff2bfecdbd50af3ae927fdc0fc642fa9c4e55cffb4cedf00c3a6f6cd2a9f87
+approved_by: auto
+approved_at: '2026-11-30T10:42:07+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

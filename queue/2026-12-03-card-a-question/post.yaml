@@ -1,6 +1,6 @@
 id: 2026-12-03-card-a-question
 publish_at: 2026-12-03 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   שמת לה יד על הזרוע, והיא משכה אותה.
@@ -30,9 +30,9 @@ source:
   section: כשהיא נסוגה
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:c93fa4c0e0d180fffb5614b9d7e51bfcd69aafe8ccf260db237bd197c47ba40d
+approved_by: auto
+approved_at: '2026-11-30T10:42:07+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2026-12-08-card-before-you-fall
 publish_at: 2026-12-08 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אחת עשרה בלילה, הערב היה מעולה, ואתה מחכה שהוא ימות לבד.
@@ -30,9 +30,9 @@ source:
   section: איך נפרדים מערב טוב
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:286770b40d05a5d268f78c6b0a6628e67a544fe2483709397159af64df898350
+approved_by: auto
+approved_at: '2026-11-30T10:42:08+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2026-12-04-unpopular-no-kiss
 publish_at: 2026-12-04 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   דעה לא פופולרית: לא חייבים לנשק בסוף דייט ראשון.
@@ -30,9 +30,9 @@ source:
   section: לא לנשק בכוונה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:3e723f69d0753f09c75751633120f33093989c67e20acc3afb595dcde424ae8d
+approved_by: auto
+approved_at: '2026-11-30T10:42:07+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

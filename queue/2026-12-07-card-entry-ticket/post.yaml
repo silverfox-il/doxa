@@ -1,6 +1,6 @@
 id: 2026-12-07-card-entry-ticket
 publish_at: 2026-12-07 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   קיבלת את המספר, ואתה נשאר לידה עוד חצי שעה כאילו אתם כבר זוג.
@@ -30,9 +30,9 @@ source:
   section: אחרי שהמספר אצלך
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:3cde756bf403be4d3d3bb026a40934841619c2f00ea5f58a87563a8ffb7a1577
+approved_by: auto
+approved_at: '2026-11-30T10:42:08+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
