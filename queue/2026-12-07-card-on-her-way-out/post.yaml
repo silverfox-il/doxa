@@ -1,26 +1,43 @@
 id: 2026-12-07-card-on-her-way-out
-publish_at: "2026-12-07 20:00"
+publish_at: 2026-12-07 20:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   היא כבר עם המעיל, מנשקת את בעלת השמחה, עם המפתחות ביד.
 
   זה מפורט בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "היא כבר עם המעיל, מנשקת את בעלת השמחה, עם המפתחות ביד."
-  - "הגישה הישנה אמרה לקפוץ מולה ולהגיד לה לעצור, כאילו אתה שוטר תנועה. תשכח מזה."
-  - "\"את כבר הולכת? חבל, נהניתי לדבר איתך. תני לי את המספר שלך, נמשיך את השיחה על קפה.\""
-  - "לא \"את בטח בפייסבוק, אני אמצא אותך\", לא \"אולי ניפגש בחתונה של הבת של רפי\"."
-  - "אם היא מסרבת לתת מספר, היא לא מבושלת, נקודה."
-  - "אתה אומר \"סבבה, לילה טוב\", ובלב אתה כבר מסמן וי."
+  - היא כבר עם המעיל, מנשקת את בעלת השמחה, עם המפתחות ביד.
+  - הגישה הישנה אמרה לקפוץ מולה ולהגיד לה לעצור, כאילו אתה שוטר תנועה. תשכח מזה.
+  - '"את כבר הולכת? חבל, נהניתי לדבר איתך. תני לי את המספר שלך, נמשיך את השיחה על קפה."'
+  - לא "את בטח בפייסבוק, אני אמצא אותך", לא "אולי ניפגש בחתונה של הבת של רפי".
+  - אם היא מסרבת לתת מספר, היא לא מבושלת, נקודה.
+  - אתה אומר "סבבה, לילה טוב", ובלב אתה כבר מסמן וי.
   music: the_mountain-hip-hop-soul-317779.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 06.md
-  section: "כשהיא כבר בדרך החוצה"
-status: queued
+  section: כשהיא כבר בדרך החוצה
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

@@ -1,26 +1,43 @@
 id: 2026-12-02-card-like-a-clerk
-publish_at: "2026-12-02 20:00"
+publish_at: 2026-12-02 20:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   את המספר שלה מבקשים כמו גבר, לא כמו פקיד.
 
   הכל כתוב בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "את המספר שלה מבקשים כמו גבר, לא כמו פקיד."
-  - "\"בואי נעבור לוואטסאפ, פה זה מסורבל. תשלחי לי את המספר שלך.\""
-  - "לא שאלה, לא \"אם זה בסדר מבחינתך\", לא \"רק אם נוח לך\"."
-  - "הוראה קלילה עם חיוך, כמו שאתה מבקש מחבר להעביר את המלח."
-  - "ועכשיו הכלל, והוא כלל ברזל: בלי מספר, אין פגישה."
-  - "ואתה לא משכנע. אתה אומר \"אין בעיה\", וממשיך בחיים שלך."
+  - את המספר שלה מבקשים כמו גבר, לא כמו פקיד.
+  - '"בואי נעבור לוואטסאפ, פה זה מסורבל. תשלחי לי את המספר שלך."'
+  - לא שאלה, לא "אם זה בסדר מבחינתך", לא "רק אם נוח לך".
+  - הוראה קלילה עם חיוך, כמו שאתה מבקש מחבר להעביר את המלח.
+  - 'ועכשיו הכלל, והוא כלל ברזל: בלי מספר, אין פגישה.'
+  - ואתה לא משכנע. אתה אומר "אין בעיה", וממשיך בחיים שלך.
   music: music-for-videos-rnb-hip-hop-beat-150390.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 02.md
-  section: "המספר שלה"
-status: queued
+  section: המספר שלה
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

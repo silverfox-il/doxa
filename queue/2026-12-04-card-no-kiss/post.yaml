@@ -1,26 +1,43 @@
 id: 2026-12-04-card-no-kiss
-publish_at: "2026-12-04 20:00"
+publish_at: 2026-12-04 20:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   יש מיתוס שנשיקה בסוף פגישה ראשונה היא חובה. היא לא.
 
   זה מפורט בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "יש מיתוס שנשיקה בסוף פגישה ראשונה היא חובה. היא לא."
-  - "בחודש האחרון היא יצאה עם חמישה גברים. כולם ניסו לנשק אותה. חלק שלחו ידיים כבר באמצע."
-  - "ואז מגיע גבר אחד שהיה מצחיק, חם, מלווה אותה לרכב, מחבק, אומר \"היה טוב, נדבר\", והולך."
-  - "\"רגע, למה הוא לא ניסה? כולם מנסים. הוא כנראה רואה עוד נשים. הן יפות ממני?\""
-  - "ותוך שעה, היא כותבת לך."
-  - "אבל אם ויתרת כי פחדת, היא תרגיש את זה. ובהתחלה? תנשק. תתאמן."
+  - יש מיתוס שנשיקה בסוף פגישה ראשונה היא חובה. היא לא.
+  - בחודש האחרון היא יצאה עם חמישה גברים. כולם ניסו לנשק אותה. חלק שלחו ידיים כבר באמצע.
+  - ואז מגיע גבר אחד שהיה מצחיק, חם, מלווה אותה לרכב, מחבק, אומר "היה טוב, נדבר", והולך.
+  - '"רגע, למה הוא לא ניסה? כולם מנסים. הוא כנראה רואה עוד נשים. הן יפות ממני?"'
+  - ותוך שעה, היא כותבת לך.
+  - אבל אם ויתרת כי פחדת, היא תרגיש את זה. ובהתחלה? תנשק. תתאמן.
   music: gr0za-rnb-rnb-type-beat-561707.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 02.md
-  section: "לא לנשק בכוונה"
-status: queued
+  section: לא לנשק בכוונה
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

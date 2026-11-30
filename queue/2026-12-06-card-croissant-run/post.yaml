@@ -1,26 +1,43 @@
 id: 2026-12-06-card-croissant-run
-publish_at: "2026-12-06 20:00"
+publish_at: 2026-12-06 20:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   "נכון, לגמרי, גם אני חושב ככה." מהנהן על כל משפט, העיקר לא להרוס.
 
   איזה משפט פה תפס אותך? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "\"נכון, לגמרי, גם אני חושב ככה.\" מהנהן על כל משפט, העיקר לא להרוס."
-  - "ומה קורה? זה בדיוק מה שהורס. היא משתעממת, והולכת."
-  - "דני: \"את ואני לא הולכים להסתדר. את רצה כדי לשפר זמנים. אני רץ כדי להגיע לקרואסון שאחרי.\""
-  - "שבוע אחרי: \"כבר שלוש פעמים תפסתי אותך מסתכלת עליי כשאני מתמתח. זה לא יעבוד, את מסוכנת.\""
-  - "היא: \"אתה לא נורמלי.\" מה כבר יכול לקרות?"
-  - "זה דורש קצת דמיון וקצת ביצים, לא יותר."
+  - '"נכון, לגמרי, גם אני חושב ככה." מהנהן על כל משפט, העיקר לא להרוס.'
+  - ומה קורה? זה בדיוק מה שהורס. היא משתעממת, והולכת.
+  - 'דני: "את ואני לא הולכים להסתדר. את רצה כדי לשפר זמנים. אני רץ כדי להגיע לקרואסון שאחרי."'
+  - 'שבוע אחרי: "כבר שלוש פעמים תפסתי אותך מסתכלת עליי כשאני מתמתח. זה לא יעבוד, את מסוכנת."'
+  - 'היא: "אתה לא נורמלי." מה כבר יכול לקרות?'
+  - זה דורש קצת דמיון וקצת ביצים, לא יותר.
   music: mondamusic-dark-trap-491674.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 06.md
-  section: "מה כבר יכול לקרות?"
-status: queued
+  section: מה כבר יכול לקרות?
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

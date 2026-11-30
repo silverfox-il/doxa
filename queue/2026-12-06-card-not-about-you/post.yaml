@@ -1,26 +1,43 @@
 id: 2026-12-06-card-not-about-you
-publish_at: "2026-12-06 10:00"
+publish_at: 2026-12-06 10:00
+approved: false
 mode: reel
-pillar: mind
 caption: |-
   היא הייתה קרירה בטלפון? "עשיתי משהו." היא ביטלה? "היא לא רוצה אותי."
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "היא הייתה קרירה בטלפון? \"עשיתי משהו.\" היא ביטלה? \"היא לא רוצה אותי.\""
-  - "גלי חום, שינה גרועה, שינויים במצב הרוח ובחשק, ולפעמים ימים שבהם היא פשוט לא היא."
-  - "ברוב המקרים, זה בכלל לא קשור אליך."
-  - "תפסיק לקחת את מצבי הרוח שלה כאילו הם תעודת ציון עליך."
-  - "לא רודף אחרי הסברים, לא שואל \"מה קרה?\" חמש פעמים, ולא מנסה לתקן."
-  - "היא תחזור לעצמה, ותזכור שהיית הגבר שלא התנדנד איתה."
+  - היא הייתה קרירה בטלפון? "עשיתי משהו." היא ביטלה? "היא לא רוצה אותי."
+  - גלי חום, שינה גרועה, שינויים במצב הרוח ובחשק, ולפעמים ימים שבהם היא פשוט לא היא.
+  - ברוב המקרים, זה בכלל לא קשור אליך.
+  - תפסיק לקחת את מצבי הרוח שלה כאילו הם תעודת ציון עליך.
+  - לא רודף אחרי הסברים, לא שואל "מה קרה?" חמש פעמים, ולא מנסה לתקן.
+  - היא תחזור לעצמה, ותזכור שהיית הגבר שלא התנדנד איתה.
   music: music-for-videos-rnb-hip-hop-beat-150390.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 02.md
-  section: "ההורמונים, בלי דוקטורט"
-status: queued
+  section: ההורמונים, בלי דוקטורט
+format: null
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

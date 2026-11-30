@@ -1,26 +1,43 @@
 id: 2026-12-03-card-nothing-tonight
-publish_at: "2026-12-03 20:00"
+publish_at: 2026-12-03 20:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   "רק שתדע, לא יקרה כלום הלילה."
 
   איזה משפט פה תפס אותך? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "\"רק שתדע, לא יקרה כלום הלילה.\""
-  - "ברוב המקרים זה לא הודעה, זה מבחן. היא לא הייתה אומרת את זה אם הרעיון לא היה עובר לה בראש."
-  - "אז אתה לא מתווכח ולא מתאכזב, אתה משחק את ההפך."
-  - "\"מי אמר שאני מעוניין? אני לא כזה קל.\" \"תרגעי, קודם תזמיני אותי לארוחה של שלוש מנות.\""
-  - "ואם היא אומרת את זה שוב ברצינות, אתה מקבל, ונהנה מהערב כמו שהוא."
-  - "גבר שמכבד \"לא\" בלי למצמץ הוא גבר שמקבל \"כן\" הרבה יותר מהר בפעם הבאה."
+  - '"רק שתדע, לא יקרה כלום הלילה."'
+  - ברוב המקרים זה לא הודעה, זה מבחן. היא לא הייתה אומרת את זה אם הרעיון לא היה עובר לה בראש.
+  - אז אתה לא מתווכח ולא מתאכזב, אתה משחק את ההפך.
+  - '"מי אמר שאני מעוניין? אני לא כזה קל." "תרגעי, קודם תזמיני אותי לארוחה של שלוש מנות."'
+  - ואם היא אומרת את זה שוב ברצינות, אתה מקבל, ונהנה מהערב כמו שהוא.
+  - גבר שמכבד "לא" בלי למצמץ הוא גבר שמקבל "כן" הרבה יותר מהר בפעם הבאה.
   music: vaitsez-dark-dark-beat-620108.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 02.md
-  section: "כשהיא אומרת שלא יקרה כלום הערב"
-status: queued
+  section: כשהיא אומרת שלא יקרה כלום הערב
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

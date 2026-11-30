@@ -1,26 +1,43 @@
 id: 2026-12-05-card-not-a-chef
-publish_at: "2026-12-05 20:00"
+publish_at: 2026-12-05 20:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   "תן לי את שלך, אני אכתוב לך." תרגום: אולי כן, כנראה לא.
 
   הכל כתוב בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "\"תן לי את שלך, אני אכתוב לך.\" תרגום: אולי כן, כנראה לא."
-  - "ועכשיו הכדור אצלה, ואתה יושב ומחכה, בדיוק ההפך מהמקום שבו פרס אמור להיות."
-  - "\"ככה זה לא עובד אצלי. אם את רוצה, תרשמי את שלך.\""
-  - "\"חפש אותי באינסטגרם\"? \"מספר, או שנתראה במקרה בפעם הבאה.\""
-  - "לא מתווכח, לא משכנע, לא מסביר למה אתה בסדר. חוזר לחברים, לרחבה, לבר."
-  - "היא לא מבושלת, ואתה לא שף שמחכה ליד התנור."
+  - '"תן לי את שלך, אני אכתוב לך." תרגום: אולי כן, כנראה לא.'
+  - ועכשיו הכדור אצלה, ואתה יושב ומחכה, בדיוק ההפך מהמקום שבו פרס אמור להיות.
+  - '"ככה זה לא עובד אצלי. אם את רוצה, תרשמי את שלך."'
+  - '"חפש אותי באינסטגרם"? "מספר, או שנתראה במקרה בפעם הבאה."'
+  - לא מתווכח, לא משכנע, לא מסביר למה אתה בסדר. חוזר לחברים, לרחבה, לבר.
+  - היא לא מבושלת, ואתה לא שף שמחכה ליד התנור.
   music: keyframe_audio-seductive-chill-hip-hop-instrumental-hear-me-134134.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 06.md
-  section: "כשהיא לא נותנת"
-status: queued
+  section: כשהיא לא נותנת
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
