@@ -139,6 +139,16 @@ the most views and were approved (`2026-11-14-card-who-reacts`,
     ages (drop the line or the number), consent lines from the book stay in, Efi's life
     story never appears. If `doxa rules` flags a word for review, rephrase that one word.
   - Reference week: `2026-12-02-card-cheap-seed` to `2026-12-08-card-to-the-sky`.
+- **Owner, 2026-12-01: "יותר בוטה, יותר חריף, יותר שנון, יותר Sקסי".** The two
+  newest reels near 200 views were both chapter 07 (`2026-11-25-card-waiting-for-orders`
+  202, `2026-11-28-card-guilty-dog` 198).
+  - At least half the cards each week come from chapter 07: pace, teasing, dirty talk,
+    hair, leading in bed, the second round. Pick the section's sharpest scene and quips
+    ("חבל של מכסחת דשא", "פטיש אוויר"), not its explaining sentences.
+  - Prefer lines with a quoted thing he says to her, and end on the book's verdict.
+  - Never put two posts on the same move in one week.
+  - Reference cards: `2026-12-04-card-the-pace`, `2026-12-06-card-dirty-and-soft`,
+    `2026-12-08-card-the-hair`.
 
 **Text reel on footage**: the same reel post with `video:` and no `style`.
 - The clip must have **no faces**: a night drive, hands on a wheel, a watch, morning
