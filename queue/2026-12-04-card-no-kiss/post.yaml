@@ -1,6 +1,6 @@
 id: 2026-12-04-card-no-kiss
 publish_at: 2026-12-04 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   יש מיתוס שנשיקה בסוף פגישה ראשונה היא חובה. היא לא.
@@ -30,9 +30,9 @@ source:
   section: לא לנשק בכוונה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:fd92ff6257d5a1ce9380f3bb57668d58372d26ea5fadd24f11cf1b27680ef76a
+approved_by: auto
+approved_at: '2026-12-01T15:29:56+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2026-12-08-card-to-the-sky
 publish_at: 2026-12-08 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   גבר חזק, סילבר פוקס אמיתי, טוחן אותה כל כך טוב שהיא גומרת כמה פעמים.
@@ -30,9 +30,9 @@ source:
   section: 'העיקרון: טוחנים אותה עד השמיים'
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:a0116a9d6b0adf8466c58ea39c0bce34b4626d2a69091638461ea9abd783af86
+approved_by: auto
+approved_at: '2026-12-01T15:29:56+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

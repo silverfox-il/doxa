@@ -1,6 +1,6 @@
 id: 2026-12-06-four-faces
 publish_at: 2026-12-06 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   ארבעה פרצופים של גבר במיטה.
@@ -78,9 +78,9 @@ source:
   section: ארבעה פרצופים של גבר במיטה
 format: bold
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:3fc73a927cb784934bb68d75d74029572e1067d51a363dbd401baa22013722c4
+approved_by: auto
+approved_at: '2026-12-01T15:29:56+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

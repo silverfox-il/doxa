@@ -1,6 +1,6 @@
 id: 2026-12-07-card-on-her-way-out
 publish_at: 2026-12-07 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא כבר עם המעיל, מנשקת את בעלת השמחה, עם המפתחות ביד.
@@ -30,9 +30,9 @@ source:
   section: כשהיא כבר בדרך החוצה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:dbaac7362ba93031111317e4b4ea8af8fb5aaaa56bd8cafc9e3665c733a7cedb
+approved_by: auto
+approved_at: '2026-12-01T15:29:56+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
