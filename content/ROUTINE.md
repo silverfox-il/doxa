@@ -44,6 +44,16 @@ git config user.email 333442913+silverfox-il@users.noreply.github.com
      id `YYYY-MM-DD-<slug>`
 4. Schedule: a card reel at `10:00` and a reel at `20:00` every day. Never more
    than 2 a day. No carousels unless the owner asks for one.
+5. **Owner, 2026-12-01, overrides points 3 and 4: "חסרים לי הווידאו ברקע, הקרוסלות...
+   תן יותר חיים לעמוד".** From D1 on, every week has 17 posts:
+   - 7 card reels at `10:00`.
+   - 7 text reels on a background clip at `20:00` (`video:`, no `style`, 6 lines,
+     `per_line 2.0`, `hold 4.2`). Same book wording as the cards. One clip per post,
+     never reused.
+   - 3 carousels (`mode: render`, `format: bold`, 8 to 9 slides) at `15:00` on 3
+     days, each one book section that is already a list or steps (for example "חמש
+     דרכים לעבור כל מבחן"). Titles and bodies are the book's sentences, trimmed.
+   Reference week: `2026-12-03` to `2026-12-08`.
 
 Stories: the daily 12 to 15 frame sequence in the brief needs stickers, other
 creators' reels and real proof, which the API cannot post. Do not queue it. The

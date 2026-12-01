@@ -18,11 +18,11 @@ reel:
   - אישה שעברה עשרים שנה עם בעל שלא טרח, ופוגשת גבר שטוחן אותה ככה, הולכת לספר לחברה הכי טובה שלה.
   - ובמדינה קטנה, בגיל שלנו, שם טוב עובר מהר.
   music: soulprodmusic-smoke-143172.mp3
-  per_line: 1.0
-  hold: 8.0
+  per_line: 2.0
+  hold: 4.2
   stories: null
-  style: card
-  video: null
+  style: null
+  video: man-bedroom-night.mp4
   prebuilt: null
   share_story: null
 source:

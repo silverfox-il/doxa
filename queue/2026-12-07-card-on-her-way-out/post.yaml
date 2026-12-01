@@ -18,11 +18,11 @@ reel:
   - אם היא מסרבת לתת מספר, היא לא מבושלת, נקודה.
   - אתה אומר "סבבה, לילה טוב", ובלב אתה כבר מסמן וי.
   music: the_mountain-hip-hop-soul-317779.mp3
-  per_line: 1.0
-  hold: 8.0
+  per_line: 2.0
+  hold: 4.2
   stories: null
-  style: card
-  video: null
+  style: null
+  video: bar-woman-counter.mp4
   prebuilt: null
   share_story: null
 source:

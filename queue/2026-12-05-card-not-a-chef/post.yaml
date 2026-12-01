@@ -18,11 +18,11 @@ reel:
   - לא מתווכח, לא משכנע, לא מסביר למה אתה בסדר. חוזר לחברים, לרחבה, לבר.
   - היא לא מבושלת, ואתה לא שף שמחכה ליד התנור.
   music: keyframe_audio-seductive-chill-hip-hop-instrumental-hear-me-134134.mp3
-  per_line: 1.0
-  hold: 8.0
+  per_line: 2.0
+  hold: 4.2
   stories: null
-  style: card
-  video: null
+  style: null
+  video: man45-bar-whiskey-phone.mp4
   prebuilt: null
   share_story: null
 source:

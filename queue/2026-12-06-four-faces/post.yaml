@@ -1,0 +1,52 @@
+id: 2026-12-06-four-faces
+publish_at: "2026-12-06 15:00"
+mode: render
+format: bold
+pillar: status
+caption: |-
+  ארבעה פרצופים של גבר במיטה.
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides:
+- kicker: ""
+  title: "ארבעה פרצופים של גבר במיטה."
+  body: "כלים בארגז, לא תווית שאתה מדביק על המצח."
+  layout: bottom
+- kicker: "1"
+  title: "החיה."
+  body: "הגבר הרעב. לא מתנצל על זה שהוא רוצה אותה, לוקח את ההובלה, מדבר גס."
+  layout: bottom
+- kicker: ""
+  title: "הרבה נשים מפנטזות על הגבר הזה."
+  body: "בדיוק כי הוא ההפך של מה שהיה להן בבית. אבל הרעב שלו מכוון להנאה שלה, לא נגדה."
+  layout: bottom
+- kicker: ""
+  title: "החספוס בא רק אחרי שהיא הזמינה אותו."
+  body: "עם המילה שסגרתם, ועם עין פקוחה לכל סימן."
+  layout: bottom
+- kicker: "2"
+  title: "המאהב."
+  body: "עוד לפני שמישהו מוריד משהו, הוא כבר מדליק אותה. בנגיעה בגב התחתון בזמן שהם עומדים במטבח."
+  layout: bottom
+- kicker: "3"
+  title: "השקט."
+  body: "הוא לא ממהר, לא חושב על מחר ולא על האקסית. שולט בקצב שלו ובגמירה שלו, ונותן לה לגמור שוב ושוב."
+  layout: bottom
+- kicker: ""
+  title: "בגיל שלנו, דווקא הסגנון הזה נגיש יותר מאי פעם."
+  body: "כי אתה כבר יודע להאט."
+  layout: bottom
+- kicker: "4"
+  title: "המשתנה."
+  body: "הוא לא אף אחד מהשלושה, הוא כל השלושה."
+  layout: bottom
+- kicker: ""
+  title: "והיא אף פעם לא יודעת מי מהם יגיע הערב."
+  body: ""
+  layout: bottom
+source:
+  file: 07.md
+  section: "ארבעה פרצופים של גבר במיטה"
+status: queued

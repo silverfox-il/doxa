@@ -18,11 +18,11 @@ reel:
   - ואם היא אומרת את זה שוב ברצינות, אתה מקבל, ונהנה מהערב כמו שהוא.
   - גבר שמכבד "לא" בלי למצמץ הוא גבר שמקבל "כן" הרבה יותר מהר בפעם הבאה.
   music: vaitsez-dark-dark-beat-620108.mp3
-  per_line: 1.0
-  hold: 8.0
+  per_line: 2.0
+  hold: 4.2
   stories: null
-  style: card
-  video: null
+  style: null
+  video: couple-dinner-home.mp4
   prebuilt: null
   share_story: null
 source:
