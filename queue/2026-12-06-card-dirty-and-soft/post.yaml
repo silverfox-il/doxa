@@ -1,26 +1,43 @@
 id: 2026-12-06-card-dirty-and-soft
-publish_at: "2026-12-06 10:00"
+publish_at: 2026-12-06 10:00
+approved: false
 mode: reel
-pillar: mind
 caption: |-
   רגע אחד אתה אומר לה משהו חם ורך, ברגע הבא משהו גס ורעב.
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "רגע אחד אתה אומר לה משהו חם ורך, ברגע הבא משהו גס ורעב."
-  - "במיטה, כשהיא בשיא, אף אחד לא מחפש היגיון."
-  - "\"את כל היום חשבת על זה, נכון? אל תשקרי לי.\""
-  - "\"את כל כך יפה שאני לא יודע מאיפה להתחיל. אבל אני יודע איפה אני הולך לגמור.\""
-  - "אפשר להיות גס בלי להשפיל. \"אני הולך לZיין אותך עד הבוקר\" עובד."
-  - "ו\"לא\" אמיתי הוא לא חלק מהמשחק. אף פעם."
+  - רגע אחד אתה אומר לה משהו חם ורך, ברגע הבא משהו גס ורעב.
+  - במיטה, כשהיא בשיא, אף אחד לא מחפש היגיון.
+  - '"את כל היום חשבת על זה, נכון? אל תשקרי לי."'
+  - '"את כל כך יפה שאני לא יודע מאיפה להתחיל. אבל אני יודע איפה אני הולך לגמור."'
+  - אפשר להיות גס בלי להשפיל. "אני הולך לZיין אותך עד הבוקר" עובד.
+  - ו"לא" אמיתי הוא לא חלק מהמשחק. אף פעם.
   music: music-for-videos-rnb-hip-hop-beat-150390.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 07.md
-  section: "לערבב את הגס עם הרך"
-status: queued
+  section: לערבב את הגס עם הרך
+format: null
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
