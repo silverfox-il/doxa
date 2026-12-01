@@ -1,6 +1,6 @@
 id: 2026-12-04-card-the-pace
 publish_at: 2026-12-04 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא מושכת אותך, ואתה מחייך ואומר "עוד לא".
@@ -30,9 +30,9 @@ source:
   section: הקצב שייך לך
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:6e3cc57e5051a8c5827e45e89d0d00cc1dc621d0859e8563ca1743f0cb2da012
+approved_by: auto
+approved_at: '2026-12-01T15:34:59+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
