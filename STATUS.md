@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-02-card-cheap-seed` at 2026-12-02 10:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 1/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -24,7 +24,7 @@
 | 2026-12-03 | `2026-12-03-card-made-of-glass` | ✅ | rendered | — | — |
 | 2026-12-02 | `2026-12-02-card-like-a-clerk` | ✅ | rendered | — | — |
 | 2026-12-02 | `2026-12-02-card-cheap-seed` | ✅ | rendered | — | — |
-| 2026-12-01 | `2026-12-01-card-dance-floor` | ✅ | publishing | — | — |
+| 2026-12-01 | `2026-12-01-card-dance-floor` | ✅ | published | [link](https://www.instagram.com/reel/DgaoDqhMoxi/) | — |
 | 2026-12-01 | `2026-12-01-card-old-photos` | ✅ | published | [link](https://www.instagram.com/reel/DgZi4yNpjcz/) | — |
 | 2026-11-30 | `2026-11-30-card-just-a-peek` | ✅ | published | [link](https://www.instagram.com/reel/DgYCjchNGuF/) | — |
 | 2026-11-30 | `2026-11-30-card-fell-in-love` | ✅ | published | [link](https://www.instagram.com/reel/DgW95J2sW6r/) | — |

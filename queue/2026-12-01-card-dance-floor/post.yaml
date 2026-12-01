@@ -33,10 +33,10 @@ pillar: dating
 approved_hash: sha256:0c38d8bd8284bc03fa7cfa5ee1a77b9b73336fb3f292e5ae720f6c3b7940ad2c
 approved_by: auto
 approved_at: '2026-11-24T21:25:52+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '18087098810343881'
+permalink: https://www.instagram.com/reel/DgaoDqhMoxi/
+published_at: 2026-12-01T18:30:07+0000
 error: null
 story_id: null
 story_error: null
