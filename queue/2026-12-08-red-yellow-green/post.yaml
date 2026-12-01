@@ -1,8 +1,7 @@
 id: 2026-12-08-red-yellow-green
-publish_at: "2026-12-08 15:00"
+publish_at: 2026-12-08 15:00
+approved: false
 mode: render
-format: bold
-pillar: mind
 caption: |-
   אדום, צהוב, ירוק.
 
@@ -10,39 +9,76 @@ caption: |-
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
-- kicker: ""
-  title: "אדום, צהוב, ירוק."
-  body: "שלושה צבעים שיחסכו לך גם אכזבות וגם צרות."
+- background: null
+  kicker: ''
+  title: אדום, צהוב, ירוק.
+  accent: ''
+  body: שלושה צבעים שיחסכו לך גם אכזבות וגם צרות.
   layout: bottom
-- kicker: "ירוק"
-  title: "היא רוצה, והיא מראה לך את זה בבירור."
-  body: "מנשקת אותך בחזרה, מושכת אותך אליה, פותחת לך כפתורים, אומרת \"אל תפסיק\"."
+  items: []
+- background: null
+  kicker: ירוק
+  title: היא רוצה, והיא מראה לך את זה בבירור.
+  accent: ''
+  body: מנשקת אותך בחזרה, מושכת אותך אליה, פותחת לך כפתורים, אומרת "אל תפסיק".
   layout: bottom
-- kicker: ""
-  title: "היא לא תגיד לך \"בבקשה תוריד לי את החולצה\"."
-  body: "היא אומרת את זה בגוף, בידיים, בנשימה. גבר שלא רואה את ה\"כן\" שבגוף שלה, לא מסתכל."
+  items: []
+- background: null
+  kicker: ''
+  title: היא לא תגיד לך "בבקשה תוריד לי את החולצה".
+  accent: ''
+  body: היא אומרת את זה בגוף, בידיים, בנשימה. גבר שלא רואה את ה"כן" שבגוף שלה, לא מסתכל.
   layout: bottom
-- kicker: "צהוב"
-  title: "היא התקררה קצת. אמרה \"רגע\", בלי להתרחק."
-  body: "רוב הגברים ממשיכים כאילו לא שמו לב, או נבהלים, קמים ומתנצלים. שתי הטעויות הורסות."
+  items: []
+- background: null
+  kicker: צהוב
+  title: היא התקררה קצת. אמרה "רגע", בלי להתרחק.
+  accent: ''
+  body: רוב הגברים ממשיכים כאילו לא שמו לב, או נבהלים, קמים ומתנצלים. שתי הטעויות הורסות.
   layout: bottom
-- kicker: ""
-  title: "אתה מאט."
-  body: "מוריד הילוך, חוזר לנשיקה, ובקול נמוך, עם חיוך: \"הכל טוב?\""
+  items: []
+- background: null
+  kicker: ''
+  title: אתה מאט.
+  accent: ''
+  body: 'מוריד הילוך, חוזר לנשיקה, ובקול נמוך, עם חיוך: "הכל טוב?"'
   layout: bottom
-- kicker: ""
-  title: "גבר שיכול לעצור באמצע, בשיא, ולשאול בשקט,"
-  body: "מראה לה שליטה עצמית. ושליטה עצמית Sקסית כמו שום דבר אחר."
+  items: []
+- background: null
+  kicker: ''
+  title: גבר שיכול לעצור באמצע, בשיא, ולשאול בשקט,
+  accent: ''
+  body: מראה לה שליטה עצמית. ושליטה עצמית Sקסית כמו שום דבר אחר.
   layout: bottom
-- kicker: "אדום"
-  title: "\"לא\", \"די\", \"עצור\". היא דוחפת אותך."
-  body: "או שהיא קופאת ומפסיקה להגיב. שקט וקיפאון הם לא צהוב, הם אדום."
+  items: []
+- background: null
+  kicker: אדום
+  title: '"לא", "די", "עצור". היא דוחפת אותך.'
+  accent: ''
+  body: או שהיא קופאת ומפסיקה להגיב. שקט וקיפאון הם לא צהוב, הם אדום.
   layout: bottom
-- kicker: ""
-  title: "ובאדום, אתה עוצר."
-  body: "לגמרי, מיד, ובלי ויכוח."
+  items: []
+- background: null
+  kicker: ''
+  title: ובאדום, אתה עוצר.
+  accent: ''
+  body: לגמרי, מיד, ובלי ויכוח.
   layout: bottom
+  items: []
+reel: null
 source:
   file: 02.md
-  section: "אדום, צהוב, ירוק"
-status: queued
+  section: אדום, צהוב, ירוק
+format: bold
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

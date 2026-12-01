@@ -1,8 +1,7 @@
 id: 2026-12-06-four-faces
-publish_at: "2026-12-06 15:00"
+publish_at: 2026-12-06 15:00
+approved: false
 mode: render
-format: bold
-pillar: status
 caption: |-
   ארבעה פרצופים של גבר במיטה.
 
@@ -10,43 +9,83 @@ caption: |-
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
-- kicker: ""
-  title: "ארבעה פרצופים של גבר במיטה."
-  body: "כלים בארגז, לא תווית שאתה מדביק על המצח."
+- background: null
+  kicker: ''
+  title: ארבעה פרצופים של גבר במיטה.
+  accent: ''
+  body: כלים בארגז, לא תווית שאתה מדביק על המצח.
   layout: bottom
-- kicker: "1"
-  title: "החיה."
-  body: "הגבר הרעב. לא מתנצל על זה שהוא רוצה אותה, לוקח את ההובלה, מדבר גס."
+  items: []
+- background: null
+  kicker: '1'
+  title: החיה.
+  accent: ''
+  body: הגבר הרעב. לא מתנצל על זה שהוא רוצה אותה, לוקח את ההובלה, מדבר גס.
   layout: bottom
-- kicker: ""
-  title: "הרבה נשים מפנטזות על הגבר הזה."
-  body: "בדיוק כי הוא ההפך של מה שהיה להן בבית. אבל הרעב שלו מכוון להנאה שלה, לא נגדה."
+  items: []
+- background: null
+  kicker: ''
+  title: הרבה נשים מפנטזות על הגבר הזה.
+  accent: ''
+  body: בדיוק כי הוא ההפך של מה שהיה להן בבית. אבל הרעב שלו מכוון להנאה שלה, לא נגדה.
   layout: bottom
-- kicker: ""
-  title: "החספוס בא רק אחרי שהיא הזמינה אותו."
-  body: "עם המילה שסגרתם, ועם עין פקוחה לכל סימן."
+  items: []
+- background: null
+  kicker: ''
+  title: החספוס בא רק אחרי שהיא הזמינה אותו.
+  accent: ''
+  body: עם המילה שסגרתם, ועם עין פקוחה לכל סימן.
   layout: bottom
-- kicker: "2"
-  title: "המאהב."
-  body: "עוד לפני שמישהו מוריד משהו, הוא כבר מדליק אותה. בנגיעה בגב התחתון בזמן שהם עומדים במטבח."
+  items: []
+- background: null
+  kicker: '2'
+  title: המאהב.
+  accent: ''
+  body: עוד לפני שמישהו מוריד משהו, הוא כבר מדליק אותה. בנגיעה בגב התחתון בזמן שהם עומדים במטבח.
   layout: bottom
-- kicker: "3"
-  title: "השקט."
-  body: "הוא לא ממהר, לא חושב על מחר ולא על האקסית. שולט בקצב שלו ובגמירה שלו, ונותן לה לגמור שוב ושוב."
+  items: []
+- background: null
+  kicker: '3'
+  title: השקט.
+  accent: ''
+  body: הוא לא ממהר, לא חושב על מחר ולא על האקסית. שולט בקצב שלו ובגמירה שלו, ונותן לה לגמור שוב ושוב.
   layout: bottom
-- kicker: ""
-  title: "בגיל שלנו, דווקא הסגנון הזה נגיש יותר מאי פעם."
-  body: "כי אתה כבר יודע להאט."
+  items: []
+- background: null
+  kicker: ''
+  title: בגיל שלנו, דווקא הסגנון הזה נגיש יותר מאי פעם.
+  accent: ''
+  body: כי אתה כבר יודע להאט.
   layout: bottom
-- kicker: "4"
-  title: "המשתנה."
-  body: "הוא לא אף אחד מהשלושה, הוא כל השלושה."
+  items: []
+- background: null
+  kicker: '4'
+  title: המשתנה.
+  accent: ''
+  body: הוא לא אף אחד מהשלושה, הוא כל השלושה.
   layout: bottom
-- kicker: ""
-  title: "והיא אף פעם לא יודעת מי מהם יגיע הערב."
-  body: ""
+  items: []
+- background: null
+  kicker: ''
+  title: והיא אף פעם לא יודעת מי מהם יגיע הערב.
+  accent: ''
+  body: ''
   layout: bottom
+  items: []
+reel: null
 source:
   file: 07.md
-  section: "ארבעה פרצופים של גבר במיטה"
-status: queued
+  section: ארבעה פרצופים של גבר במיטה
+format: bold
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

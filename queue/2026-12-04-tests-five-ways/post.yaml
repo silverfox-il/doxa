@@ -1,8 +1,7 @@
 id: 2026-12-04-tests-five-ways
-publish_at: "2026-12-04 15:00"
+publish_at: 2026-12-04 15:00
+approved: false
 mode: render
-format: bold
-pillar: mind
 caption: |-
   "וואו, אתה נוהג כמו פנסיונר."
 
@@ -10,39 +9,76 @@ caption: |-
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
-- kicker: ""
-  title: "\"וואו, אתה נוהג כמו פנסיונר.\""
-  body: "חמש דרכים לעבור כל מבחן שלה."
+- background: null
+  kicker: ''
+  title: '"וואו, אתה נוהג כמו פנסיונר."'
+  accent: ''
+  body: חמש דרכים לעבור כל מבחן שלה.
   layout: bottom
-- kicker: ""
-  title: "אתה לא נכנס לפריים שלה."
-  body: "אתה מושך אותה לשלך."
+  items: []
+- background: null
+  kicker: ''
+  title: אתה לא נכנס לפריים שלה.
+  accent: ''
+  body: אתה מושך אותה לשלך.
   layout: bottom
-- kicker: "1"
-  title: "להתעלם."
-  body: "אתה ממשיך לספר את הסיפור שהתחלת על הטיול שלך לגליל, ולא מתייחס בכלל. מה שאמרת לא הזיז לי מספיק כדי שאגיב עליו."
+  items: []
+- background: null
+  kicker: '1'
+  title: להתעלם.
+  accent: ''
+  body: אתה ממשיך לספר את הסיפור שהתחלת על הטיול שלך לגליל, ולא מתייחס בכלל. מה שאמרת לא הזיז לי מספיק כדי שאגיב עליו.
   layout: bottom
-- kicker: "2"
-  title: "להסכים ולהגזים."
-  body: "\"נכון, ועוד מעט אני עוצר לאכול ארוחת צהריים בארבע, ואחר כך נוחרים בכורסה עד החדשות.\""
+  items: []
+- background: null
+  kicker: '2'
+  title: להסכים ולהגזים.
+  accent: ''
+  body: '"נכון, ועוד מעט אני עוצר לאכול ארוחת צהריים בארבע, ואחר כך נוחרים בכורסה עד החדשות."'
   layout: bottom
-- kicker: "3"
-  title: "להסכים, להגזים ולהחזיר."
-  body: "\"עברתי טסט רק בפעם השביעית. אז איך את מרגישה עכשיו, לשבת ליד גבר מסוכן כזה? לחוצה?\""
+  items: []
+- background: null
+  kicker: '3'
+  title: להסכים, להגזים ולהחזיר.
+  accent: ''
+  body: '"עברתי טסט רק בפעם השביעית. אז איך את מרגישה עכשיו, לשבת ליד גבר מסוכן כזה? לחוצה?"'
   layout: bottom
-- kicker: "4"
-  title: "לפרש אחרת."
-  body: "\"איזו חולצה משונה יש לך.\" \"רגע, את בוחנת לי את הגוף? העיניים שלי פה למעלה, תתרכזי.\""
+  items: []
+- background: null
+  kicker: '4'
+  title: לפרש אחרת.
+  accent: ''
+  body: '"איזו חולצה משונה יש לך." "רגע, את בוחנת לי את הגוף? העיניים שלי פה למעלה, תתרכזי."'
   layout: bottom
-- kicker: "5"
-  title: "להעמיד גבול."
-  body: "זלזול, איחור של שעה, יחס מבזה. שם המבחן האמיתי הוא אם תשתוק."
+  items: []
+- background: null
+  kicker: '5'
+  title: להעמיד גבול.
+  accent: ''
+  body: זלזול, איחור של שעה, יחס מבזה. שם המבחן האמיתי הוא אם תשתוק.
   layout: bottom
-- kicker: ""
-  title: "\"זה לא בסדר, ואני לא עובד ככה.\""
-  body: "ואם היא ממשיכה, אתה הולך."
+  items: []
+- background: null
+  kicker: ''
+  title: '"זה לא בסדר, ואני לא עובד ככה."'
+  accent: ''
+  body: ואם היא ממשיכה, אתה הולך.
   layout: bottom
+  items: []
+reel: null
 source:
   file: 02.md
-  section: "חמש דרכים לעבור כל מבחן"
-status: queued
+  section: חמש דרכים לעבור כל מבחן
+format: bold
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
