@@ -1,6 +1,6 @@
 id: 2026-12-12-out-of-the-shower
 publish_at: 2026-12-12 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא סיפרה שהיא יוצאת מהמקלחת?
@@ -30,9 +30,9 @@ source:
   section: להעלות את החום
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:5e31f4abf510ce42698bb68fdca05fc803188a36f50855ebde6d17f42887be40
+approved_by: auto
+approved_at: '2026-12-03T09:21:31+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

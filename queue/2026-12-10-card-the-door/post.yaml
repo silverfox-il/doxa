@@ -1,6 +1,6 @@
 id: 2026-12-10-card-the-door
 publish_at: 2026-12-10 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אתה לא מבקש ממנה לזוז, אתה מזיז אותה.
@@ -30,9 +30,9 @@ source:
   section: להזיז אותה בידיים
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:77e9bbf0e8672b100e68e88c1d88ff23a91778a17cf2b289338a196011377e90
+approved_by: auto
+approved_at: '2026-12-03T09:21:30+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

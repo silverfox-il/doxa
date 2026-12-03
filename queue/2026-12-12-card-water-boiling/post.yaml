@@ -1,6 +1,6 @@
 id: 2026-12-12-card-water-boiling
 publish_at: 2026-12-12 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אתם במטבח, אתה מצמיד אותה בעדינות לדלפק ומנשק אותה.
@@ -29,9 +29,9 @@ source:
   section: איך זה נראה בפועל
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:23c18020895f671a4eb6764e396395dc2be5340352785dcd7b7c126421b28c0a
+approved_by: auto
+approved_at: '2026-12-03T09:21:31+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

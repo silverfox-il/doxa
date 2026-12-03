@@ -1,6 +1,6 @@
 id: 2026-12-13-card-the-look
 publish_at: 2026-12-13 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   רוב הגברים לא זוכרים מתי בפעם האחרונה הם הסתכלו לאשתם בעיניים באמצע Sקס.
@@ -30,9 +30,9 @@ source:
   section: המבט
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:42b6049b81304c4391ffa0b98a2b318df12fdf8c9619ed437eeba9238b81eef4
+approved_by: auto
+approved_at: '2026-12-03T09:21:31+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

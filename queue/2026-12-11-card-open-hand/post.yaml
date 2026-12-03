@@ -1,6 +1,6 @@
 id: 2026-12-11-card-open-hand
 publish_at: 2026-12-11 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   ההפלקה היא הכלי הקלאסי, והיא גם הכי קלה להבנה, כי יש לה מקום אחד ברור: הישבן.
@@ -30,9 +30,9 @@ source:
   section: הפלקות, על הישבן ורק עליו
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:a42f89280cb1e50ca7d4aa9d6b1dd40196907027a118a3c8924709a95e815f10
+approved_by: auto
+approved_at: '2026-12-03T09:21:30+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

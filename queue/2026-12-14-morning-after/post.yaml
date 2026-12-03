@@ -1,6 +1,6 @@
 id: 2026-12-14-morning-after
 publish_at: 2026-12-14 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אם היא נשארת, אתה קם ראשון, ומכין קפה.
@@ -30,9 +30,9 @@ source:
   section: הבוקר שאחרי
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:7aeaa147600f80ff2c28d9302682275eb0df69e36db0bbe8eff705c79227101a
+approved_by: auto
+approved_at: '2026-12-03T09:21:31+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

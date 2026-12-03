@@ -1,6 +1,6 @@
 id: 2026-12-09-card-tomorrow-im-yours
 publish_at: 2026-12-09 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "לא הערב, אני גמור. מחר אני שלך."
@@ -29,9 +29,9 @@ source:
   section: 'הטעות הרביעית: לא להגיד לה אף פעם לא'
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:6132d1baa48dd67676cb99ec846b3c554d847087002954819873064b5c0dff29
+approved_by: auto
+approved_at: '2026-12-03T09:21:30+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

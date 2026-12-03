@@ -1,6 +1,6 @@
 id: 2026-12-14-card-thumbs-up
 publish_at: 2026-12-14 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אם היא כתבה לך משהו אישי ואתה עונה באגודל, היא מבינה שאתה לא ממש מעוניין.
@@ -29,9 +29,9 @@ source:
   section: השפה של הדור שלנו
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:18a0b4842e28241159dae7d323a01b8a8116ec0cedc5abe8177b791ff34770ab
+approved_by: auto
+approved_at: '2026-12-03T09:21:31+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

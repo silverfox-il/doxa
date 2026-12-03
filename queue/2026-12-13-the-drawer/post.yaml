@@ -1,6 +1,6 @@
 id: 2026-12-13-the-drawer
 publish_at: 2026-12-13 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   מילה אחת, קצרה, על קונדום.
@@ -30,9 +30,9 @@ source:
   section: קונדום, בלי נאומים
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:50b27ad42e876ee4609c959f4b8e6e7fc69e0e084d38ef7b66bbfce57f016ee3
+approved_by: auto
+approved_at: '2026-12-03T09:21:31+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

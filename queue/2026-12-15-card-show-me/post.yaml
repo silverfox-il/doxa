@@ -1,6 +1,6 @@
 id: 2026-12-15-card-show-me
 publish_at: 2026-12-15 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "את לא יכולה להסתיר ממני כמה טוב לך."
@@ -30,9 +30,9 @@ source:
   section: מה אומרים באמצע
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:da93dc33aa53937a913abc17ee80bd1a0c79a01b816c65978c9eb0ff0bb274f2
+approved_by: auto
+approved_at: '2026-12-03T09:21:31+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

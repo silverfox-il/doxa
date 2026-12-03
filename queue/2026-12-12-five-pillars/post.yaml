@@ -1,6 +1,6 @@
 id: 2026-12-12-five-pillars
 publish_at: 2026-12-12 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   Sקס טוב של גבר בוגר עומד על חמישה עמודים.
@@ -78,9 +78,9 @@ source:
   section: חמישה עמודים שהלילה שלך עומד עליהם
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:0499bb5387c0f28dd2c60935afe806e19af3d13e8fa8491463bb31ce7aab0717
+approved_by: auto
+approved_at: '2026-12-03T09:21:31+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

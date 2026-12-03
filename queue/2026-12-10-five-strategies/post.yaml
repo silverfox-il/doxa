@@ -1,6 +1,6 @@
 id: 2026-12-10-five-strategies
 publish_at: 2026-12-10 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   לא כל פגישה צריכה להיראות אותו דבר.
@@ -78,9 +78,9 @@ source:
   section: חמש אסטרטגיות לפגישה
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:833df3145e442006c8b7ffdd4ad4bfd3857452f78ff711df6e322ea51b30ffa7
+approved_by: auto
+approved_at: '2026-12-03T09:21:30+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

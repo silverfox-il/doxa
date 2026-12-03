@@ -1,6 +1,6 @@
 id: 2026-12-14-five-ways-deeper
 publish_at: 2026-12-14 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   עצם זה שהיא נשארת, אומר משהו.
@@ -78,9 +78,9 @@ source:
   section: חמש דרכים שבהן היא נכנסת עמוק יותר
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:b3f25dd1dcdf3842be37c45044edf6c5f806442abdd9bce91b1644df10633dd7
+approved_by: auto
+approved_at: '2026-12-03T09:21:31+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

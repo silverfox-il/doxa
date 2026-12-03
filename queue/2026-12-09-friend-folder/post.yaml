@@ -1,6 +1,6 @@
 id: 2026-12-09-friend-folder
 publish_at: 2026-12-09 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   גבר שלא נוגע באישה כל הערב מקוטלג אצלה, תוך שעה, בתיקייה של "נחמד".
@@ -30,9 +30,9 @@ source:
   section: מגע, מההתחלה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:cd3ece76e9db3f597f7fdf82ff72ca4156419fe5d44d33428f0ccfbbc614de99
+approved_by: auto
+approved_at: '2026-12-03T09:21:30+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
