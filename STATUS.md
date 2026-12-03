@@ -7,6 +7,23 @@
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
+| 2026-12-15 | `2026-12-15-tell-no-one` | ✅ | rendered | — | — |
+| 2026-12-15 | `2026-12-15-card-show-me` | ✅ | rendered | — | — |
+| 2026-12-14 | `2026-12-14-morning-after` | ✅ | rendered | — | — |
+| 2026-12-14 | `2026-12-14-five-ways-deeper` | ✅ | rendered | — | — |
+| 2026-12-14 | `2026-12-14-card-thumbs-up` | ✅ | rendered | — | — |
+| 2026-12-13 | `2026-12-13-the-drawer` | ✅ | rendered | — | — |
+| 2026-12-13 | `2026-12-13-card-the-look` | ✅ | rendered | — | — |
+| 2026-12-12 | `2026-12-12-out-of-the-shower` | ✅ | rendered | — | — |
+| 2026-12-12 | `2026-12-12-five-pillars` | ✅ | rendered | — | — |
+| 2026-12-12 | `2026-12-12-card-water-boiling` | ✅ | rendered | — | — |
+| 2026-12-11 | `2026-12-11-lets-wait` | ✅ | rendered | — | — |
+| 2026-12-11 | `2026-12-11-card-open-hand` | ✅ | rendered | — | — |
+| 2026-12-10 | `2026-12-10-the-balcony` | ✅ | rendered | — | — |
+| 2026-12-10 | `2026-12-10-five-strategies` | ✅ | rendered | — | — |
+| 2026-12-10 | `2026-12-10-card-the-door` | ✅ | rendered | — | — |
+| 2026-12-09 | `2026-12-09-friend-folder` | ✅ | rendered | — | — |
+| 2026-12-09 | `2026-12-09-card-tomorrow-im-yours` | ✅ | rendered | — | — |
 | 2026-12-08 | `2026-12-08-card-to-the-sky` | ✅ | rendered | — | — |
 | 2026-12-08 | `2026-12-08-red-yellow-green` | ✅ | rendered | — | — |
 | 2026-12-08 | `2026-12-08-card-the-hair` | ✅ | rendered | — | — |
