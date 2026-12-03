@@ -1,0 +1,25 @@
+id: 2026-12-09-card-tomorrow-im-yours
+publish_at: "2026-12-09 10:00"
+mode: reel
+pillar: status
+caption: |-
+  "לא הערב, אני גמור. מחר אני שלך."
+
+  זה מפורט בספר.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - "\"לא הערב, אני גמור. מחר אני שלך.\""
+  - "אתה לא חייב לשכב איתה בכל פעם שהיא רוצה."
+  - "גבר שלא מסוגל להגיד לאישה \"לא\" משדר לה שהוא בכיס שלה."
+  - "כי מי אומר לא לSקס? רק מי שלא רעב."
+  - "ומי שלא רעב, מושך."
+  music: the_mountain-hip-hop-soul-317779.mp3
+  per_line: 1.0
+  hold: 9.0
+  style: card
+source:
+  file: 07.md
+  section: "הטעות הרביעית: לא להגיד לה אף פעם לא"
+status: queued
