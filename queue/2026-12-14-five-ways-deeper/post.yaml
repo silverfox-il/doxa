@@ -1,8 +1,7 @@
 id: 2026-12-14-five-ways-deeper
-publish_at: "2026-12-14 15:00"
+publish_at: 2026-12-14 15:00
+approved: false
 mode: render
-format: bold
-pillar: mind
 caption: |-
   עצם זה שהיא נשארת, אומר משהו.
 
@@ -10,41 +9,83 @@ caption: |-
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
-- kicker: ""
-  title: "עצם זה שהיא נשארת, אומר משהו."
-  body: "חמש דרכים שבהן היא נכנסת עמוק יותר."
+- background: null
+  kicker: ''
+  title: עצם זה שהיא נשארת, אומר משהו.
+  accent: ''
+  body: חמש דרכים שבהן היא נכנסת עמוק יותר.
   layout: bottom
-- kicker: ""
-  title: "היא לא חייבת לדבר איתך. היא יכולה ללכת מתי שהיא רוצה."
+  items: []
+- background: null
+  kicker: ''
+  title: היא לא חייבת לדבר איתך. היא יכולה ללכת מתי שהיא רוצה.
+  accent: ''
+  body: ''
   layout: bottom
-- kicker: "1"
-  title: "השקעה רגשית."
-  body: "אינטראקציה של גבר מול אישה, לא של שני שכנים בוועד הבית."
+  items: []
+- background: null
+  kicker: '1'
+  title: השקעה רגשית.
+  accent: ''
+  body: אינטראקציה של גבר מול אישה, לא של שני שכנים בוועד הבית.
   layout: bottom
-- kicker: "2"
-  title: "השקעה של זמן."
-  body: "אז אל תמהר. שעה של שיחה טובה שווה יותר מכל משפט חכם."
+  items: []
+- background: null
+  kicker: '2'
+  title: השקעה של זמן.
+  accent: ''
+  body: אז אל תמהר. שעה של שיחה טובה שווה יותר מכל משפט חכם.
   layout: bottom
-- kicker: "3"
-  title: "בקשות קטנות."
-  body: "\"תחזיקי לי רגע את הכוס, אני מביא לנו משהו\". \"את בוחרת את השיר הבא, אני סומך על הטעם שלך. אל תאכזבי\"."
+  items: []
+- background: null
+  kicker: '3'
+  title: בקשות קטנות.
+  accent: ''
+  body: '"תחזיקי לי רגע את הכוס, אני מביא לנו משהו". "את בוחרת את השיר הבא, אני סומך על הטעם שלך. אל תאכזבי".'
   layout: bottom
-- kicker: "4"
-  title: "להשאיר חלון פתוח."
-  body: "\"יופי, תיהני. לא רוצה לגזול אותך מהן\". אם היא רוצה עוד ממך, היא תצטרך להגיד את זה."
+  items: []
+- background: null
+  kicker: '4'
+  title: להשאיר חלון פתוח.
+  accent: ''
+  body: '"יופי, תיהני. לא רוצה לגזול אותך מהן". אם היא רוצה עוד ממך, היא תצטרך להגיד את זה.'
   layout: bottom
-- kicker: "5"
-  title: "לא לגמור הכל באותו ערב."
-  body: "אתה נותן לה להיות זו שמתקרבת. אם היא נשענת אליך, אתה פוגש אותה."
+  items: []
+- background: null
+  kicker: '5'
+  title: לא לגמור הכל באותו ערב.
+  accent: ''
+  body: אתה נותן לה להיות זו שמתקרבת. אם היא נשענת אליך, אתה פוגש אותה.
   layout: bottom
-- kicker: ""
-  title: "אתה לא נואש, ובגלל זה היא עלולה לגלות שהיא לא רוצה להחמיץ אותך."
+  items: []
+- background: null
+  kicker: ''
+  title: אתה לא נואש, ובגלל זה היא עלולה לגלות שהיא לא רוצה להחמיץ אותך.
+  accent: ''
+  body: ''
   layout: bottom
-- kicker: ""
-  title: "אתה נותן לרגע להיגמר כשהוא עוד חם."
-  body: "היא תלך הביתה עם רצון לעוד."
+  items: []
+- background: null
+  kicker: ''
+  title: אתה נותן לרגע להיגמר כשהוא עוד חם.
+  accent: ''
+  body: היא תלך הביתה עם רצון לעוד.
   layout: bottom
+  items: []
+reel: null
 source:
   file: 06.md
-  section: "חמש דרכים שבהן היא נכנסת עמוק יותר"
-status: queued
+  section: חמש דרכים שבהן היא נכנסת עמוק יותר
+format: bold
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

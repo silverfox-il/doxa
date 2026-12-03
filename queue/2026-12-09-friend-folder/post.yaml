@@ -1,26 +1,43 @@
 id: 2026-12-09-friend-folder
-publish_at: "2026-12-09 20:00"
+publish_at: 2026-12-09 20:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   גבר שלא נוגע באישה כל הערב מקוטלג אצלה, תוך שעה, בתיקייה של "נחמד".
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "גבר שלא נוגע באישה כל הערב מקוטלג אצלה, תוך שעה, בתיקייה של \"נחמד\"."
-  - "ומהתיקייה הזו, תאמין לי, אין יציאה."
-  - "היא מגיעה? חיבוק."
-  - "אתם הולכים לשולחן? יד קלה על הגב התחתון שלה, רק לרגע."
-  - "היא אומרת משהו מצחיק? נגיעה קצרה בזרוע כשאתה צוחק."
-  - "אלה לא מהלכים, אלה שפה."
+  - גבר שלא נוגע באישה כל הערב מקוטלג אצלה, תוך שעה, בתיקייה של "נחמד".
+  - ומהתיקייה הזו, תאמין לי, אין יציאה.
+  - היא מגיעה? חיבוק.
+  - אתם הולכים לשולחן? יד קלה על הגב התחתון שלה, רק לרגע.
+  - היא אומרת משהו מצחיק? נגיעה קצרה בזרוע כשאתה צוחק.
+  - אלה לא מהלכים, אלה שפה.
   music: keyframe_audio-seductive-chill-hip-hop-instrumental-hear-me-134134.mp3
   per_line: 2.0
   hold: 4.2
+  stories: null
+  style: null
   video: couple-beach-walk-sunset.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: 02.md
-  section: "מגע, מההתחלה"
-status: queued
+  section: מגע, מההתחלה
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

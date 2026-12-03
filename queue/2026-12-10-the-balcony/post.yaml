@@ -1,26 +1,43 @@
 id: 2026-12-10-the-balcony
-publish_at: "2026-12-10 20:00"
+publish_at: 2026-12-10 20:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   כל דקה שאתה מחכה היא עוד דקה שבה הערב יכול לרדת.
 
   שלח את זה לחבר שחוזר עכשיו למשחק.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "כל דקה שאתה מחכה היא עוד דקה שבה הערב יכול לרדת."
-  - "אתה קם. משלם, בלי שאלות."
-  - "\"בואי, אני חייב להראות לך את המרפסת הזו\"."
-  - "לא \"אולי, אם בא לך, אם זה בסדר מבחינתך, רק אם את רוצה\"."
-  - "אם היא מהססת, אתה לא לוחץ, אתה מקל: \"כוס אחת, והנוף, ואני מחזיר אותך לרכב\"."
-  - "ואם התשובה היא לא? אז התשובה היא לא."
+  - כל דקה שאתה מחכה היא עוד דקה שבה הערב יכול לרדת.
+  - אתה קם. משלם, בלי שאלות.
+  - '"בואי, אני חייב להראות לך את המרפסת הזו".'
+  - לא "אולי, אם בא לך, אם זה בסדר מבחינתך, רק אם את רוצה".
+  - 'אם היא מהססת, אתה לא לוחץ, אתה מקל: "כוס אחת, והנוף, ואני מחזיר אותך לרכב".'
+  - ואם התשובה היא לא? אז התשובה היא לא.
   music: vaitsez-dark-dark-trap-beat-595789.mp3
   per_line: 2.0
   hold: 4.2
+  stories: null
+  style: null
   video: night-drive-wheel.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: 02.md
-  section: "לקום וללכת"
-status: queued
+  section: לקום וללכת
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

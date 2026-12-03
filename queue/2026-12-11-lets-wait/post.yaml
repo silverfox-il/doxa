@@ -1,26 +1,43 @@
 id: 2026-12-11-lets-wait
-publish_at: "2026-12-11 20:00"
+publish_at: 2026-12-11 20:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   "אני אוהבת את מה שקורה פה, אבל אני לא רוצה למהר. בוא נחכה קצת".
 
   זה מפורט בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "\"אני אוהבת את מה שקורה פה, אבל אני לא רוצה למהר. בוא נחכה קצת\"."
-  - "קודם כל, מקשיבים. זו לא בדיקה."
-  - "\"בסדר גמור. אני לא ממהר לשום מקום\"."
-  - "אתה לא הופך לחבר שלה, לא מפסיק לנגוע, לא מפסיק לפלרטט."
-  - "ובדרך כלל, דווקא הידיעה הזו מורידה ממנה את הלחץ, ומקרבת את הרגע."
-  - "\"לחכות\" זה בסדר. \"לחכות\" לנצח זה לא."
+  - '"אני אוהבת את מה שקורה פה, אבל אני לא רוצה למהר. בוא נחכה קצת".'
+  - קודם כל, מקשיבים. זו לא בדיקה.
+  - '"בסדר גמור. אני לא ממהר לשום מקום".'
+  - אתה לא הופך לחבר שלה, לא מפסיק לנגוע, לא מפסיק לפלרטט.
+  - ובדרך כלל, דווקא הידיעה הזו מורידה ממנה את הלחץ, ומקרבת את הרגע.
+  - '"לחכות" זה בסדר. "לחכות" לנצח זה לא.'
   music: nveravetyanmusic-rnb-hip-hop-149310.mp3
   per_line: 2.0
   hold: 4.2
+  stories: null
+  style: null
   video: man-window-city.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: 02.md
-  section: "כשהיא אומרת \"בוא נחכה\""
-status: queued
+  section: כשהיא אומרת "בוא נחכה"
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

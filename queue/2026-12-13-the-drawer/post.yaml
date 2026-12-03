@@ -1,26 +1,43 @@
 id: 2026-12-13-the-drawer
-publish_at: "2026-12-13 20:00"
+publish_at: 2026-12-13 20:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   מילה אחת, קצרה, על קונדום.
 
   שלח את זה לחבר שחוזר עכשיו למשחק.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "מילה אחת, קצרה, על קונדום."
-  - "אתה משתמש, ואתה לא עושה מזה סיפור."
-  - "הוא במגירה, אתה מוציא, שם, ממשיכים."
-  - "לא נאומים, לא \"אני בריא, אין צורך\", לא \"זה פחות נעים\"."
-  - "דווקא בגיל הזה המחלות חוזרות, כי כולם בטוחים שזה לא נוגע להם."
-  - "גבר ששם קונדום בלי שהיא צריכה לבקש מראה לה שהוא אחראי, ושהוא עושה את זה לא פעם ראשונה. שניהם סקסיים."
+  - מילה אחת, קצרה, על קונדום.
+  - אתה משתמש, ואתה לא עושה מזה סיפור.
+  - הוא במגירה, אתה מוציא, שם, ממשיכים.
+  - לא נאומים, לא "אני בריא, אין צורך", לא "זה פחות נעים".
+  - דווקא בגיל הזה המחלות חוזרות, כי כולם בטוחים שזה לא נוגע להם.
+  - גבר ששם קונדום בלי שהיא צריכה לבקש מראה לה שהוא אחראי, ושהוא עושה את זה לא פעם ראשונה. שניהם סקסיים.
   music: mondamusic-dark-trap-491674.mp3
   per_line: 2.0
   hold: 4.2
+  stories: null
+  style: null
   video: man45-suit-city-balcony.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: 02.md
-  section: "קונדום, בלי נאומים"
-status: queued
+  section: קונדום, בלי נאומים
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

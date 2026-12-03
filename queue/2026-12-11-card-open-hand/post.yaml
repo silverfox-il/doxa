@@ -1,26 +1,43 @@
 id: 2026-12-11-card-open-hand
-publish_at: "2026-12-11 10:00"
+publish_at: 2026-12-11 10:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   ההפלקה היא הכלי הקלאסי, והיא גם הכי קלה להבנה, כי יש לה מקום אחד ברור: הישבן.
 
   איזה משפט פה תפס אותך? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "ההפלקה היא הכלי הקלאסי, והיא גם הכי קלה להבנה, כי יש לה מקום אחד ברור: הישבן."
-  - "לא הפנים, לא הירך הפנימית."
-  - "זה קורה רק אם היא בעניין."
-  - "אף אחד לא מתחיל במכה חזקה. כף יד פתוחה ורפויה, לא אגרוף."
-  - "\"עשית משהו רע היום\", והיא סופרת בקול, אחת, שתיים, שלוש."
-  - "הציפייה היא חצי מההנאה."
+  - 'ההפלקה היא הכלי הקלאסי, והיא גם הכי קלה להבנה, כי יש לה מקום אחד ברור: הישבן.'
+  - לא הפנים, לא הירך הפנימית.
+  - זה קורה רק אם היא בעניין.
+  - אף אחד לא מתחיל במכה חזקה. כף יד פתוחה ורפויה, לא אגרוף.
+  - '"עשית משהו רע היום", והיא סופרת בקול, אחת, שתיים, שלוש.'
+  - הציפייה היא חצי מההנאה.
   music: gr0za-rnb-rnb-type-beat-561707.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 07.md
-  section: "הפלקות, על הישבן ורק עליו"
-status: queued
+  section: הפלקות, על הישבן ורק עליו
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

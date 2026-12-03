@@ -1,25 +1,42 @@
 id: 2026-12-12-card-water-boiling
-publish_at: "2026-12-12 10:00"
+publish_at: 2026-12-12 10:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   אתם במטבח, אתה מצמיד אותה בעדינות לדלפק ומנשק אותה.
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "אתם במטבח, אתה מצמיד אותה בעדינות לדלפק ומנשק אותה."
-  - "ואז אתה נותן לה נשיקה אחת קטנה על המצח, מחייך, ואומר \"רגע, המים רותחים\"."
-  - "היא תעשה לך פרצוף. בסדר."
-  - "כמה דקות אחר כך, כשהיא עוברת לידך, אתה עוזב את הסיר, תופס אותה, ולוקח אותה לחדר."
-  - "את הציפייה שנבנתה בחמש הדקות האלה, שום משחק מקדים של חצי שעה לא יבנה."
+  - אתם במטבח, אתה מצמיד אותה בעדינות לדלפק ומנשק אותה.
+  - ואז אתה נותן לה נשיקה אחת קטנה על המצח, מחייך, ואומר "רגע, המים רותחים".
+  - היא תעשה לך פרצוף. בסדר.
+  - כמה דקות אחר כך, כשהיא עוברת לידך, אתה עוזב את הסיר, תופס אותה, ולוקח אותה לחדר.
+  - את הציפייה שנבנתה בחמש הדקות האלה, שום משחק מקדים של חצי שעה לא יבנה.
   music: soulprodmusic-smoke-143172.mp3
   per_line: 1.0
   hold: 9.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 07.md
-  section: "איך זה נראה בפועל"
-status: queued
+  section: איך זה נראה בפועל
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

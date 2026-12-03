@@ -1,26 +1,43 @@
 id: 2026-12-15-tell-no-one
-publish_at: "2026-12-15 20:00"
+publish_at: 2026-12-15 20:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   "נו, איך היה אתמול?"
 
   מסכים או לא? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - "\"נו, איך היה אתמול?\""
-  - "אל תספר. לא פרטים, לא שמות, לא תמונות."
-  - "\"היה ערב טוב\", וזהו."
-  - "ואם הם לוחצים, \"גבר לא מספר\", עם חיוך."
-  - "כי קבוצות וואטסאפ דולפות, תמיד."
-  - "גבר שצריך לספר לחברים שלו כדי להרגיש שזה קרה, הוא גבר שעוד לא מאמין שזה מגיע לו."
+  - '"נו, איך היה אתמול?"'
+  - אל תספר. לא פרטים, לא שמות, לא תמונות.
+  - '"היה ערב טוב", וזהו.'
+  - ואם הם לוחצים, "גבר לא מספר", עם חיוך.
+  - כי קבוצות וואטסאפ דולפות, תמיד.
+  - גבר שצריך לספר לחברים שלו כדי להרגיש שזה קרה, הוא גבר שעוד לא מאמין שזה מגיע לו.
   music: echoes_of_lumen-dark-trap-beat-atmosphere-583431.mp3
   per_line: 2.0
   hold: 4.2
+  stories: null
+  style: null
   video: man45-gray-training.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: 02.md
-  section: "מה מספרים לחברים"
-status: queued
+  section: מה מספרים לחברים
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
