@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-05-card-not-a-chef` at 2026-12-05 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** unknown
+- **Today's quota:** 1/50 in the last 24h
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -39,7 +39,7 @@
 | 2026-12-04 | `2026-12-04-card-the-pace` | ✅ | rendered | — | — |
 | 2026-12-03 | `2026-12-03-card-nothing-tonight` | ✅ | rendered | — | — |
 | 2026-12-03 | `2026-12-03-card-made-of-glass` | ✅ | rendered | — | — |
-| 2026-12-02 | `2026-12-02-card-like-a-clerk` | ✅ | failed-retryable | — | GET /17841416570144057/content_publishing_limit -> HTTP 401 code=190 subcode=… |
+| 2026-12-02 | `2026-12-02-card-like-a-clerk` | ✅ | publishing | — | — |
 | 2026-12-02 | `2026-12-02-card-cheap-seed` | ✅ | published | [link](https://www.instagram.com/reel/DgcHgOEJtwG/) | — |
 | 2026-12-01 | `2026-12-01-card-dance-floor` | ✅ | published | [link](https://www.instagram.com/reel/DgaoDqhMoxi/) | — |
 | 2026-12-01 | `2026-12-01-card-old-photos` | ✅ | published | [link](https://www.instagram.com/reel/DgZi4yNpjcz/) | — |
