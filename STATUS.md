@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-05-card-not-a-chef` at 2026-12-05 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** unknown
+- **Today's quota:** 0/50 in the last 24h
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -35,7 +35,7 @@
 | 2026-12-05 | `2026-12-05-card-not-a-chef` | ✅ | rendered | — | — |
 | 2026-12-05 | `2026-12-05-card-small-orders` | ✅ | rendered | — | — |
 | 2026-12-04 | `2026-12-04-card-no-kiss` | ✅ | rendered | — | — |
-| 2026-12-04 | `2026-12-04-tests-five-ways` | ✅ | failed-retryable | — | GET /17841416570144057/content_publishing_limit -> HTTP 401 code=190 subcode=… |
+| 2026-12-04 | `2026-12-04-tests-five-ways` | ✅ | publishing | — | — |
 | 2026-12-04 | `2026-12-04-card-the-pace` | ✅ | rendered | — | — |
 | 2026-12-03 | `2026-12-03-card-nothing-tonight` | ✅ | rendered | — | — |
 | 2026-12-03 | `2026-12-03-card-made-of-glass` | ✅ | rendered | — | — |
