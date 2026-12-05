@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-06-card-dirty-and-soft` at 2026-12-06 10:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -37,7 +37,7 @@
 | 2026-12-04 | `2026-12-04-card-no-kiss` | ✅ | rendered | — | — |
 | 2026-12-04 | `2026-12-04-tests-five-ways` | ✅ | published | [link](https://www.instagram.com/p/DgkRaVWFRGf/) | — |
 | 2026-12-04 | `2026-12-04-card-the-pace` | ✅ | rendered | — | — |
-| 2026-12-03 | `2026-12-03-card-nothing-tonight` | ✅ | publishing | — | — |
+| 2026-12-03 | `2026-12-03-card-nothing-tonight` | ✅ | published | [link](https://www.instagram.com/reel/DglE3YBhTVT/) | — |
 | 2026-12-03 | `2026-12-03-card-made-of-glass` | ✅ | published | [link](https://www.instagram.com/reel/Dgkzrs0hBuM/) | — |
 | 2026-12-02 | `2026-12-02-card-like-a-clerk` | ✅ | published | [link](https://www.instagram.com/reel/Dgkij0pBseG/) | — |
 | 2026-12-02 | `2026-12-02-card-cheap-seed` | ✅ | published | [link](https://www.instagram.com/reel/DgcHgOEJtwG/) | — |

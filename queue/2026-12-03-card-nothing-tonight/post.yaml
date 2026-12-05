@@ -33,10 +33,10 @@ pillar: dating
 approved_hash: sha256:17c40377753b81fe21f0c9958ce3cd8568b77599dd1f19f89bf9349afb7ab7f5
 approved_by: auto
 approved_at: '2026-12-01T15:29:56+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '18158514649523312'
+permalink: https://www.instagram.com/reel/DglE3YBhTVT/
+published_at: 2026-12-05T19:54:15+0000
 error: null
 story_id: null
 story_error: null
