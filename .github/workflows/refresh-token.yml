@@ -1,0 +1,72 @@
+name: refresh-token
+
+# Keeps the Instagram token alive. A long-lived token lasts about 60 days; the
+# first one expired on 2026-12-02 and publishing stopped for 3 days. Every week
+# this asks Instagram for a fresh token (graph.instagram.com/refresh_access_token)
+# and writes it back to the IG_ACCESS_TOKEN secret with GH_PAT.
+# The token is masked and never printed.
+
+on:
+  workflow_dispatch:
+  # Mondays 05:00 UTC (07:00/08:00 Israel), before the morning posts.
+  schedule:
+    - cron: "0 5 * * 1"
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Refresh and store
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          set -euo pipefail
+          : > refresh.log
+          code="$(curl -sS -o resp.json -w '%{http_code}' --get \
+                    --data-urlencode "grant_type=ig_refresh_token" \
+                    --data-urlencode "access_token=${IG_ACCESS_TOKEN}" \
+                    https://graph.instagram.com/refresh_access_token)"
+          new="$(python -c 'import json;print(json.load(open("resp.json")).get("access_token",""))' 2>/dev/null || true)"
+          if [ "$code" != "200" ] || [ -z "$new" ]; then
+            err="$(python -c 'import json;e=json.load(open("resp.json")).get("error",{});print(e.get("code",""),e.get("message",""))' 2>/dev/null || true)"
+            rm -f resp.json
+            echo "✗ token refresh failed: HTTP ${code} ${err}" | tee -a refresh.log
+            echo "The owner must generate a new token: developers.facebook.com, app doxa-publisher, Instagram API, API setup with Instagram login, Generate token. Then: gh secret set IG_ACCESS_TOKEN" | tee -a refresh.log
+            exit 1
+          fi
+          echo "::add-mask::${new}"
+          days="$(python -c 'import json;print(int(json.load(open("resp.json")).get("expires_in",0))//86400)')"
+          rm -f resp.json
+          printf '%s' "$new" | gh secret set IG_ACCESS_TOKEN --repo "${GITHUB_REPOSITORY}"
+          echo "✓ token refreshed, valid for ${days} more days" | tee -a refresh.log
+
+      - name: Verify the new token
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        # Secrets are read when the job starts, so this checks the old value is
+        # still accepted; the next healthcheck (daily) checks the stored one.
+        run: doxa check --expect-username the_silver_fox_men 2>&1 | tee -a refresh.log
+
+      - name: Alert on failure
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: doxa alert --step refresh-token --log-file refresh.log
