@@ -81,10 +81,10 @@ pillar: status
 approved_hash: sha256:3fc73a927cb784934bb68d75d74029572e1067d51a363dbd401baa22013722c4
 approved_by: auto
 approved_at: '2026-12-01T15:29:56+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '17902584252398818'
+permalink: https://www.instagram.com/p/DgnKzCOlLIW/
+published_at: 2026-12-06T15:24:23+0000
 error: null
 story_id: null
 story_error: null

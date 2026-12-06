@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-06-card-croissant-run` at 2026-12-06 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -30,7 +30,7 @@
 | 2026-12-07 | `2026-12-07-card-on-her-way-out` | ✅ | rendered | — | — |
 | 2026-12-07 | `2026-12-07-card-like-a-radish` | ✅ | rendered | — | — |
 | 2026-12-06 | `2026-12-06-card-croissant-run` | ✅ | rendered | — | — |
-| 2026-12-06 | `2026-12-06-four-faces` | ✅ | publishing | — | — |
+| 2026-12-06 | `2026-12-06-four-faces` | ✅ | published | [link](https://www.instagram.com/p/DgnKzCOlLIW/) | — |
 | 2026-12-06 | `2026-12-06-card-dirty-and-soft` | ✅ | rendered | — | — |
 | 2026-12-05 | `2026-12-05-card-not-a-chef` | ✅ | rendered | — | — |
 | 2026-12-05 | `2026-12-05-card-small-orders` | ✅ | rendered | — | — |
