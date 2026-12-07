@@ -33,11 +33,11 @@ pillar: mind
 approved_hash: sha256:1a793cc38fb156320edfd3ffb8b55a319246af67db845e4f3f14b6e1292ab4d1
 approved_by: auto
 approved_at: '2026-12-01T15:34:59+02:00'
-status: rendered
+status: failed-retryable
 ig_media_id: null
 permalink: null
 published_at: null
-error: null
+error: container 18158081509552339 still IN_PROGRESS after 600s
 story_id: null
 story_error: null
 urgent: null

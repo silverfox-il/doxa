@@ -31,7 +31,7 @@
 | 2026-12-07 | `2026-12-07-card-like-a-radish` | ✅ | rendered | — | — |
 | 2026-12-06 | `2026-12-06-card-croissant-run` | ✅ | rendered | — | — |
 | 2026-12-06 | `2026-12-06-four-faces` | ✅ | published | [link](https://www.instagram.com/p/DgnKzCOlLIW/) | — |
-| 2026-12-06 | `2026-12-06-card-dirty-and-soft` | ✅ | rendered | — | — |
+| 2026-12-06 | `2026-12-06-card-dirty-and-soft` | ✅ | failed-retryable | — | container 18158081509552339 still IN_PROGRESS after 600s |
 | 2026-12-05 | `2026-12-05-card-not-a-chef` | ✅ | published | [link](https://www.instagram.com/reel/Dgped8IghOy/) | — |
 | 2026-12-05 | `2026-12-05-card-small-orders` | ✅ | published | [link](https://www.instagram.com/reel/DgntMgFh7C6/) | — |
 | 2026-12-04 | `2026-12-04-card-no-kiss` | ✅ | published | [link](https://www.instagram.com/reel/Dgnb3YWSF70/) | — |
