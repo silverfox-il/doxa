@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-08-card-the-hair` at 2026-12-08 10:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -29,7 +29,7 @@
 | 2026-12-08 | `2026-12-08-card-the-hair` | ✅ | rendered | — | — |
 | 2026-12-07 | `2026-12-07-card-on-her-way-out` | ✅ | rendered | — | — |
 | 2026-12-07 | `2026-12-07-card-like-a-radish` | ✅ | rendered | — | — |
-| 2026-12-06 | `2026-12-06-card-croissant-run` | ✅ | publishing | — | — |
+| 2026-12-06 | `2026-12-06-card-croissant-run` | ✅ | published | [link](https://www.instagram.com/reel/DgqEUxYB7A3/) | — |
 | 2026-12-06 | `2026-12-06-four-faces` | ✅ | published | [link](https://www.instagram.com/p/DgnKzCOlLIW/) | — |
 | 2026-12-06 | `2026-12-06-card-dirty-and-soft` | ✅ | published | [link](https://www.instagram.com/reel/Dgpy9hLJerG/) | — |
 | 2026-12-05 | `2026-12-05-card-not-a-chef` | ✅ | published | [link](https://www.instagram.com/reel/Dgped8IghOy/) | — |
