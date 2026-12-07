@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-07-card-on-her-way-out` at 2026-12-07 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -32,7 +32,7 @@
 | 2026-12-06 | `2026-12-06-card-croissant-run` | ✅ | rendered | — | — |
 | 2026-12-06 | `2026-12-06-four-faces` | ✅ | published | [link](https://www.instagram.com/p/DgnKzCOlLIW/) | — |
 | 2026-12-06 | `2026-12-06-card-dirty-and-soft` | ✅ | rendered | — | — |
-| 2026-12-05 | `2026-12-05-card-not-a-chef` | ✅ | publishing | — | — |
+| 2026-12-05 | `2026-12-05-card-not-a-chef` | ✅ | published | [link](https://www.instagram.com/reel/Dgped8IghOy/) | — |
 | 2026-12-05 | `2026-12-05-card-small-orders` | ✅ | published | [link](https://www.instagram.com/reel/DgntMgFh7C6/) | — |
 | 2026-12-04 | `2026-12-04-card-no-kiss` | ✅ | published | [link](https://www.instagram.com/reel/Dgnb3YWSF70/) | — |
 | 2026-12-04 | `2026-12-04-tests-five-ways` | ✅ | published | [link](https://www.instagram.com/p/DgkRaVWFRGf/) | — |
