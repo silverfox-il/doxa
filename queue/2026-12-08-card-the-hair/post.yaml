@@ -33,10 +33,10 @@ pillar: status
 approved_hash: sha256:ac8d9d46b7743746200637a0592b9d7f6abd90f8ed7e2bd8a4ae3d182c4042cc
 approved_by: auto
 approved_at: '2026-12-01T15:34:59+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '18124197196760058'
+permalink: https://www.instagram.com/reel/Dgsvz0PqK0h/
+published_at: 2026-12-08T19:24:11+0000
 error: null
 story_id: null
 story_error: null
