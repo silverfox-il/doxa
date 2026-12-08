@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-08-card-to-the-sky` at 2026-12-08 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -25,7 +25,7 @@
 | 2026-12-09 | `2026-12-09-friend-folder` | ✅ | rendered | — | — |
 | 2026-12-09 | `2026-12-09-card-tomorrow-im-yours` | ✅ | rendered | — | — |
 | 2026-12-08 | `2026-12-08-card-to-the-sky` | ✅ | rendered | — | — |
-| 2026-12-08 | `2026-12-08-red-yellow-green` | ✅ | publishing | — | — |
+| 2026-12-08 | `2026-12-08-red-yellow-green` | ✅ | published | [link](https://www.instagram.com/p/DgsGnwBnAyu/) | — |
 | 2026-12-08 | `2026-12-08-card-the-hair` | ✅ | rendered | — | — |
 | 2026-12-07 | `2026-12-07-card-on-her-way-out` | ✅ | rendered | — | — |
 | 2026-12-07 | `2026-12-07-card-like-a-radish` | ✅ | published | [link](https://www.instagram.com/reel/DgqY6-mu8-x/) | — |
