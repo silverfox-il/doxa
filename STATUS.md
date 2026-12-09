@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-10-card-the-door` at 2026-12-10 10:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -22,7 +22,7 @@
 | 2026-12-10 | `2026-12-10-the-balcony` | ✅ | rendered | — | — |
 | 2026-12-10 | `2026-12-10-five-strategies` | ✅ | rendered | — | — |
 | 2026-12-10 | `2026-12-10-card-the-door` | ✅ | rendered | — | — |
-| 2026-12-09 | `2026-12-09-friend-folder` | ✅ | publishing | — | — |
+| 2026-12-09 | `2026-12-09-friend-folder` | ✅ | published | [link](https://www.instagram.com/reel/DgvNuZAgg48/) | — |
 | 2026-12-09 | `2026-12-09-card-tomorrow-im-yours` | ✅ | published | [link](https://www.instagram.com/reel/Dguu2d8zE4J/) | — |
 | 2026-12-08 | `2026-12-08-card-to-the-sky` | ✅ | published | [link](https://www.instagram.com/reel/DgtBAArtuMX/) | — |
 | 2026-12-08 | `2026-12-08-red-yellow-green` | ✅ | published | [link](https://www.instagram.com/p/DgsGnwBnAyu/) | — |
