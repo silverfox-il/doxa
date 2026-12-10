@@ -1,0 +1,24 @@
+id: 2026-12-22-card-towel-and-water
+publish_at: 2026-12-22 10:00
+mode: reel
+pillar: status
+caption: |-
+  אחרי שגמרת, אתה לא קם ישר לטלפון.
+
+  זה מפורט בספר.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - אחרי שגמרת, אתה לא קם ישר לטלפון.
+  - לא מתגלגל לצד ונרדם כמו בול עץ, ולא רץ להתלבש.
+  - אתה מביא לה מגבת, מים, נשאר קרוב כמה דקות.
+  - זה לא רגשנות, זה נימוס בסיסי של גבר שיודע מה הוא עושה.
+  music: soulprodmusic-smoke-143172.mp3
+  per_line: 1.0
+  hold: 10.0
+  style: card
+source:
+  file: 07.md
+  section: מה קורה אחרי
+status: queued
