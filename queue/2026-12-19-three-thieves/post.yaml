@@ -1,8 +1,7 @@
 id: 2026-12-19-three-thieves
 publish_at: 2026-12-19 15:00
+approved: false
 mode: render
-format: bold
-pillar: body
 caption: |-
   לפני שאתה מחפש את החומר הפלא הבא, תבדוק מי גונב לך את החשק מהבית.
 
@@ -10,34 +9,83 @@ caption: |-
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
-- kicker: ''
+- background: null
+  kicker: ''
   title: לפני שאתה מחפש את החומר הפלא הבא, תבדוק מי גונב לך את החשק מהבית.
+  accent: ''
   body: בגיל שלך יש שלושה חשודים קבועים, והם כמעט תמיד אשמים.
-- kicker: '1'
+  layout: bottom
+  items: []
+- background: null
+  kicker: '1'
   title: אלכוהול.
+  accent: ''
   body: כוס יין אחת בדייט מרגיעה, משחררת, סבבה לגמרי. אבל שלוש כוסות, ועוד וויסקי אצלה בסלון, וזה כבר סיפור אחר.
-- kicker: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
   title: הרבה "תקלות" בלילה הראשון עם אישה חדשה הן בכלל לא בעיה רפואית.
+  accent: ''
   body: הן בקבוק שני שלא היה צריך לפתוח. אתה רוצה להיות חד כשזה קורה, לא מטושטש.
-- kicker: '2'
+  layout: bottom
+  items: []
+- background: null
+  kicker: '2'
   title: שינה.
+  accent: ''
   body: גבר שישן חמש שעות בלילה במשך שבועות, כי הוא גולל בטלפון, כי הוא דואג לכסף, מרגיש את זה גם במיטה.
-- kicker: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
   title: הגוף מייצר חלק גדול מהטסטוסטרון בזמן השינה.
+  accent: ''
   body: ושינה קצועה פוגעת בחשק ובזקפה.
-- kicker: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
   title: ואם אתה נוחר חזק ומתעורר עייף גם אחרי לילה ארוך, תזכיר את זה לרופא.
+  accent: ''
   body: ''
-- kicker: '3'
+  layout: bottom
+  items: []
+- background: null
+  kicker: '3'
   title: המסך.
+  accent: ''
   body: גבר שגומר מול מסך כל ערב, מגיע לאישה אמיתית עם מיכל ריק ועם מוח שהתרגל לגירוי מהיר ומוגזם.
-- kicker: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
   title: אם אתה מרגיש שהחשק שלך "נעלם", לפני שאתה קונה משהו, תנסה שבועיים בלי.
+  accent: ''
   body: ''
-- kicker: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
   title: בלי פורנו, עם שינה, עם פחות אלכוהול.
+  accent: ''
   body: תתפלא מה חוזר.
+  layout: bottom
+  items: []
+reel: null
 source:
   file: 07.md
   section: 'שלושה גנבים שקטים: אלכוהול, שינה ומסך'
-status: queued
+format: bold
+pillar: body
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

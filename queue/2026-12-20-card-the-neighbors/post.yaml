@@ -1,13 +1,14 @@
 id: 2026-12-20-card-the-neighbors
 publish_at: 2026-12-20 10:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   "אם השכנים היו יודעים מה את עושה עכשיו".
 
   הכל כתוב בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
   - '"אם השכנים היו יודעים מה את עושה עכשיו".'
@@ -19,8 +20,24 @@ reel:
   music: vaitsez-dark-dark-beat-620108.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 07.md
   section: הריגוש של האסור
-status: queued
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

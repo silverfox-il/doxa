@@ -1,13 +1,14 @@
 id: 2026-12-21-card-she-comes-first
 publish_at: 2026-12-21 10:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   הטיפ הכי פשוט, והכי חשוב: תדאג שהיא תגמור לפני.
 
   זה מפורט בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
   - 'הטיפ הכי פשוט, והכי חשוב: תדאג שהיא תגמור לפני.'
@@ -19,8 +20,24 @@ reel:
   music: gr0za-rnb-rnb-type-beat-561707.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 07.md
   section: היא קודם
-status: queued
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

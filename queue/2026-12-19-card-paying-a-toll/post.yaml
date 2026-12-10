@@ -1,13 +1,14 @@
 id: 2026-12-19-card-paying-a-toll
 publish_at: 2026-12-19 10:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   יש גברים שמתייחסים לחימום כמו לתשלום.
 
   איזה משפט פה תפס אותך? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
   - יש גברים שמתייחסים לחימום כמו לתשלום.
@@ -18,8 +19,24 @@ reel:
   music: music-for-videos-rnb-hip-hop-beat-150390.mp3
   per_line: 1.0
   hold: 9.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: 07.md
   section: החימום הוא לא פרס ניחומים
-status: queued
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

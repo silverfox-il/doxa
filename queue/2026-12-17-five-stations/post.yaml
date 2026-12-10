@@ -1,8 +1,7 @@
 id: 2026-12-17-five-stations
 publish_at: 2026-12-17 15:00
+approved: false
 mode: render
-format: bold
-pillar: dating
 caption: |-
   הנה שלד פשוט של שיחה עם אישה שכבר עומדת מולך.
 
@@ -10,34 +9,83 @@ caption: |-
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
-- kicker: ''
+- background: null
+  kicker: ''
   title: הנה שלד פשוט של שיחה עם אישה שכבר עומדת מולך.
+  accent: ''
   body: בחתונה, במסיבה של חבר, בחוג, במפגש של קבוצת הריצה.
-- kicker: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
   title: הרגע שבו אתה עומד מולה ולא יודע מה להגיד.
+  accent: ''
   body: הראש נתקע, אתה מתחיל לחשוב יותר מדי, והיא כבר רואה עליך את הלחץ.
-- kicker: '1'
+  layout: bottom
+  items: []
+- background: null
+  kicker: '1'
   title: אתה מציג את עצמך.
+  accent: ''
   body: '"היי, אני דני". בלי הקדמות, בלי "סליחה שאני מפריע", בלי תירוצים.'
-- kicker: '2'
+  layout: bottom
+  items: []
+- background: null
+  kicker: '2'
   title: ניחוש עליה.
+  accent: ''
   body: '"את מהצד של הכלה, אני רואה את זה עלייך".'
-- kicker: '3'
+  layout: bottom
+  items: []
+- background: null
+  kicker: '3'
   title: השם שלה.
+  accent: ''
   body: '"איך קוראים לך?" פשוט. אם היא עוד לא אמרה.'
-- kicker: '4'
+  layout: bottom
+  items: []
+- background: null
+  kicker: '4'
   title: מה היא עושה פה.
+  accent: ''
   body: '"ומה הביא אותך לחגיגה הזו?"'
-- kicker: '5'
+  layout: bottom
+  items: []
+- background: null
+  kicker: '5'
   title: עם מי היא.
+  accent: ''
   body: '"עם מי באת? אל תגידי לי שבאת לבד לחתונה, זה הכי אמיץ שיש".'
-- kicker: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
   title: אם יש לך שלד, אתה לא צריך לחשוב.
+  accent: ''
   body: אתה פשוט זורם, והמוח שלך פנוי להקשיב לה.
-- kicker: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
   title: תכתוב אותן על פתק, תשנן אותן, ותיקח אותן איתך לכל אירוע.
+  accent: ''
   body: ''
+  layout: bottom
+  items: []
+reel: null
 source:
   file: 06.md
   section: חמש תחנות
-status: queued
+format: bold
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
