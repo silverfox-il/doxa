@@ -1,6 +1,6 @@
 id: 2026-12-19-card-paying-a-toll
 publish_at: 2026-12-19 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   יש גברים שמתייחסים לחימום כמו לתשלום.
@@ -29,9 +29,9 @@ source:
   section: החימום הוא לא פרס ניחומים
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:32a1cd398919aa83b060a1c3dadeec0e164d86c2afe0be3cfcd671b5f13f9a30
+approved_by: auto
+approved_at: '2026-12-10T09:18:49+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

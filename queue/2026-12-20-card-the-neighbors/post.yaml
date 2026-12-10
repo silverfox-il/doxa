@@ -1,6 +1,6 @@
 id: 2026-12-20-card-the-neighbors
 publish_at: 2026-12-20 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "אם השכנים היו יודעים מה את עושה עכשיו".
@@ -30,9 +30,9 @@ source:
   section: הריגוש של האסור
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:ac9cea8435b61386863a9f95e73938a26fd59e368629ef967d5feb2b32307ee7
+approved_by: auto
+approved_at: '2026-12-10T09:18:49+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

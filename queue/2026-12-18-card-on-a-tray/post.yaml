@@ -1,6 +1,6 @@
 id: 2026-12-18-card-on-a-tray
 publish_at: 2026-12-18 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אם הכול מוגש לה על מגש, גם הSקס הכי טוב בעולם יהפוך למובן מאליו.
@@ -30,9 +30,9 @@ source:
   section: שתשקיע גם היא
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:35c7a6e1eff6b508350fee6cfc9361a0c19522a994b77c8e4f1f9c41219a1f33
+approved_by: auto
+approved_at: '2026-12-10T09:18:48+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

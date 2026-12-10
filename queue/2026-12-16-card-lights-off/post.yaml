@@ -1,6 +1,6 @@
 id: 2026-12-16-card-lights-off
 publish_at: 2026-12-16 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אישה מרגישה גבר שמתבייש בגוף שלו.
@@ -29,9 +29,9 @@ source:
   section: הביטחון הוא הסנטימטר החסר
 format: null
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:afa5b97d854bcb868384968d75e3234358e59cdc13a5c23e7ea4bf597e0c14bd
+approved_by: auto
+approved_at: '2026-12-10T09:18:48+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

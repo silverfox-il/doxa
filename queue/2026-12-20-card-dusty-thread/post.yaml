@@ -1,6 +1,6 @@
 id: 2026-12-20-card-dusty-thread
 publish_at: 2026-12-20 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   עברו שבוע, שבועיים, והשרשור ביניכם מתכסה באבק.
@@ -30,9 +30,9 @@ source:
   section: כשהשיחה מתה באמצע
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:34f4c70d3d916ba3c2b6bc1dcf2044a6c3cf98e719661c5d9d22baefb0d9e45d
+approved_by: auto
+approved_at: '2026-12-10T09:18:49+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

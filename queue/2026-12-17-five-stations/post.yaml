@@ -1,6 +1,6 @@
 id: 2026-12-17-five-stations
 publish_at: 2026-12-17 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   הנה שלד פשוט של שיחה עם אישה שכבר עומדת מולך.
@@ -78,9 +78,9 @@ source:
   section: חמש תחנות
 format: bold
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:c4ce3e9dbce64b730ed5e13c092799e092ea1f8a35ac192693cc64e1b279f821
+approved_by: auto
+approved_at: '2026-12-10T09:18:48+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

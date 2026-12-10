@@ -1,6 +1,6 @@
 id: 2026-12-21-card-one-hour
 publish_at: 2026-12-21 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "רק שתדע, יש לי רק שעה, אני צריכה לחזור לבת שלי".
@@ -30,9 +30,9 @@ source:
   section: '"יש לי רק שעה"'
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:cd2bb0e5d36978ada6ea5e6a4053652038568b52e7d4d0bcb38cdd91108aa38e
+approved_by: auto
+approved_at: '2026-12-10T09:18:49+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

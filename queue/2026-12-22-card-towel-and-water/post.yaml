@@ -1,6 +1,6 @@
 id: 2026-12-22-card-towel-and-water
 publish_at: 2026-12-22 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אחרי שגמרת, אתה לא קם ישר לטלפון.
@@ -28,9 +28,9 @@ source:
   section: מה קורה אחרי
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:62fc30bac8fcd885a1a2a5263b95ccb8d8f5961666bbf2f3a31670e003affed2
+approved_by: auto
+approved_at: '2026-12-10T09:18:49+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2026-12-19-three-thieves
 publish_at: 2026-12-19 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   לפני שאתה מחפש את החומר הפלא הבא, תבדוק מי גונב לך את החשק מהבית.
@@ -78,9 +78,9 @@ source:
   section: 'שלושה גנבים שקטים: אלכוהול, שינה ומסך'
 format: bold
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:f27c6c439d3e86a0b5432f1cd8726f8e4d0418b8be4638f027b46f819d1a8c5b
+approved_by: auto
+approved_at: '2026-12-10T09:18:49+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2026-12-22-card-pick-you-up
 publish_at: 2026-12-22 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   בפגישה הראשונה, היא מגיעה לבד.
@@ -30,9 +30,9 @@ source:
   section: לאסוף אותה, או לא
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:00c28952a759670f6ca98e62cd2dd98ef720ee4b16585f6762c9874276568bd6
+approved_by: auto
+approved_at: '2026-12-10T09:18:49+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

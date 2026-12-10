@@ -1,6 +1,6 @@
 id: 2026-12-21-three-drawers
 publish_at: 2026-12-21 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   לכל אישה יש בראש שלוש מגירות.
@@ -71,9 +71,9 @@ source:
   section: שלוש מגירות
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:56ac2709e2d147c9e774bb38f7ed6eb8fd08d8c9cd50c9d2aa912498066c8f42
+approved_by: auto
+approved_at: '2026-12-10T09:18:49+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

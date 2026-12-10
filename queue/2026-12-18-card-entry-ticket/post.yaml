@@ -1,6 +1,6 @@
 id: 2026-12-18-card-entry-ticket
 publish_at: 2026-12-18 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   תצלצל אליה מיד צלצול קצר, כשהיא עוד לידך.
@@ -30,9 +30,9 @@ source:
   section: אחרי שהמספר אצלך
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:f1e2026e33fda4cfefaf2208d899ef945976f429660691254e23a3c4f486971a
+approved_by: auto
+approved_at: '2026-12-10T09:18:48+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

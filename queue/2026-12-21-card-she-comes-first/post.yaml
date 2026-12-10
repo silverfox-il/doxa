@@ -1,6 +1,6 @@
 id: 2026-12-21-card-she-comes-first
 publish_at: 2026-12-21 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   הטיפ הכי פשוט, והכי חשוב: תדאג שהיא תגמור לפני.
@@ -30,9 +30,9 @@ source:
   section: היא קודם
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:2b80c4e0ac41d22007c5b5ade2b11d41a353d3fe9ba494161f37085912aca0db
+approved_by: auto
+approved_at: '2026-12-10T09:18:49+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

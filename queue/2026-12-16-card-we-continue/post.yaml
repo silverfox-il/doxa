@@ -1,6 +1,6 @@
 id: 2026-12-16-card-we-continue
 publish_at: 2026-12-16 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "טוב, אני משחרר אותך, לפני שתתאהבי".
@@ -30,9 +30,9 @@ source:
   section: איך נפרדים מערב טוב
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:61c1493e1e459c599dc784cb7524442bb086887926fe3cfc6c2d59a1f6d4e5d2
+approved_by: auto
+approved_at: '2026-12-10T09:18:48+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
