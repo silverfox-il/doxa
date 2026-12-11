@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-12-card-water-boiling` at 2026-12-12 10:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 0/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -37,7 +37,7 @@
 | 2026-12-11 | `2026-12-11-lets-wait` | ✅ | rendered | — | — |
 | 2026-12-11 | `2026-12-11-card-open-hand` | ✅ | rendered | — | — |
 | 2026-12-10 | `2026-12-10-the-balcony` | ✅ | rendered | — | — |
-| 2026-12-10 | `2026-12-10-five-strategies` | ✅ | publishing | — | — |
+| 2026-12-10 | `2026-12-10-five-strategies` | ✅ | published | [link](https://www.instagram.com/p/Dg0vjqZH2Np/) | — |
 | 2026-12-10 | `2026-12-10-card-the-door` | ✅ | published | [link](https://www.instagram.com/reel/DgxDuwfNOT1/) | — |
 | 2026-12-09 | `2026-12-09-friend-folder` | ✅ | published | [link](https://www.instagram.com/reel/DgvNuZAgg48/) | — |
 | 2026-12-09 | `2026-12-09-card-tomorrow-im-yours` | ✅ | published | [link](https://www.instagram.com/reel/Dguu2d8zE4J/) | — |
