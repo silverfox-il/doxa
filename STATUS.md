@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-16-card-lights-off` at 2026-12-16 10:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -31,7 +31,7 @@
 | 2026-12-14 | `2026-12-14-card-thumbs-up` | ✅ | rendered | — | — |
 | 2026-12-13 | `2026-12-13-the-drawer` | ✅ | rendered | — | — |
 | 2026-12-13 | `2026-12-13-card-the-look` | ✅ | rendered | — | — |
-| 2026-12-12 | `2026-12-12-out-of-the-shower` | ✅ | publishing | — | — |
+| 2026-12-12 | `2026-12-12-out-of-the-shower` | ✅ | published | [link](https://www.instagram.com/reel/Dg-t5o8hG_c/) | — |
 | 2026-12-12 | `2026-12-12-five-pillars` | ✅ | published | [link](https://www.instagram.com/p/Dg5on1ZmREW/) | — |
 | 2026-12-12 | `2026-12-12-card-water-boiling` | ✅ | published | [link](https://www.instagram.com/reel/Dg-c0uCtM3n/) | — |
 | 2026-12-11 | `2026-12-11-lets-wait` | ✅ | published | [link](https://www.instagram.com/reel/Dg-NOcLSUbu/) | — |
