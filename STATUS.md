@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-15-card-show-me` at 2026-12-15 10:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 1/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -27,7 +27,7 @@
 | 2026-12-15 | `2026-12-15-tell-no-one` | ✅ | rendered | — | — |
 | 2026-12-15 | `2026-12-15-card-show-me` | ✅ | rendered | — | — |
 | 2026-12-14 | `2026-12-14-morning-after` | ✅ | rendered | — | — |
-| 2026-12-14 | `2026-12-14-five-ways-deeper` | ✅ | publishing | — | — |
+| 2026-12-14 | `2026-12-14-five-ways-deeper` | ✅ | published | [link](https://www.instagram.com/p/Dg9ZQs3EWW6/) | — |
 | 2026-12-14 | `2026-12-14-card-thumbs-up` | ✅ | rendered | — | — |
 | 2026-12-13 | `2026-12-13-the-drawer` | ✅ | rendered | — | — |
 | 2026-12-13 | `2026-12-13-card-the-look` | ✅ | rendered | — | — |

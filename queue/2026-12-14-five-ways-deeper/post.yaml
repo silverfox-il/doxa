@@ -81,10 +81,10 @@ pillar: mind
 approved_hash: sha256:b3f25dd1dcdf3842be37c45044edf6c5f806442abdd9bce91b1644df10633dd7
 approved_by: auto
 approved_at: '2026-12-03T09:21:31+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '18141536843500606'
+permalink: https://www.instagram.com/p/Dg9ZQs3EWW6/
+published_at: 2026-12-15T06:33:48+0000
 error: null
 story_id: null
 story_error: null
