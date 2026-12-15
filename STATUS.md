@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-15-tell-no-one` at 2026-12-15 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 1/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -34,7 +34,7 @@
 | 2026-12-12 | `2026-12-12-out-of-the-shower` | ✅ | rendered | — | — |
 | 2026-12-12 | `2026-12-12-five-pillars` | ✅ | published | [link](https://www.instagram.com/p/Dg5on1ZmREW/) | — |
 | 2026-12-12 | `2026-12-12-card-water-boiling` | ✅ | rendered | — | — |
-| 2026-12-11 | `2026-12-11-lets-wait` | ✅ | publishing | — | — |
+| 2026-12-11 | `2026-12-11-lets-wait` | ✅ | published | [link](https://www.instagram.com/reel/Dg-NOcLSUbu/) | — |
 | 2026-12-11 | `2026-12-11-card-open-hand` | ✅ | published | [link](https://www.instagram.com/reel/Dg7Di9GiKxu/) | — |
 | 2026-12-10 | `2026-12-10-the-balcony` | ✅ | published | [link](https://www.instagram.com/reel/Dg2PMU1t2CZ/) | — |
 | 2026-12-10 | `2026-12-10-five-strategies` | ✅ | published | [link](https://www.instagram.com/p/Dg0vjqZH2Np/) | — |
