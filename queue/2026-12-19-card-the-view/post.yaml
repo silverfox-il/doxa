@@ -30,9 +30,9 @@ source:
   section: לשתול את ההמשך
 format: null
 pillar: dating
-approved_hash: sha256:11bdfd7b5ecfa808adb829ffa871582ba640bcec54991dbea1de0dff5d3c28a2
-approved_by: auto
-approved_at: '2026-12-10T09:18:49+02:00'
+approved_hash: null
+approved_by: null
+approved_at: null
 status: rendered
 ig_media_id: null
 permalink: null

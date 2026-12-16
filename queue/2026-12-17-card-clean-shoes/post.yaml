@@ -30,9 +30,9 @@ source:
   section: מה לובשים
 format: null
 pillar: body
-approved_hash: sha256:91fcbe523978240eee69edb1e61458f19115fb0180f35e0f27ae2b38e950c978
-approved_by: auto
-approved_at: '2026-12-10T09:18:48+02:00'
+approved_hash: null
+approved_by: null
+approved_at: null
 status: rendered
 ig_media_id: null
 permalink: null

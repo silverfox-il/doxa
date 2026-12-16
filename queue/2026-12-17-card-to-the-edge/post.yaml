@@ -30,9 +30,9 @@ source:
   section: 'טיזינג: להביא לקצה ולהחזיר אחורה'
 format: null
 pillar: status
-approved_hash: sha256:6336e1824af027ee51120102d1b0023d4a9b06c5f7ded37ff28c93ddf34c77dc
-approved_by: auto
-approved_at: '2026-12-10T09:18:48+02:00'
+approved_hash: null
+approved_by: null
+approved_at: null
 status: rendered
 ig_media_id: null
 permalink: null
