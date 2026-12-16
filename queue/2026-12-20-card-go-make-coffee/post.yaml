@@ -1,24 +1,41 @@
 id: 2026-12-20-card-go-make-coffee
 publish_at: 2026-12-20 10:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   תתנשק איתה כשאתה מדביק אותה לקיר, ואז תעזוב ותלך לעשות משהו אחר. (לא יודע, לך תכין קפה.)
 
   איזה משפט פה תפס אותך? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'תתנשק איתה כשאתה מדביק אותה לקיר, ואז תעזוב ותלך לעשות משהו אחר. (לא יודע, לך תכין קפה.)'
-  - 'תדפוק אותה בדוגי עד שאתה תכף גומר, ואז שלוף החוצה ולך למקלחת.'
-  - 'תשאיר אותה מבולבלת ותוהה "מה הולך פה עכשיו".'
-  - 'תגרום לה לרדוף אחריך עד למקלחת, ושם תגמור לה על הפרצוף כשהיא על הברכיים.'
+  - תתנשק איתה כשאתה מדביק אותה לקיר, ואז תעזוב ותלך לעשות משהו אחר. (לא יודע, לך תכין קפה.)
+  - תדפוק אותה בדוגי עד שאתה תכף גומר, ואז שלוף החוצה ולך למקלחת.
+  - תשאיר אותה מבולבלת ותוהה "מה הולך פה עכשיו".
+  - תגרום לה לרדוף אחריך עד למקלחת, ושם תגמור לה על הפרצוף כשהיא על הברכיים.
   music: keyframe_audio-seductive-chill-hip-hop-instrumental-hear-me-134134.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/04_sex.md
   section: לא להגיד לה לא
-status: queued
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

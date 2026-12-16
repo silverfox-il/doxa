@@ -1,26 +1,43 @@
 id: 2026-12-22-card-im-the-boss
 publish_at: 2026-12-22 10:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   היא רוכבת עליך, הולכת לחנוק אותך, ואתה לא נהנה מזה.
 
   זה מפורט בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'היא רוכבת עליך, הולכת לחנוק אותך, ואתה לא נהנה מזה.'
-  - 'אתה מסתכל לה ישירות בעיניים ואומר "לא".'
-  - 'מוריד את הידיים שלה מהצוואר שלך, ושם אותן מאחורי הגב שלה.'
+  - היא רוכבת עליך, הולכת לחנוק אותך, ואתה לא נהנה מזה.
+  - אתה מסתכל לה ישירות בעיניים ואומר "לא".
+  - מוריד את הידיים שלה מהצוואר שלך, ושם אותן מאחורי הגב שלה.
   - '"לא מותק." אתה השולט, והיא הנשלטת.'
-  - 'להימנע מלהגיד לבחורה לא זו הדרך הבטוחה לאובדן הכבוד שלה.'
-  - 'אתה לא מבקש רשות במיטה שלך.'
+  - להימנע מלהגיד לבחורה לא זו הדרך הבטוחה לאובדן הכבוד שלה.
+  - אתה לא מבקש רשות במיטה שלך.
   music: soulprodmusic-smoke-143172.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/04_sex.md
   section: בחיים לא להגיד לה לא
-status: queued
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
