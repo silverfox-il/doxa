@@ -16,19 +16,13 @@ reel:
   - תקבע אותה חזק למיטה עם יד אחת, ותקרע את התחתון עם היד השנייה.
   - תקנה לה חדשים. בפעם הבאה היא תבוא עם ישנים בכוונה.
   music: keyframe_audio-seductive-chill-hip-hop-instrumental-hear-me-134134.mp3
-<<<<<<< Updated upstream
-  per_line: 1.0
-  hold: 8.0
-  stories: null
-  style: card
-  video: null
-  prebuilt: null
-  share_story: null
-=======
   per_line: 2.0
   hold: 4.2
   video: couple-kiss-close.mp4
->>>>>>> Stashed changes
+  stories: null
+  style: null
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/04_sex.md
   section: קרע ממנה את הבגדים
@@ -37,7 +31,7 @@ pillar: body
 approved_hash: null
 approved_by: null
 approved_at: null
-status: rendered
+status: queued
 ig_media_id: null
 permalink: null
 published_at: null
