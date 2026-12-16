@@ -17,6 +17,7 @@ reel:
   - וזה עושה רעש. עוד אלמנט של ריגוש.
   - שהשכנים ידעו שאתה בבית.
   music: gr0za-rnb-rnb-type-beat-561707.mp3
+<<<<<<< Updated upstream
   per_line: 1.0
   hold: 8.0
   stories: null
@@ -24,6 +25,11 @@ reel:
   video: null
   prebuilt: null
   share_story: null
+=======
+  per_line: 2.0
+  hold: 4.2
+  video: man-holds-her-behind.mp4
+>>>>>>> Stashed changes
 source:
   file: old_clean/04_sex.md
   section: תדביק אותה לדלת

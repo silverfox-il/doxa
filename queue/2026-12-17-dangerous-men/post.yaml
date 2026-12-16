@@ -17,6 +17,7 @@ reel:
   - בהעדר דומיננטיות אין שום משיכה מינית, וזה לא משנה כמה טוב אתה נראה או כמה כסף אתה עושה.
   - נחמד זה לא אופי. זה תירוץ.
   music: nveravetyanmusic-rnb-hip-hop-149310.mp3
+<<<<<<< Updated upstream
   per_line: 1.0
   hold: 8.0
   stories: null
@@ -24,6 +25,11 @@ reel:
   video: null
   prebuilt: null
   share_story: null
+=======
+  per_line: 2.0
+  hold: 4.2
+  video: couple-dance-spotlight.mp4
+>>>>>>> Stashed changes
 source:
   file: old_clean/04_sex.md
   section: דומיננטיות

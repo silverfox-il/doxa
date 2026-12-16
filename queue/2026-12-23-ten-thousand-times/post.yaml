@@ -16,6 +16,7 @@ reel:
   - 'אלא אם כן תתבל: תנוחות, מקומות, פטישים, אביזרים, דיבור מלוכלך, משחקי תפקידים.'
   - האפשרויות תלויות בדמיון שלך. אל תתבייש להשתמש בו.
   music: soulprodmusic-smoke-143172.mp3
+<<<<<<< Updated upstream
   per_line: 1.0
   hold: 8.0
   stories: null
@@ -23,6 +24,11 @@ reel:
   video: null
   prebuilt: null
   share_story: null
+=======
+  per_line: 2.0
+  hold: 4.2
+  video: couple-silhouette-kiss.mp4
+>>>>>>> Stashed changes
 source:
   file: old_clean/04_sex.md
   section: גיוון
