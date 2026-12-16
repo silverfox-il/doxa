@@ -1,6 +1,6 @@
 id: 2026-12-17-card-like-a-rag
 publish_at: 2026-12-17 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא יצאה לדייט עם בחור, והוא הקסים אותה כל הלילה.
@@ -29,9 +29,9 @@ source:
   section: כמו סחבה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:d5a28ee4f0f079195d83fb35f9af386fef2f5259c2128398488998657e74a131
+approved_by: owner
+approved_at: '2026-12-16T20:02:35+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

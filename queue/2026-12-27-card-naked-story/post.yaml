@@ -1,6 +1,6 @@
 id: 2026-12-27-card-naked-story
 publish_at: 2026-12-27 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא מעלה סטורי מהים, תחת, ציצי בולט, מכל הזוויות הכי מחרמנות.
@@ -28,9 +28,9 @@ source:
   section: בחיים אל תגיב על סטורי ערום
 format: null
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:769f143c03ca1cc2abf1f8218761c1fed3a2aefa54631e41f24a26a4eaa743a6
+approved_by: owner
+approved_at: '2026-12-16T20:02:50+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

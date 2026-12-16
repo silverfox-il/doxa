@@ -1,6 +1,6 @@
 id: 2026-12-20-count-out-loud
 publish_at: 2026-12-20 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   תמצא משהו להעניש אותה עליו.
@@ -29,9 +29,9 @@ source:
   section: הפלקות
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:da975823eff4d12e85fa6c9b293e57d2b8231d765416f6b73d84ab5c32c80c64
+approved_by: owner
+approved_at: '2026-12-16T20:02:41+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

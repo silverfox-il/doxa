@@ -1,6 +1,6 @@
 id: 2026-12-19-against-the-door
 publish_at: 2026-12-19 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא עומדת עם הגב לדלת. תפוס אותה, תרים, ותדביק אותה לדלת.
@@ -29,9 +29,9 @@ source:
   section: תדביק אותה לדלת
 format: null
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:67551c6a38f25fb39e74c527001cfd253d91604de16de37edb6f16a91f882cd0
+approved_by: owner
+approved_at: '2026-12-16T20:02:39+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

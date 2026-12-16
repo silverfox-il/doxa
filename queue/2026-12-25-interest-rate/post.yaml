@@ -1,6 +1,6 @@
 id: 2026-12-25-interest-rate
 publish_at: 2026-12-25 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אל תמהר להגיב לה.
@@ -28,9 +28,9 @@ source:
   section: למהר להגיב
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:8ddae629bd0a36a81c0bf580dcb2c21fc4baf320a49c94e05d225313eb250347
+approved_by: owner
+approved_at: '2026-12-16T20:02:48+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

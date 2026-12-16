@@ -1,6 +1,6 @@
 id: 2026-12-20-card-go-make-coffee
 publish_at: 2026-12-20 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   תתנשק איתה כשאתה מדביק אותה לקיר, ואז תעזוב ותלך לעשות משהו אחר. (לא יודע, לך תכין קפה.)
@@ -28,9 +28,9 @@ source:
   section: לא להגיד לה לא
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:d7fb4f83ae4dea2f4f3dad0ad0da57c3727553485f17a04f8ea79ada399d1f7b
+approved_by: owner
+approved_at: '2026-12-16T20:02:40+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

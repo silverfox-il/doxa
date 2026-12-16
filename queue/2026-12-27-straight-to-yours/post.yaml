@@ -1,6 +1,6 @@
 id: 2026-12-27-straight-to-yours
 publish_at: 2026-12-27 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "בואי ניפגש לסיבוב, ונחליט אחר כך לאן לזרום."
@@ -28,9 +28,9 @@ source:
   section: מט סנדלרים
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:c88029470ff277a674cc6e53e5fe46f3a583a4587c50ab88ad9c20dac8032153
+approved_by: owner
+approved_at: '2026-12-16T20:02:50+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2026-12-23-ten-thousand-times
 publish_at: 2026-12-23 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   יכולה להיות לך אישה אחת שתZיין עשרות אלפי פעמים,
@@ -28,9 +28,9 @@ source:
   section: גיוון
 format: null
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:19ae5098a87d7ff449b1651de4fbf303c7d824598870ee662409ebfbb79e38ee
+approved_by: owner
+approved_at: '2026-12-16T20:02:45+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

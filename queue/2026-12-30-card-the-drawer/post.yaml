@@ -1,6 +1,6 @@
 id: 2026-12-30-card-the-drawer
 publish_at: 2026-12-30 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   לפני שאתה יוצא לדייט, הדירה שלך נקייה.
@@ -29,9 +29,9 @@ source:
   section: תכנון
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:026de2d18e54e7b88f75d7bb852c27d2ea3c86fa14d52f2428af67a42e189fda
+approved_by: owner
+approved_at: '2026-12-16T20:02:54+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

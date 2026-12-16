@@ -1,6 +1,6 @@
 id: 2026-12-26-card-openers
 publish_at: 2026-12-26 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   פתיחים שהיא עונה עליהם:
@@ -29,9 +29,9 @@ source:
   section: פתיחים
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:535d1b23e848db364d29ae0c3ebb27769ebd3fb59ef028bd6a99ca9cc0d6ee2b
+approved_by: owner
+approved_at: '2026-12-16T20:02:48+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

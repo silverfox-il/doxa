@@ -1,6 +1,6 @@
 id: 2026-12-28-card-left-on-seen
 publish_at: 2026-12-28 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   שאלת אותה שאלה והיא לא הגיבה? הצעת לה לצאת והיא לא הגיבה?
@@ -28,9 +28,9 @@ source:
   section: דאבל טקסט
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:8fd842beb85feceab3c088bfe9fe0e21f70e26e3b1b47a8d660ab0dab176db24
+approved_by: owner
+approved_at: '2026-12-16T20:02:51+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2026-12-29-card-get-blocked
 publish_at: 2026-12-29 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אתה תקבל לא מעט חסימות, יקראו לך "דוש".
@@ -28,9 +28,9 @@ source:
   section: הלהביור
 format: null
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:9a689285d80f334398a41c8d2c16c7439bf7dd9ea7b1df850642a1b12d0bb6b8
+approved_by: owner
+approved_at: '2026-12-16T20:02:53+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

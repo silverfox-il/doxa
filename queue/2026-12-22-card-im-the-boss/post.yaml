@@ -1,6 +1,6 @@
 id: 2026-12-22-card-im-the-boss
 publish_at: 2026-12-22 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא רוכבת עליך, הולכת לחנוק אותך, ואתה לא נהנה מזה.
@@ -30,9 +30,9 @@ source:
   section: בחיים לא להגיד לה לא
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:357d67125ac4047424582e61c5cc9270078b6709c16227380f81aa211ea38761
+approved_by: owner
+approved_at: '2026-12-16T20:02:43+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

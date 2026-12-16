@@ -1,6 +1,6 @@
 id: 2026-12-23-card-i-have-work
 publish_at: 2026-12-23 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אתה לא חייב לZיין אותה כל הזמן שהיא רוצה.
@@ -29,9 +29,9 @@ source:
   section: לדחות אותה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:1d72d02920a67e6b0b00c4a2798ac6de33d25c011afbcc462dc378355c6f3be3
+approved_by: owner
+approved_at: '2026-12-16T20:02:44+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

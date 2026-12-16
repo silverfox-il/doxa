@@ -1,6 +1,6 @@
 id: 2026-12-21-card-be-honest
 publish_at: 2026-12-21 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אין לך הרבה ניסיון, ואתה שואל את עצמך "איך אני אמור להוביל?"
@@ -30,9 +30,9 @@ source:
   section: לא להוביל אותה
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:7c7080d287faace3bc1f34725781be010686ae0857ac3545abc2ec33f34e3d29
+approved_by: owner
+approved_at: '2026-12-16T20:02:41+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

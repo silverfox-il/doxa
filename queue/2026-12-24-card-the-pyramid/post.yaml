@@ -1,6 +1,6 @@
 id: 2026-12-24-card-the-pyramid
 publish_at: 2026-12-24 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   כל העולם ואשתו יכולים לכתוב לה באינבוקס של האינסטגרם.
@@ -29,9 +29,9 @@ source:
   section: פירמידת האקסקלוסיביות
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:425966812aced856621d9c35200e70ba91642310382eeb7f4af8bed74cf412f1
+approved_by: owner
+approved_at: '2026-12-16T20:02:46+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
