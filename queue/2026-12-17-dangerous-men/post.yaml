@@ -1,25 +1,42 @@
 id: 2026-12-17-dangerous-men
 publish_at: 2026-12-17 20:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   גברים מסוכנים, גברים עם כוח, סוחרי סמים, עבריינים, אנשי עסקים עשירים.
 
   מסכים או לא? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'גברים מסוכנים, גברים עם כוח, סוחרי סמים, עבריינים, אנשי עסקים עשירים.'
-  - 'מה לכולם יש במשותף?'
-  - 'מאחורי כל אחד מהם יש מידה מסוימת של דומיננטיות.'
-  - 'בהעדר דומיננטיות אין שום משיכה מינית, וזה לא משנה כמה טוב אתה נראה או כמה כסף אתה עושה.'
-  - 'נחמד זה לא אופי. זה תירוץ.'
+  - גברים מסוכנים, גברים עם כוח, סוחרי סמים, עבריינים, אנשי עסקים עשירים.
+  - מה לכולם יש במשותף?
+  - מאחורי כל אחד מהם יש מידה מסוימת של דומיננטיות.
+  - בהעדר דומיננטיות אין שום משיכה מינית, וזה לא משנה כמה טוב אתה נראה או כמה כסף אתה עושה.
+  - נחמד זה לא אופי. זה תירוץ.
   music: nveravetyanmusic-rnb-hip-hop-149310.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/04_sex.md
   section: דומיננטיות
-status: queued
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

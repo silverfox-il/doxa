@@ -1,25 +1,42 @@
 id: 2026-12-22-nice-guy
 publish_at: 2026-12-22 20:00
+approved: false
 mode: reel
-pillar: mind
 caption: |-
   אתה גבר נחמד, ו"תהיה דומיננטי" נשמע לך לא ישים.
 
   זה מפורט בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'אתה גבר נחמד, ו"תהיה דומיננטי" נשמע לך לא ישים.'
-  - 'אתה כנראה חושב שאתה עושה משהו פסול ולא בסדר. זה לא המצב.'
-  - 'הבחורה שאיתך אולי לא תגיד לך את זה, אבל היא רוצה להיות נשלטת על ידי זכר אלפא.'
-  - 'ואם היא נכנסת איתך למיטה עכשיו, היא מאמינה באמת ובתמים שאתה כזה.'
-  - 'אל תאכזב אותה.'
+  - אתה גבר נחמד, ו"תהיה דומיננטי" נשמע לך לא ישים.
+  - אתה כנראה חושב שאתה עושה משהו פסול ולא בסדר. זה לא המצב.
+  - הבחורה שאיתך אולי לא תגיד לך את זה, אבל היא רוצה להיות נשלטת על ידי זכר אלפא.
+  - ואם היא נכנסת איתך למיטה עכשיו, היא מאמינה באמת ובתמים שאתה כזה.
+  - אל תאכזב אותה.
   music: the_mountain-hip-hop-soul-317779.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/04_sex.md
   section: איך להיות יותר דומיננטי אם אתה נייס גאי
-status: queued
+format: null
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

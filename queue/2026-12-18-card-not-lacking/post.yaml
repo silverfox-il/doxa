@@ -1,25 +1,42 @@
 id: 2026-12-18-card-not-lacking
 publish_at: 2026-12-18 10:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   גברים עשירים, אתלטיים, כריזמטיים ומצחיקים לא חסר.
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'גברים עשירים, אתלטיים, כריזמטיים ומצחיקים לא חסר.'
-  - 'גברים עשירים, אתלטיים, כריזמטיים, מצחיקים וכאלה שיודעים לZיין הם נדירים.'
-  - 'נשים יעלימו עין מהרבה דברים אם אתה טוב במיטה.'
-  - 'מה אין להן? Sקס טוב.'
+  - גברים עשירים, אתלטיים, כריזמטיים ומצחיקים לא חסר.
+  - גברים עשירים, אתלטיים, כריזמטיים, מצחיקים וכאלה שיודעים לZיין הם נדירים.
+  - נשים יעלימו עין מהרבה דברים אם אתה טוב במיטה.
+  - מה אין להן? Sקס טוב.
   - 'אחרי מאות נשים אני אומר לך: זה המטבע היחיד שלא נשחק.'
   music: mondamusic-dark-trap-491674.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/04_sex.md
   section: לא חסר
-status: queued
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
