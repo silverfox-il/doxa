@@ -1,0 +1,24 @@
+id: 2026-12-25-interest-rate
+publish_at: 2026-12-25 20:00
+mode: reel
+pillar: mind
+caption: |-
+  אל תמהר להגיב לה.
+
+  איזה משפט פה תפס אותך? תכתוב בתגובות.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - 'אל תמהר להגיב לה.'
+  - 'תתאים את זמן התגובה שלך לשלה, פלוס ריבית של כמה דקות.'
+  - 'תראה עסוק ועם חיים.'
+  - 'גבר שעונה תוך שנייה מודיע לה שאין לו חיים.'
+  music: alex-morgan-dark-trap-lazy-beat-instrumental-587390.mp3
+  per_line: 2.0
+  hold: 4.2
+  video: her-phone-bed-night.mp4
+source:
+  file: old_clean/02_dating.md
+  section: למהר להגיב
+status: queued

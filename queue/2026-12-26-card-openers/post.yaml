@@ -1,0 +1,25 @@
+id: 2026-12-26-card-openers
+publish_at: 2026-12-26 10:00
+mode: reel
+pillar: dating
+caption: |-
+  פתיחים שהיא עונה עליהם:
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - 'פתיחים שהיא עונה עליהם:'
+  - '"את יכולה לשלוח הודעה, אני לא נושך. כרגע לפחות."'
+  - '"תודה על הלייקים, אבל מה אני אעשה איתם?"'
+  - '"מסכן האקס שלך. בטח מיררת לו את החיים."'
+  - '"אני יותר מדי בוטה בשבילך. את צריכה ילד טוב."'
+  music: vaitsez-dark-dark-beat-620108.mp3
+  per_line: 1.0
+  hold: 8.0
+  style: card
+source:
+  file: old_clean/02_dating.md
+  section: פתיחים
+status: queued

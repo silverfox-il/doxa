@@ -1,0 +1,25 @@
+id: 2026-12-30-card-the-drawer
+publish_at: 2026-12-30 10:00
+mode: reel
+pillar: dating
+caption: |-
+  לפני שאתה יוצא לדייט, הדירה שלך נקייה.
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - 'לפני שאתה יוצא לדייט, הדירה שלך נקייה.'
+  - 'יש בר מצויד, תירוץ להביא אותה אליך הביתה.'
+  - 'יש קונדומים במגירה ליד המיטה, כדי שתחליק אותם בלי שום סרבול.'
+  - '"אם אתה לא מצליח לתכנן, תתכונן להיכשל."'
+  - 'גבר שמחפש קונדום באמצע הלילה כבר הפסיד.'
+  music: the_mountain-hip-hop-soul-317779.mp3
+  per_line: 1.0
+  hold: 8.0
+  style: card
+source:
+  file: old_clean/02_dating.md
+  section: תכנון
+status: queued
