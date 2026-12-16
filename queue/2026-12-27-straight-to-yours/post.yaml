@@ -1,24 +1,41 @@
 id: 2026-12-27-straight-to-yours
 publish_at: 2026-12-27 20:00
+approved: false
 mode: reel
-pillar: mind
 caption: |-
   "בואי ניפגש לסיבוב, ונחליט אחר כך לאן לזרום."
 
   תגיב "בפנים" אם אתה מתחיל היום.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
   - '"בואי ניפגש לסיבוב, ונחליט אחר כך לאן לזרום."'
-  - 'אתה אוסף אותה, מפלרטט כמה דקות, ושותל לה רעיון לעשות משהו אצלך.'
-  - 'מרפסת עם נוף, ג''קוזי, בר קוקטיילים, אתה יודע להכין משהו טוב לאכול.'
-  - 'ככל שההצעה מושכת יותר, ככה היא מרגישה פחות Zונה.'
+  - אתה אוסף אותה, מפלרטט כמה דקות, ושותל לה רעיון לעשות משהו אצלך.
+  - מרפסת עם נוף, ג'קוזי, בר קוקטיילים, אתה יודע להכין משהו טוב לאכול.
+  - ככל שההצעה מושכת יותר, ככה היא מרגישה פחות Zונה.
   music: gr0za-rnb-rnb-type-beat-561707.mp3
   per_line: 2.0
   hold: 4.2
+  stories: null
+  style: null
   video: her-stockings-bed.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/02_dating.md
   section: מט סנדלרים
-status: queued
+format: null
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

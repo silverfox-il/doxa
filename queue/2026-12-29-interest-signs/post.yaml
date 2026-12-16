@@ -1,24 +1,41 @@
 id: 2026-12-29-interest-signs
 publish_at: 2026-12-29 20:00
+approved: false
 mode: reel
-pillar: mind
 caption: |-
   שולחת הודעה ראשונה. עונה מהר. מושכת מילים, כןןןן, בטחחחח.
 
   איזה משפט פה תפס אותך? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'שולחת הודעה ראשונה. עונה מהר. מושכת מילים, כןןןן, בטחחחח.'
-  - 'צוחקת משטויות, שואלת אותך הרבה שאלות, עושה לייק לכל סטורי שלך.'
-  - 'יש לך את זה? אתה כבר לא מנהל איתה שיחה.'
-  - 'אתה קובע איתה. אצלך.'
+  - שולחת הודעה ראשונה. עונה מהר. מושכת מילים, כןןןן, בטחחחח.
+  - צוחקת משטויות, שואלת אותך הרבה שאלות, עושה לייק לכל סטורי שלך.
+  - יש לך את זה? אתה כבר לא מנהל איתה שיחה.
+  - אתה קובע איתה. אצלך.
   music: vaitsez-dark-dark-beat-620108.mp3
   per_line: 2.0
   hold: 4.2
+  stories: null
+  style: null
   video: her-back-underwear.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/02_dating.md
   section: סממני עניין בהתכתבות
-status: queued
+format: null
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

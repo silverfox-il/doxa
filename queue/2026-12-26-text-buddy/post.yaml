@@ -1,24 +1,41 @@
 id: 2026-12-26-text-buddy
 publish_at: 2026-12-26 20:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   הרבה נשים אוהבות לבזבז זמן ולהפוך גברים לידידי הודעות.
 
   זה מפורט בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'הרבה נשים אוהבות לבזבז זמן ולהפוך גברים לידידי הודעות.'
-  - 'נשים מקבלות החלטות מהר ממה שאתה חושב. היא כבר יודעת את התשובה לגביך.'
-  - 'לחכות עם ההצעה רק דוחה את הבלתי נמנע.'
-  - 'שלוש שעות צ''אט זה לא חיזור. זה מוקד שירות.'
+  - הרבה נשים אוהבות לבזבז זמן ולהפוך גברים לידידי הודעות.
+  - נשים מקבלות החלטות מהר ממה שאתה חושב. היא כבר יודעת את התשובה לגביך.
+  - לחכות עם ההצעה רק דוחה את הבלתי נמנע.
+  - שלוש שעות צ'אט זה לא חיזור. זה מוקד שירות.
   music: kulakovka-dark-trap-304356.mp3
   per_line: 2.0
   hold: 4.2
+  stories: null
+  style: null
   video: her-red-light.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/02_dating.md
   section: לא לחתור מהר לדייט
-status: queued
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

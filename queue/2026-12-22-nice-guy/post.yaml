@@ -19,9 +19,9 @@ reel:
   music: the_mountain-hip-hop-soul-317779.mp3
   per_line: 2.0
   hold: 4.2
-  video: couple-embrace-close.mp4
   stories: null
   style: null
+  video: couple-embrace-close.mp4
   prebuilt: null
   share_story: null
 source:
@@ -32,7 +32,7 @@ pillar: mind
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null

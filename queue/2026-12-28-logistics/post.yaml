@@ -1,24 +1,41 @@
 id: 2026-12-28-logistics
 publish_at: 2026-12-28 20:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   כמה ברים קרובים לבית שלך?
 
   מסכים או לא? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'כמה ברים קרובים לבית שלך?'
-  - 'ככל שיש לה יותר זמן לחשוב ולעבור מהמוח הרגשי שלה חזרה למוח הלוגי, הסיכויים שלך יורדים.'
-  - 'במהלך הדייט אתה מחמם אותה. אל תיתן לה חצי שעה בפקקים להתקרר.'
-  - 'הדייט הכי טוב נגמר מאה מטר מהמיטה שלך.'
+  - כמה ברים קרובים לבית שלך?
+  - ככל שיש לה יותר זמן לחשוב ולעבור מהמוח הרגשי שלה חזרה למוח הלוגי, הסיכויים שלך יורדים.
+  - במהלך הדייט אתה מחמם אותה. אל תיתן לה חצי שעה בפקקים להתקרר.
+  - הדייט הכי טוב נגמר מאה מטר מהמיטה שלך.
   music: mondamusic-dark-trap-491674.mp3
   per_line: 2.0
   hold: 4.2
+  stories: null
+  style: null
   video: kiss-mark-shoulder.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/02_dating.md
   section: לוגיסטיקה
-status: queued
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

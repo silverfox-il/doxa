@@ -1,24 +1,41 @@
 id: 2026-12-27-card-naked-story
 publish_at: 2026-12-27 10:00
+approved: false
 mode: reel
-pillar: body
 caption: |-
   היא מעלה סטורי מהים, תחת, ציצי בולט, מכל הזוויות הכי מחרמנות.
 
   הכל כתוב בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'היא מעלה סטורי מהים, תחת, ציצי בולט, מכל הזוויות הכי מחרמנות.'
-  - 'בחיים אל תגיב לסטורי כזה.'
-  - 'זה מבחן שנועד לסנן את כל החרמנים, הנזקקים וחסרי השליטה העצמית.'
-  - 'סטורי מהאמבטיה? "הטלפון שלך ייפול למים, ואני לא אקנה לך חדש."'
+  - היא מעלה סטורי מהים, תחת, ציצי בולט, מכל הזוויות הכי מחרמנות.
+  - בחיים אל תגיב לסטורי כזה.
+  - זה מבחן שנועד לסנן את כל החרמנים, הנזקקים וחסרי השליטה העצמית.
+  - סטורי מהאמבטיה? "הטלפון שלך ייפול למים, ואני לא אקנה לך חדש."
   music: keyframe_audio-seductive-chill-hip-hop-instrumental-hear-me-134134.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/02_dating.md
   section: בחיים אל תגיב על סטורי ערום
-status: queued
+format: null
+pillar: body
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

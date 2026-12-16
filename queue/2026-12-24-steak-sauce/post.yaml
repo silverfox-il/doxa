@@ -1,24 +1,41 @@
 id: 2026-12-24-steak-sauce
 publish_at: 2026-12-24 20:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   אתה לא מחמם אותה בטקסט. אתה מחמם אותה בחיים האמיתיים.
 
   מסכים או לא? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'אתה לא מחמם אותה בטקסט. אתה מחמם אותה בחיים האמיתיים.'
-  - 'תנהל איתה שיחה קלילה, תוסיף פלרטוט במידה, ובעיקר תקדם עניינים.'
-  - 'ואם השיחה מתחממת, ויש אווירה של Sקס מהרגע להרגע? אל תייבש אותה.'
-  - 'תכה בברזל כל עוד הוא לוהט.'
+  - אתה לא מחמם אותה בטקסט. אתה מחמם אותה בחיים האמיתיים.
+  - תנהל איתה שיחה קלילה, תוסיף פלרטוט במידה, ובעיקר תקדם עניינים.
+  - ואם השיחה מתחממת, ויש אווירה של Sקס מהרגע להרגע? אל תייבש אותה.
+  - תכה בברזל כל עוד הוא לוהט.
   music: nveravetyanmusic-rnb-hip-hop-149310.mp3
   per_line: 2.0
   hold: 4.2
+  stories: null
+  style: null
   video: her-phone-bed-typing.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/02_dating.md
   section: תזהר מאובר פלרטוט
-status: queued
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

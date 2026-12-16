@@ -1,24 +1,41 @@
 id: 2026-12-25-card-whats-up
 publish_at: 2026-12-25 10:00
+approved: false
 mode: reel
-pillar: body
 caption: |-
   "הי, מה קורה?" "מאיפה את?" "מה עושה בחיים?"
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
   - '"הי, מה קורה?" "מאיפה את?" "מה עושה בחיים?"'
-  - 'היא לא יודעת מי אתה, והיא בטוחה שלא באמת אכפת לך מה קורה איתה.'
-  - 'למה לעזאזל שהיא תענה בהתלהבות לשאלות שהיא מקבלת מעשרים, שלושים גברים ביום?'
-  - 'ו"יא שווה" עם אימוג''י של מאוהב? עוד גבר אקראי שחולה לה על התחת רק מעצם זה שיש לה Kוס.'
+  - היא לא יודעת מי אתה, והיא בטוחה שלא באמת אכפת לך מה קורה איתה.
+  - למה לעזאזל שהיא תענה בהתלהבות לשאלות שהיא מקבלת מעשרים, שלושים גברים ביום?
+  - ו"יא שווה" עם אימוג'י של מאוהב? עוד גבר אקראי שחולה לה על התחת רק מעצם זה שיש לה Kוס.
   music: mondamusic-dark-trap-491674.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/02_dating.md
   section: פתיחים טעויות נפוצות
-status: queued
+format: null
+pillar: body
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

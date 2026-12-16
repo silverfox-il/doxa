@@ -1,24 +1,41 @@
 id: 2026-12-30-dont-lick
 publish_at: 2026-12-30 20:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   בחיים אל תכתוב לה מגילות ונאומים ארוכים.
 
   זה מפורט בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'בחיים אל תכתוב לה מגילות ונאומים ארוכים.'
-  - 'היא מריחה נזקקות כשאתה משקיע הרבה טקסט כדי לינוק ממנה אישור.'
-  - 'אל תחמיא לה יותר מדי, אל תלקק, אל תרצה, אל תלך על ביצים.'
-  - 'תסתלבט עליה. תטריל אותה.'
+  - בחיים אל תכתוב לה מגילות ונאומים ארוכים.
+  - היא מריחה נזקקות כשאתה משקיע הרבה טקסט כדי לינוק ממנה אישור.
+  - אל תחמיא לה יותר מדי, אל תלקק, אל תרצה, אל תלך על ביצים.
+  - תסתלבט עליה. תטריל אותה.
   music: keyframe_audio-seductive-chill-hip-hop-instrumental-hear-me-134134.mp3
   per_line: 2.0
   hold: 4.2
+  stories: null
+  style: null
   video: her-vinyl-bodysuit.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/02_dating.md
   section: לתת לה יותר מדי ולידציה
-status: queued
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

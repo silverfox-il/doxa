@@ -19,9 +19,9 @@ reel:
   music: gr0za-rnb-rnb-type-beat-561707.mp3
   per_line: 2.0
   hold: 4.2
-  video: man-holds-her-behind.mp4
   stories: null
   style: null
+  video: man-holds-her-behind.mp4
   prebuilt: null
   share_story: null
 source:
@@ -32,7 +32,7 @@ pillar: body
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null
