@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-16-card-we-continue` at 2026-12-16 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -29,7 +29,7 @@
 | 2026-12-14 | `2026-12-14-morning-after` | ✅ | rendered | — | — |
 | 2026-12-14 | `2026-12-14-five-ways-deeper` | ✅ | published | [link](https://www.instagram.com/p/Dg9ZQs3EWW6/) | — |
 | 2026-12-14 | `2026-12-14-card-thumbs-up` | ✅ | rendered | — | — |
-| 2026-12-13 | `2026-12-13-the-drawer` | ✅ | publishing | — | — |
+| 2026-12-13 | `2026-12-13-the-drawer` | ✅ | published | [link](https://www.instagram.com/reel/DhAy1opNEe6/) | — |
 | 2026-12-13 | `2026-12-13-card-the-look` | ✅ | published | [link](https://www.instagram.com/reel/DhAASY-KdlG/) | — |
 | 2026-12-12 | `2026-12-12-out-of-the-shower` | ✅ | published | [link](https://www.instagram.com/reel/Dg-t5o8hG_c/) | — |
 | 2026-12-12 | `2026-12-12-five-pillars` | ✅ | published | [link](https://www.instagram.com/p/Dg5on1ZmREW/) | — |
