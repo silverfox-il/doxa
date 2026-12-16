@@ -1,0 +1,25 @@
+id: 2026-12-20-count-out-loud
+publish_at: 2026-12-20 20:00
+mode: reel
+pillar: dating
+caption: |-
+  תמצא משהו להעניש אותה עליו.
+
+  מסכים או לא? תכתוב בתגובות.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - 'תמצא משהו להעניש אותה עליו.'
+  - 'ואז תגרום לה לספור בקול, עד עשר, עד עשרים, כמה מכות שהחלטת לתת לה.'
+  - 'תשחק איתה. תגרום לה לחכות יותר בין מכה למכה.'
+  - '"את ילדה רעה, וילדות רעות צריך להעניש."'
+  - 'לגרום לה לרדת על הברכיים ולהפליק לה בתחת, זו דומיננטיות של גבר אלפא.'
+  music: mondamusic-dark-trap-491674.mp3
+  per_line: 1.0
+  hold: 8.0
+  style: card
+source:
+  file: old_clean/04_sex.md
+  section: הפלקות
+status: queued

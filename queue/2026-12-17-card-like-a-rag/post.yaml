@@ -1,42 +1,25 @@
 id: 2026-12-17-card-like-a-rag
 publish_at: 2026-12-17 10:00
-approved: false
 mode: reel
+pillar: dating
 caption: |-
   היא יצאה לדייט עם בחור, והוא הקסים אותה כל הלילה.
 
-  איזה משפט פה תפס אותך? תכתוב בתגובות.
+  תייג חבר שצריך לשמוע את זה.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
-slides: []
 reel:
   lines:
-  - היא יצאה לדייט עם בחור, והוא הקסים אותה כל הלילה.
-  - הוביל אותה ממקום בילוי אחד לאחר, החזיק את ידה כשהוא עובר דרך ההמון, דאג לחשבון בלי להציץ אפילו.
-  - היא חושבת לעצמה "סוף סוף מצאתי את עצמי עם אלפא אמיתי".
-  - אז הוא מביא אותה הביתה, ו... שוכב שם על המיטה כמו סחבה ומחכה שהיא תגיד לו מה לעשות.
-  - נשמע דפוק, לא?
+  - 'היא יצאה לדייט עם בחור, והוא הקסים אותה כל הלילה.'
+  - 'הוביל אותה ממקום בילוי אחד לאחר, החזיק את ידה כשהוא עובר דרך ההמון, דאג לחשבון בלי להציץ אפילו.'
+  - 'היא חושבת לעצמה "סוף סוף מצאתי את עצמי עם אלפא אמיתי".'
+  - 'אז הוא מביא אותה הביתה, ו... שוכב שם על המיטה כמו סחבה ומחכה שהיא תגיד לו מה לעשות.'
+  - 'נשמע דפוק, לא?'
   music: gr0za-rnb-rnb-type-beat-561707.mp3
   per_line: 1.0
   hold: 8.0
-  stories: null
   style: card
-  video: null
-  prebuilt: null
-  share_story: null
 source:
   file: old_clean/04_sex.md
   section: כמו סחבה
-format: null
-pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
-status: rendered
-ig_media_id: null
-permalink: null
-published_at: null
-error: null
-story_id: null
-story_error: null
-urgent: null
+status: queued
