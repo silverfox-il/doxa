@@ -17,8 +17,8 @@ reel:
   - ואם היא נכנסת איתך למיטה עכשיו, היא מאמינה באמת ובתמים שאתה כזה.
   - אל תאכזב אותה.
   music: the_mountain-hip-hop-soul-317779.mp3
-  per_line: 2.0
-  hold: 4.2
+  per_line: 0.8
+  hold: 9.0
   stories: null
   style: null
   video: couple-embrace-close.mp4
@@ -32,7 +32,7 @@ pillar: mind
 approved_hash: sha256:7c87827fcf485b295b10a00c4059c94a99399fbf643dde1f01da90842624a111
 approved_by: owner
 approved_at: '2026-12-16T20:02:44+02:00'
-status: rendered
+status: queued
 ig_media_id: null
 permalink: null
 published_at: null

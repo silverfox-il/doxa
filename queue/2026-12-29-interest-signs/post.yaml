@@ -16,8 +16,8 @@ reel:
   - יש לך את זה? אתה כבר לא מנהל איתה שיחה.
   - אתה קובע איתה. אצלך.
   music: vaitsez-dark-dark-beat-620108.mp3
-  per_line: 2.0
-  hold: 4.2
+  per_line: 0.8
+  hold: 9.0
   stories: null
   style: null
   video: her-back-underwear.mp4
@@ -31,7 +31,7 @@ pillar: mind
 approved_hash: sha256:068cae6ecde132886dfee1e5c376928fa0921e953bcb43c617c2d0aa9373b8fe
 approved_by: owner
 approved_at: '2026-12-16T20:02:53+02:00'
-status: rendered
+status: queued
 ig_media_id: null
 permalink: null
 published_at: null

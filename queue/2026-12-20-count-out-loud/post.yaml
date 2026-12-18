@@ -17,8 +17,8 @@ reel:
   - '"את ילדה רעה, וילדות רעות צריך להעניש."'
   - לגרום לה לרדת על הברכיים ולהפליק לה בתחת, זו דומיננטיות של גבר אלפא.
   music: mondamusic-dark-trap-491674.mp3
-  per_line: 2.0
-  hold: 4.2
+  per_line: 0.8
+  hold: 9.0
   stories: null
   style: null
   video: couple-bed-dim.mp4
@@ -32,7 +32,7 @@ pillar: dating
 approved_hash: sha256:da975823eff4d12e85fa6c9b293e57d2b8231d765416f6b73d84ab5c32c80c64
 approved_by: owner
 approved_at: '2026-12-16T20:02:41+02:00'
-status: rendered
+status: queued
 ig_media_id: null
 permalink: null
 published_at: null

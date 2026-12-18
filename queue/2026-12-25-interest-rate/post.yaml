@@ -16,8 +16,8 @@ reel:
   - תראה עסוק ועם חיים.
   - גבר שעונה תוך שנייה מודיע לה שאין לו חיים.
   music: alex-morgan-dark-trap-lazy-beat-instrumental-587390.mp3
-  per_line: 2.0
-  hold: 4.2
+  per_line: 0.8
+  hold: 9.0
   stories: null
   style: null
   video: her-phone-bed-night.mp4
@@ -31,7 +31,7 @@ pillar: mind
 approved_hash: sha256:8ddae629bd0a36a81c0bf580dcb2c21fc4baf320a49c94e05d225313eb250347
 approved_by: owner
 approved_at: '2026-12-16T20:02:48+02:00'
-status: rendered
+status: queued
 ig_media_id: null
 permalink: null
 published_at: null

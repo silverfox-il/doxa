@@ -16,8 +16,8 @@ reel:
   - מרפסת עם נוף, ג'קוזי, בר קוקטיילים, אתה יודע להכין משהו טוב לאכול.
   - ככל שההצעה מושכת יותר, ככה היא מרגישה פחות Zונה.
   music: gr0za-rnb-rnb-type-beat-561707.mp3
-  per_line: 2.0
-  hold: 4.2
+  per_line: 0.8
+  hold: 9.0
   stories: null
   style: null
   video: her-stockings-bed.mp4
@@ -31,7 +31,7 @@ pillar: mind
 approved_hash: sha256:c88029470ff277a674cc6e53e5fe46f3a583a4587c50ab88ad9c20dac8032153
 approved_by: owner
 approved_at: '2026-12-16T20:02:50+02:00'
-status: rendered
+status: queued
 ig_media_id: null
 permalink: null
 published_at: null

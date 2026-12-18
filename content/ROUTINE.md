@@ -48,7 +48,7 @@ git config user.email 333442913+silverfox-il@users.noreply.github.com
    תן יותר חיים לעמוד".** From D1 on, every week has 17 posts:
    - 7 card reels at `10:00`.
    - 7 text reels on a background clip at `20:00` (`video:`, no `style`, 6 lines,
-     `per_line 2.0`, `hold 4.2`). Same book wording as the cards. One clip per post,
+     `per_line 0.8`, `hold 9.0`; Efi 2026-12-18: lines come fast, long hold at the end to finish reading). Same book wording as the cards. One clip per post,
      never reused.
    - 3 carousels (`mode: render`, `format: bold`, 8 to 9 slides) at `15:00` on 3
      days, each one book section that is already a list or steps (for example "חמש
@@ -154,7 +154,7 @@ the most views and were approved (`2026-11-14-card-who-reacts`,
 - The clip must have **no faces**: a night drive, hands on a wheel, a watch, morning
   coffee, a gym from behind, a walk alone on the beach, a silhouette.
 - Up to 6 lines (the validator caps plain reels at 6).
-- Timing: `per_line 2.0`, `hold 4.2`, at most 6 lines (the reel must last 10 to 15 s).
+- Timing: `per_line 0.8`, `hold 9.0`, at most 6 lines. Lines come fast one after another, then a long hold so the viewer can finish reading (Efi, 2026-12-18).
 - Every clip is used once. If no unused faceless clip fits, add a free Pexels clip
   to `doxa-private/video/` and credit it in `video/CREDITS.md`. If you cannot, use
   a card reel instead.

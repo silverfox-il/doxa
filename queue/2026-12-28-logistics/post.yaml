@@ -16,8 +16,8 @@ reel:
   - במהלך הדייט אתה מחמם אותה. אל תיתן לה חצי שעה בפקקים להתקרר.
   - הדייט הכי טוב נגמר מאה מטר מהמיטה שלך.
   music: mondamusic-dark-trap-491674.mp3
-  per_line: 2.0
-  hold: 4.2
+  per_line: 0.8
+  hold: 9.0
   stories: null
   style: null
   video: kiss-mark-shoulder.mp4
@@ -31,7 +31,7 @@ pillar: status
 approved_hash: sha256:04d639c0c1b5761350a342f38b08d72978981cbaeec77a470b4e16d96349b1e1
 approved_by: owner
 approved_at: '2026-12-16T20:02:52+02:00'
-status: rendered
+status: queued
 ig_media_id: null
 permalink: null
 published_at: null

@@ -16,8 +16,8 @@ reel:
   - תקבע אותה חזק למיטה עם יד אחת, ותקרע את התחתון עם היד השנייה.
   - תקנה לה חדשים. בפעם הבאה היא תבוא עם ישנים בכוונה.
   music: keyframe_audio-seductive-chill-hip-hop-instrumental-hear-me-134134.mp3
-  per_line: 2.0
-  hold: 4.2
+  per_line: 0.8
+  hold: 9.0
   stories: null
   style: null
   video: couple-kiss-close.mp4
@@ -31,7 +31,7 @@ pillar: body
 approved_hash: sha256:051acc12b376a1b244eb30fa149940665d11a23625b7faef5df67745c0908260
 approved_by: owner
 approved_at: '2026-12-16T20:02:42+02:00'
-status: rendered
+status: queued
 ig_media_id: null
 permalink: null
 published_at: null

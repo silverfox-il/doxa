@@ -16,8 +16,8 @@ reel:
   - ואם השיחה מתחממת, ויש אווירה של Sקס מהרגע להרגע? אל תייבש אותה.
   - תכה בברזל כל עוד הוא לוהט.
   music: nveravetyanmusic-rnb-hip-hop-149310.mp3
-  per_line: 2.0
-  hold: 4.2
+  per_line: 0.8
+  hold: 9.0
   stories: null
   style: null
   video: her-phone-bed-typing.mp4
@@ -31,7 +31,7 @@ pillar: status
 approved_hash: sha256:b58795fd26a86c3e9a76ad62a9f71294389cbaeac5e4b67d2a3f6b78728b1af9
 approved_by: owner
 approved_at: '2026-12-16T20:02:47+02:00'
-status: rendered
+status: queued
 ig_media_id: null
 permalink: null
 published_at: null

@@ -16,8 +16,8 @@ reel:
   - גבר דומיננטי בלי רגש מתנהל כמו טכנאי, לוגי וקר, והבחורות נרתעות ממנו.
   - היא לא תקלה. היא רוצה שתאבד את הראש.
   music: alex-morgan-dark-trap-lazy-beat-instrumental-587390.mp3
-  per_line: 2.0
-  hold: 4.2
+  per_line: 0.8
+  hold: 9.0
   stories: null
   style: null
   video: her-hand-his-face.mp4
@@ -31,7 +31,7 @@ pillar: mind
 approved_hash: sha256:1289228fb369a5caff925ac17bf508a60f99b4e86535a4673f1fb8b338de4ca4
 approved_by: owner
 approved_at: '2026-12-16T20:02:38+02:00'
-status: rendered
+status: queued
 ig_media_id: null
 permalink: null
 published_at: null
