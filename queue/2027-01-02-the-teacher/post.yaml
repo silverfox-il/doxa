@@ -1,0 +1,24 @@
+id: 2027-01-02-the-teacher
+publish_at: 2027-01-02 20:00
+mode: reel
+pillar: status
+caption: |-
+  אל תסכים עם כל דבר שהיא אומרת רק כדי למצוא חן בעיניה.
+
+  זה מפורט בספר.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - 'אל תסכים עם כל דבר שהיא אומרת רק כדי למצוא חן בעיניה.'
+  - 'תבוא אליה מלמעלה. אתה יותר מנוסה ממנה, ראית יותר דברים ממנה.'
+  - 'אתה המורה, והיא התלמידה.'
+  - 'ובגיל שלנו, זה לא משחק. זה פשוט נכון.'
+  music: alex-morgan-dark-trap-lazy-beat-instrumental-587390.mp3
+  per_line: 0.8
+  hold: 9.0
+  video: wall-talk.mp4
+source:
+  file: old_clean/03_approach.md
+  section: תתקן אותה
+status: queued

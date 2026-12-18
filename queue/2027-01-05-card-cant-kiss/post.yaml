@@ -1,0 +1,25 @@
+id: 2027-01-05-card-cant-kiss
+publish_at: 2027-01-05 10:00
+mode: reel
+pillar: body
+caption: |-
+  נישקת אותה. "את תמיד מנשקת ככה?"
+
+  שמור את הפוסט. תחזור אליו כשתצטרך.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - 'נישקת אותה. "את תמיד מנשקת ככה?"'
+  - '"אממ, כן, למה?"'
+  - '"וואי וואי, אני צריך להתחיל לפחד." "למה?"'
+  - '"את לא יודעת לנשק, שתדעי."'
+  - 'אל תיתן לה את האישור שלך בחינם. תגרום לה להתאמץ.'
+  music: kulakovka-dark-trap-304356.mp3
+  per_line: 1.0
+  hold: 8.0
+  style: card
+source:
+  file: old_clean/03_approach.md
+  section: לגרום לה לרדוף אחרי האישור שלך
+status: queued

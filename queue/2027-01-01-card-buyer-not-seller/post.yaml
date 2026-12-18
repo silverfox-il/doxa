@@ -1,0 +1,24 @@
+id: 2027-01-01-card-buyer-not-seller
+publish_at: 2027-01-01 10:00
+mode: reel
+pillar: body
+caption: |-
+  לקוח נכנס לחנות רהיטים ובוחן אותם במבט לא הכי מרוצה, והמוכר חופר לו בנואשות.
+
+  שמור את הפוסט. תחזור אליו כשתצטרך.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - 'לקוח נכנס לחנות רהיטים ובוחן אותם במבט לא הכי מרוצה, והמוכר חופר לו בנואשות.'
+  - 'תזכור תמיד: אתה בצד הקונה, לא המוכר.'
+  - 'אתה לא בא לשכנע אותה. רק לבחון אם היא מתאימה לך.'
+  - 'תבוא בפריים כזה, והיא תתחיל להתאמץ בשבילך.'
+  music: mondamusic-dark-trap-491674.mp3
+  per_line: 1.0
+  hold: 8.0
+  style: card
+source:
+  file: old_clean/03_approach.md
+  section: שליטה
+status: queued

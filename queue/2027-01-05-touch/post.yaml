@@ -1,0 +1,24 @@
+id: 2027-01-05-touch
+publish_at: 2027-01-05 20:00
+mode: reel
+pillar: mind
+caption: |-
+  גבר סמכותי זה גבר שמשלב מגע.
+
+  איזה משפט פה תפס אותך? תכתוב בתגובות.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - 'גבר סמכותי זה גבר שמשלב מגע.'
+  - 'לחיצת יד, חיבוק, סיבוב.'
+  - 'תיקח לה את היד ופשוט תעביר אותה ממקום למקום.'
+  - 'רק בזה שאתה פיזי, אתה מראה שאתה בעמדה של כוח.'
+  music: gr0za-rnb-rnb-type-beat-561707.mp3
+  per_line: 0.8
+  hold: 9.0
+  video: couple-dancing-close.mp4
+source:
+  file: old_clean/03_approach.md
+  section: תשלב מגע
+status: queued

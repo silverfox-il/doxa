@@ -1,0 +1,24 @@
+id: 2026-12-31-come-here
+publish_at: 2026-12-31 20:00
+mode: reel
+pillar: status
+caption: |-
+  אתה מדבר בצורה פוקדת, לא כמו לפלף.
+
+  מסכים או לא? תכתוב בתגובות.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - 'אתה מדבר בצורה פוקדת, לא כמו לפלף.'
+  - '"בואי לפה." "שבי פה." "תעשי את זה ותגידי לי."'
+  - 'והקול שלך יורד בסוף המשפט, לא עולה.'
+  - 'גבר ששואל רשות לכל צעד מקבל מספר מזויף.'
+  music: gr0za-rnb-rnb-type-beat-561707.mp3
+  per_line: 0.8
+  hold: 9.0
+  video: bar-kiss.mp4
+source:
+  file: old_clean/03_approach.md
+  section: דבר בפקודות
+status: queued

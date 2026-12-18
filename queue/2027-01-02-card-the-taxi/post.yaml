@@ -1,0 +1,25 @@
+id: 2027-01-02-card-the-taxi
+publish_at: 2027-01-02 10:00
+mode: reel
+pillar: dating
+caption: |-
+  אתה בטיילת ורואה בחורה הולכת להיכנס למונית.
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - 'אתה בטיילת ורואה בחורה הולכת להיכנס למונית.'
+  - '"הי, עצרי הכל. אל תיכנסי למונית. תבואי איתי במקום."'
+  - 'תשעים ותשעה אחוז ינפנפו אותך.'
+  - 'אבל אחוז אחד יזרום, ויכול לצאת מזה אחלה סיפור, או אפילו Zיון.'
+  - 'ואם לא תזרום? אני מבטיח לך: שום דבר לא יקרה.'
+  music: keyframe_audio-seductive-chill-hip-hop-instrumental-hear-me-134134.mp3
+  per_line: 1.0
+  hold: 8.0
+  style: card
+source:
+  file: old_clean/03_approach.md
+  section: זרימה
+status: queued

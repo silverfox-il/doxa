@@ -1,0 +1,24 @@
+id: 2027-01-06-card-guilty-compliment
+publish_at: 2027-01-06 10:00
+mode: reel
+pillar: dating
+caption: |-
+  אל תחמיא לה כמו כל הגברים, בצורה בנאלית שנותנת לה יותר מדי ערך.
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+reel:
+  lines:
+  - 'אל תחמיא לה כמו כל הגברים, בצורה בנאלית שנותנת לה יותר מדי ערך.'
+  - 'תזרוק לה מחמאה ואשמה.'
+  - '"את חסרת אחריות, את יודעת? אני בקושי מכיר אותך ואני מתחיל לחבב אותך. את עושה את זה לכל גבר?"'
+  - '"תירגעי, כי אם תמשיכי לדבר ככה אני עוד אתאהב בך. תיזהרי."'
+  music: mondamusic-dark-trap-491674.mp3
+  per_line: 1.0
+  hold: 8.0
+  style: card
+source:
+  file: old_clean/03_approach.md
+  section: תחמיא בצורה מאשימה
+status: queued
