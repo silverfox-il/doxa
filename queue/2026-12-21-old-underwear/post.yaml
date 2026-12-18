@@ -1,6 +1,6 @@
 id: 2026-12-21-old-underwear
 publish_at: 2026-12-21 20:00
-approved: true
+approved: false
 mode: reel
 caption: |-
   כשהיא נדלקת לגמרי, ואתה שם לב שהיא לובשת תחתונים ישנים,
@@ -28,10 +28,10 @@ source:
   section: קרע ממנה את הבגדים
 format: null
 pillar: body
-approved_hash: sha256:051acc12b376a1b244eb30fa149940665d11a23625b7faef5df67745c0908260
-approved_by: owner
-approved_at: '2026-12-16T20:02:42+02:00'
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null

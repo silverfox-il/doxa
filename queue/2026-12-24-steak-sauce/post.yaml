@@ -1,6 +1,6 @@
 id: 2026-12-24-steak-sauce
 publish_at: 2026-12-24 20:00
-approved: true
+approved: false
 mode: reel
 caption: |-
   אתה לא מחמם אותה בטקסט. אתה מחמם אותה בחיים האמיתיים.
@@ -28,10 +28,10 @@ source:
   section: תזהר מאובר פלרטוט
 format: null
 pillar: status
-approved_hash: sha256:b58795fd26a86c3e9a76ad62a9f71294389cbaeac5e4b67d2a3f6b78728b1af9
-approved_by: owner
-approved_at: '2026-12-16T20:02:47+02:00'
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null
