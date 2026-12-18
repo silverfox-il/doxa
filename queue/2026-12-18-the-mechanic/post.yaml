@@ -1,6 +1,6 @@
 id: 2026-12-18-the-mechanic
 publish_at: 2026-12-18 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   הרבה גברים ניגשים לSקס כמו מכונאי רכב שבא לתקן תקלה.
@@ -28,9 +28,9 @@ source:
   section: רגש
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:ddd3723987105aca383ce1f64a0a96e85468e131821768630d038caa3a85e2a6
+approved_by: owner
+approved_at: '2026-12-18T18:24:15+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

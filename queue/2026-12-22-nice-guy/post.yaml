@@ -1,6 +1,6 @@
 id: 2026-12-22-nice-guy
 publish_at: 2026-12-22 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אתה גבר נחמד, ו"תהיה דומיננטי" נשמע לך לא ישים.
@@ -29,9 +29,9 @@ source:
   section: איך להיות יותר דומיננטי אם אתה נייס גאי
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:c48dd2d36c9d6dd6c7a233151d67b512ff54b381c592b614ab2266abd857826f
+approved_by: owner
+approved_at: '2026-12-18T18:24:23+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

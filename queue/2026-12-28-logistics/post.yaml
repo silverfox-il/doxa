@@ -1,6 +1,6 @@
 id: 2026-12-28-logistics
 publish_at: 2026-12-28 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   כמה ברים קרובים לבית שלך?
@@ -28,9 +28,9 @@ source:
   section: לוגיסטיקה
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:f598d3500685cccc796ff37b6bc130563d8e9c024e3d38cc793f6a9ddb106f31
+approved_by: owner
+approved_at: '2026-12-18T18:24:34+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

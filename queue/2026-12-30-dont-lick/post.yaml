@@ -1,6 +1,6 @@
 id: 2026-12-30-dont-lick
 publish_at: 2026-12-30 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   בחיים אל תכתוב לה מגילות ונאומים ארוכים.
@@ -28,9 +28,9 @@ source:
   section: לתת לה יותר מדי ולידציה
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:b8aa6e02d0ada35887d5b806f469fe60080100746f6708ddff14161926a22fae
+approved_by: owner
+approved_at: '2026-12-18T18:24:38+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

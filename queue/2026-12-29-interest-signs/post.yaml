@@ -1,6 +1,6 @@
 id: 2026-12-29-interest-signs
 publish_at: 2026-12-29 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   שולחת הודעה ראשונה. עונה מהר. מושכת מילים, כןןןן, בטחחחח.
@@ -28,9 +28,9 @@ source:
   section: סממני עניין בהתכתבות
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:60bc2f55535075b8d93a471e0a3be17dfbe786e3ff28fa56677fc8f837774ca8
+approved_by: owner
+approved_at: '2026-12-18T18:24:36+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

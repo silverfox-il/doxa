@@ -1,6 +1,6 @@
 id: 2026-12-26-text-buddy
 publish_at: 2026-12-26 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   הרבה נשים אוהבות לבזבז זמן ולהפוך גברים לידידי הודעות.
@@ -28,9 +28,9 @@ source:
   section: לא לחתור מהר לדייט
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:0a0ebe9e197eab50a7b1a9ce0ad2156d1e403fe00f8a085f8f21287c1fe36b5e
+approved_by: owner
+approved_at: '2026-12-18T18:24:31+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
