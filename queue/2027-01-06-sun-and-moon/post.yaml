@@ -1,24 +1,41 @@
 id: 2027-01-06-sun-and-moon
 publish_at: 2027-01-06 20:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   הגבר הוא השמש, הבחורה היא הירח. בלי השמש, הירח לא נראה.
 
   זה מפורט בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'הגבר הוא השמש, הבחורה היא הירח. בלי השמש, הירח לא נראה.'
-  - 'אתה לחוץ? גם היא תהיה לחוצה.'
-  - 'אתה רגוע, משעשע וקליל? היא תזרום.'
-  - 'אם אתה רוצה שיהיה מצחיק, תצחיק.'
+  - הגבר הוא השמש, הבחורה היא הירח. בלי השמש, הירח לא נראה.
+  - אתה לחוץ? גם היא תהיה לחוצה.
+  - אתה רגוע, משעשע וקליל? היא תזרום.
+  - אם אתה רוצה שיהיה מצחיק, תצחיק.
   music: nveravetyanmusic-rnb-hip-hop-149310.mp3
   per_line: 0.8
   hold: 9.0
+  stories: null
+  style: null
   video: her-lingerie-curtain.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/03_approach.md
   section: הגבר הוא השמש
-status: queued
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

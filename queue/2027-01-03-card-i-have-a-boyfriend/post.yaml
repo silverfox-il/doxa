@@ -1,24 +1,41 @@
 id: 2027-01-03-card-i-have-a-boyfriend
 publish_at: 2027-01-03 10:00
+approved: false
 mode: reel
-pillar: body
 caption: |-
   "הי, את נראית אש, ורק רציתי לבוא להגיד שלום."
 
   הכל כתוב בספר.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
   - '"הי, את נראית אש, ורק רציתי לבוא להגיד שלום."'
   - '"יש לי חבר. סורי."'
   - '"די נו, איך את עושה לי את זה? גם ככה יש לי בעיות שינה, איך אני אשן בלילה עכשיו?"'
-  - 'אם היא תקבל אותך, נפלא. אם לא, החיים שלך לא משתנים. אף אחד לא הולך להרוג אותך.'
+  - אם היא תקבל אותך, נפלא. אם לא, החיים שלך לא משתנים. אף אחד לא הולך להרוג אותך.
   music: music-for-videos-rnb-hip-hop-beat-150390.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/03_approach.md
   section: שעשוע עצמי
-status: queued
+format: null
+pillar: body
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

@@ -1,24 +1,41 @@
 id: 2027-01-01-cut-her-off
 publish_at: 2027-01-01 20:00
+approved: false
 mode: reel
-pillar: mind
 caption: |-
   היא מדברת על משהו לא כיפי שלא מוביל לשום מקום? תקטע אותה ותשנה נושא.
 
   איזה משפט פה תפס אותך? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'היא מדברת על משהו לא כיפי שלא מוביל לשום מקום? תקטע אותה ותשנה נושא.'
-  - 'אתה לא חייב להקשיב לכל מה שהיא אומרת. זו המציאות שלך, החוקים שלך.'
+  - היא מדברת על משהו לא כיפי שלא מוביל לשום מקום? תקטע אותה ותשנה נושא.
+  - אתה לא חייב להקשיב לכל מה שהיא אומרת. זו המציאות שלך, החוקים שלך.
   - '"זה לא מספיק טוב, בואי נדבר על משהו אחר."'
-  - 'והיא תתחיל לרדוף אחריך ולנסות להרשים אותך.'
+  - והיא תתחיל לרדוף אחריך ולנסות להרשים אותך.
   music: nveravetyanmusic-rnb-hip-hop-149310.mp3
   per_line: 0.8
   hold: 9.0
+  stories: null
+  style: null
   video: bar-talk-date.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/03_approach.md
   section: תקטע אותה
-status: queued
+format: null
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

@@ -1,24 +1,41 @@
 id: 2027-01-04-card-iron-law
 publish_at: 2027-01-04 10:00
+approved: false
 mode: reel
-pillar: dating
 caption: |-
   בכל אינטראקציה יש אחד שמגיב לשני יותר מהשני.
 
   תייג חבר שצריך לשמוע את זה.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'בכל אינטראקציה יש אחד שמגיב לשני יותר מהשני.'
-  - 'ומי שמגיב יותר נמצא בהכי פחות שליטה.'
-  - 'איך שהיא הגיבה אליך משפיע על איך שאתה מרגיש? הכוח אצלה.'
-  - 'אתה צריך להפוך לגבר הזה שנשים מגיבות אליו.'
+  - בכל אינטראקציה יש אחד שמגיב לשני יותר מהשני.
+  - ומי שמגיב יותר נמצא בהכי פחות שליטה.
+  - איך שהיא הגיבה אליך משפיע על איך שאתה מרגיש? הכוח אצלה.
+  - אתה צריך להפוך לגבר הזה שנשים מגיבות אליו.
   music: the_mountain-hip-hop-soul-317779.mp3
   per_line: 1.0
   hold: 8.0
+  stories: null
   style: card
+  video: null
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/03_approach.md
   section: חוק ברזל באינטראקציות
-status: queued
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

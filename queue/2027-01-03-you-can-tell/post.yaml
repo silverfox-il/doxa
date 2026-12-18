@@ -1,24 +1,41 @@
 id: 2027-01-03-you-can-tell
 publish_at: 2027-01-03 20:00
+approved: false
 mode: reel
-pillar: mind
 caption: |-
   נישקת אותה, והיא מחייכת.
 
   תגיב "בפנים" אם אתה מתחיל היום.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
-  - 'נישקת אותה, והיא מחייכת.'
+  - נישקת אותה, והיא מחייכת.
   - '"את כל כך אוהבת אותי, אל תשקרי לי, רואים שכן."'
-  - 'תגיד לה מה היא מרגישה.'
-  - 'ביססת את עצמך כסמכות? היא תזרום איתך.'
+  - תגיד לה מה היא מרגישה.
+  - ביססת את עצמך כסמכות? היא תזרום איתך.
   music: soulprodmusic-smoke-143172.mp3
   per_line: 0.8
   hold: 9.0
+  stories: null
+  style: null
   video: man-kisses-her.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/03_approach.md
   section: תגיד לה מה היא מרגישה
-status: queued
+format: null
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

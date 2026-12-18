@@ -1,24 +1,41 @@
 id: 2027-01-04-wont-work-out
 publish_at: 2027-01-04 20:00
+approved: false
 mode: reel
-pillar: status
 caption: |-
   "שמעי, חשבתי שאת צדיקה וילדה טובה, ומתברר שאת שובבה ופרועה. זה לא ילך בינינו."
 
   מסכים או לא? תכתוב בתגובות.
   .
   #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
 reel:
   lines:
   - '"שמעי, חשבתי שאת צדיקה וילדה טובה, ומתברר שאת שובבה ופרועה. זה לא ילך בינינו."'
-  - 'בצחוק, בקלילות, לא כאילו באמת נפגעת.'
-  - 'היא אמורה לצחקק ולרדוף אחריך שתישאר.'
-  - 'לא רדפה? "חשבתי שאת אוהבת אותי. את באמת נותנת לי ללכת ככה?"'
+  - בצחוק, בקלילות, לא כאילו באמת נפגעת.
+  - היא אמורה לצחקק ולרדוף אחריך שתישאר.
+  - לא רדפה? "חשבתי שאת אוהבת אותי. את באמת נותנת לי ללכת ככה?"
   music: vaitsez-dark-dark-beat-620108.mp3
   per_line: 0.8
   hold: 9.0
+  stories: null
+  style: null
   video: bar-dance-kiss.mp4
+  prebuilt: null
+  share_story: null
 source:
   file: old_clean/03_approach.md
   section: עזיבות פתאומיות
-status: queued
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
