@@ -1,6 +1,6 @@
 id: 2027-01-06-card-guilty-compliment
 publish_at: 2027-01-06 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אל תחמיא לה כמו כל הגברים, בצורה בנאלית שנותנת לה יותר מדי ערך.
@@ -28,9 +28,9 @@ source:
   section: תחמיא בצורה מאשימה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:a88b37b7511d9a07a4670e39d72e63bae1350ddf2de50b5b7e525817ba7d3d0e
+approved_by: owner
+approved_at: '2026-12-20T00:31:15+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

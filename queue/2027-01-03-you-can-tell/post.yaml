@@ -1,6 +1,6 @@
 id: 2027-01-03-you-can-tell
 publish_at: 2027-01-03 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   נישקת אותה, והיא מחייכת.
@@ -28,9 +28,9 @@ source:
   section: תגיד לה מה היא מרגישה
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:ac941c08a6de306660a2ab997ad07e64e34c7e0ca86a5a2d15192e667cef725d
+approved_by: owner
+approved_at: '2026-12-20T00:31:12+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

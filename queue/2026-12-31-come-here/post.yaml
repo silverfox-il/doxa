@@ -1,6 +1,6 @@
 id: 2026-12-31-come-here
 publish_at: 2026-12-31 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אתה מדבר בצורה פוקדת, לא כמו לפלף.
@@ -28,9 +28,9 @@ source:
   section: דבר בפקודות
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:9454ef38adedc26b76cdb39d4a2a77ae07a9e625a9fafc301eb7a988a09339ae
+approved_by: owner
+approved_at: '2026-12-20T00:31:08+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

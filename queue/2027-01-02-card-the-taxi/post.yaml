@@ -1,6 +1,6 @@
 id: 2027-01-02-card-the-taxi
 publish_at: 2027-01-02 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אתה בטיילת ורואה בחורה הולכת להיכנס למונית.
@@ -29,9 +29,9 @@ source:
   section: זרימה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:210e79979c55bbf6b1b256d01dddf4c66b4c04d872bea01e5ff875ebb3d11fd2
+approved_by: owner
+approved_at: '2026-12-20T00:31:10+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

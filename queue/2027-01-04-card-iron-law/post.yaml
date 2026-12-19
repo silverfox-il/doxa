@@ -1,6 +1,6 @@
 id: 2027-01-04-card-iron-law
 publish_at: 2027-01-04 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   בכל אינטראקציה יש אחד שמגיב לשני יותר מהשני.
@@ -28,9 +28,9 @@ source:
   section: חוק ברזל באינטראקציות
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:b1a115761e67649e42b2420000b256730bc689f9f684ad966ebc73d750d2aa15
+approved_by: owner
+approved_at: '2026-12-20T00:31:12+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

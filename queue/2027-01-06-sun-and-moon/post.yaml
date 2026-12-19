@@ -1,6 +1,6 @@
 id: 2027-01-06-sun-and-moon
 publish_at: 2027-01-06 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   הגבר הוא השמש, הבחורה היא הירח. בלי השמש, הירח לא נראה.
@@ -28,9 +28,9 @@ source:
   section: הגבר הוא השמש
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:943baf78fd59ec9538bc6ac0f493868bfaf690ee62d2305023ef8ddee377c62e
+approved_by: owner
+approved_at: '2026-12-20T00:31:16+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

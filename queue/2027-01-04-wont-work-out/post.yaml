@@ -1,6 +1,6 @@
 id: 2027-01-04-wont-work-out
 publish_at: 2027-01-04 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "שמעי, חשבתי שאת צדיקה וילדה טובה, ומתברר שאת שובבה ופרועה. זה לא ילך בינינו."
@@ -28,9 +28,9 @@ source:
   section: עזיבות פתאומיות
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:22120b89b6b7e0e7e0d3056a6519c4bb855f8ceeb151c62f6c251b49c7791ceb
+approved_by: owner
+approved_at: '2026-12-20T00:31:13+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -7,20 +7,20 @@
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
-| 2027-01-06 | `2027-01-06-sun-and-moon` | — | rendered | — | — |
-| 2027-01-06 | `2027-01-06-card-guilty-compliment` | — | rendered | — | — |
-| 2027-01-05 | `2027-01-05-touch` | — | rendered | — | — |
-| 2027-01-05 | `2027-01-05-card-cant-kiss` | — | rendered | — | — |
-| 2027-01-04 | `2027-01-04-wont-work-out` | — | rendered | — | — |
-| 2027-01-04 | `2027-01-04-card-iron-law` | — | rendered | — | — |
-| 2027-01-03 | `2027-01-03-you-can-tell` | — | rendered | — | — |
-| 2027-01-03 | `2027-01-03-card-i-have-a-boyfriend` | — | rendered | — | — |
-| 2027-01-02 | `2027-01-02-the-teacher` | — | rendered | — | — |
-| 2027-01-02 | `2027-01-02-card-the-taxi` | — | rendered | — | — |
-| 2027-01-01 | `2027-01-01-cut-her-off` | — | rendered | — | — |
-| 2027-01-01 | `2027-01-01-card-buyer-not-seller` | — | rendered | — | — |
-| 2026-12-31 | `2026-12-31-come-here` | — | rendered | — | — |
-| 2026-12-31 | `2026-12-31-card-limp-handshake` | — | rendered | — | — |
+| 2027-01-06 | `2027-01-06-sun-and-moon` | ✅ | rendered | — | — |
+| 2027-01-06 | `2027-01-06-card-guilty-compliment` | ✅ | rendered | — | — |
+| 2027-01-05 | `2027-01-05-touch` | ✅ | rendered | — | — |
+| 2027-01-05 | `2027-01-05-card-cant-kiss` | ✅ | rendered | — | — |
+| 2027-01-04 | `2027-01-04-wont-work-out` | ✅ | rendered | — | — |
+| 2027-01-04 | `2027-01-04-card-iron-law` | ✅ | rendered | — | — |
+| 2027-01-03 | `2027-01-03-you-can-tell` | ✅ | rendered | — | — |
+| 2027-01-03 | `2027-01-03-card-i-have-a-boyfriend` | ✅ | rendered | — | — |
+| 2027-01-02 | `2027-01-02-the-teacher` | ✅ | rendered | — | — |
+| 2027-01-02 | `2027-01-02-card-the-taxi` | ✅ | rendered | — | — |
+| 2027-01-01 | `2027-01-01-cut-her-off` | ✅ | rendered | — | — |
+| 2027-01-01 | `2027-01-01-card-buyer-not-seller` | ✅ | rendered | — | — |
+| 2026-12-31 | `2026-12-31-come-here` | ✅ | rendered | — | — |
+| 2026-12-31 | `2026-12-31-card-limp-handshake` | ✅ | rendered | — | — |
 | 2026-12-30 | `2026-12-30-dont-lick` | ✅ | rendered | — | — |
 | 2026-12-30 | `2026-12-30-card-the-drawer` | ✅ | rendered | — | — |
 | 2026-12-29 | `2026-12-29-interest-signs` | ✅ | rendered | — | — |

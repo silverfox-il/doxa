@@ -1,6 +1,6 @@
 id: 2027-01-05-card-cant-kiss
 publish_at: 2027-01-05 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   נישקת אותה. "את תמיד מנשקת ככה?"
@@ -29,9 +29,9 @@ source:
   section: לגרום לה לרדוף אחרי האישור שלך
 format: null
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:931f054c3973c8d358fb7909e6412c4935fdd6fc50f63f3cbf29ecc4667d8a96
+approved_by: owner
+approved_at: '2026-12-20T00:31:14+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2027-01-01-cut-her-off
 publish_at: 2027-01-01 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא מדברת על משהו לא כיפי שלא מוביל לשום מקום? תקטע אותה ותשנה נושא.
@@ -28,9 +28,9 @@ source:
   section: תקטע אותה
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:3ca7d678a0fc54c1c6106258c3b8a3bf798305facb2f933c647c8a337db08edd
+approved_by: owner
+approved_at: '2026-12-20T00:31:09+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2027-01-02-the-teacher
 publish_at: 2027-01-02 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אל תסכים עם כל דבר שהיא אומרת רק כדי למצוא חן בעיניה.
@@ -28,9 +28,9 @@ source:
   section: תתקן אותה
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:44fcd9bd1df570e6e2133540bc30bb82d9e6a97b80871539c3cb886eb00df6a2
+approved_by: owner
+approved_at: '2026-12-20T00:31:10+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

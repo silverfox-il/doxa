@@ -1,6 +1,6 @@
 id: 2027-01-03-card-i-have-a-boyfriend
 publish_at: 2027-01-03 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "הי, את נראית אש, ורק רציתי לבוא להגיד שלום."
@@ -28,9 +28,9 @@ source:
   section: שעשוע עצמי
 format: null
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:641fc30db3ea777bce1e8ad148c0567da4288990e38c1d734791d76d3cbdb090
+approved_by: owner
+approved_at: '2026-12-20T00:31:11+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2027-01-01-card-buyer-not-seller
 publish_at: 2027-01-01 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   לקוח נכנס לחנות רהיטים ובוחן אותם במבט לא הכי מרוצה, והמוכר חופר לו בנואשות.
@@ -28,9 +28,9 @@ source:
   section: שליטה
 format: null
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:ac090c31b7e140a9d51c15e720cb89a4c2d90a7616c93c8b6236dc8c9e4d4a4c
+approved_by: owner
+approved_at: '2026-12-20T00:31:08+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
