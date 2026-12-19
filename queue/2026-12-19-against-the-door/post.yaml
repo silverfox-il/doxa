@@ -32,10 +32,10 @@ pillar: body
 approved_hash: sha256:ea446a3167c7a709f30ce84bc98d2caf0c66502f73d755111f0e2e44dad8dbc2
 approved_by: owner
 approved_at: '2026-12-18T18:24:16+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '18114901565270165'
+permalink: https://www.instagram.com/reel/DhI9pTeBMiO/
+published_at: 2026-12-19T18:23:49+0000
 error: null
 story_id: null
 story_error: null
