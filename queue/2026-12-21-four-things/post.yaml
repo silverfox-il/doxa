@@ -1,6 +1,6 @@
 id: 2026-12-21-four-things
 publish_at: 2026-12-21 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   4 דברים שגבר אמיתי בודק באישה לפני שהוא נותן לה מחויבות.
@@ -71,9 +71,9 @@ source:
   section: ארבעה אלמנטים מרכזיים שעליך לבדוק
 format: bold
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:626512c2a9ae33f6af5720204840485348e9edb6ce064f16259efb3123367168
+approved_by: owner
+approved_at: '2026-12-20T23:24:44+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

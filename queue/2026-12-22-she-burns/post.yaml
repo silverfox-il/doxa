@@ -1,6 +1,6 @@
 id: 2026-12-22-she-burns
 publish_at: 2026-12-22 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   אחרי הפעם הראשונה, תוריד הילוך ותסתכל מה היא עושה.
@@ -78,9 +78,9 @@ source:
   section: האם היא עברה את המבחן
 format: bold
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:eca107835d78743814a00ae4d58f01fe5c98da63516194382927b28289f0b1e6
+approved_by: owner
+approved_at: '2026-12-20T23:24:47+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

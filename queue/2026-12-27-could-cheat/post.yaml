@@ -1,6 +1,6 @@
 id: 2026-12-27-could-cheat
 publish_at: 2026-12-27 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   היא לא רוצה שתבגוד בה. היא רוצה גבר שיכול לבגוד בה.
@@ -64,9 +64,9 @@ source:
   section: קנאה קיצונית, גבר שיכול לבגוד
 format: bold
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:7c552b4792f3e558356685a1fddca64545801d488ac8932b32f0f9f7f63d4dad
+approved_by: owner
+approved_at: '2026-12-20T23:24:58+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

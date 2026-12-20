@@ -1,6 +1,6 @@
 id: 2026-12-26-six-months
 publish_at: 2026-12-26 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   לפני שאתה נותן לה מחויבות, תחכה חצי שנה. הנה למה.
@@ -71,9 +71,9 @@ source:
   section: שלב הבדיקה הראשונית
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:c35f67ccfed41604e03e811dd43cfad4243590e69b5d7564bb4bf4f483e4d16b
+approved_by: owner
+approved_at: '2026-12-20T23:24:56+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

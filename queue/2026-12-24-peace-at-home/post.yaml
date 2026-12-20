@@ -1,6 +1,6 @@
 id: 2026-12-24-peace-at-home
 publish_at: 2026-12-24 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   גבר שחוזר הביתה צריך דבר אחד: שקט. הנה מי שלא תיתן לך אותו.
@@ -71,9 +71,9 @@ source:
   section: מכורות לדרמה וקנאה קיצונית
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:b61bfcdfd72a57be654f1abe5f7b39bac92cc3446ead4ac52b071ada2b578e5d
+approved_by: owner
+approved_at: '2026-12-20T23:24:51+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
