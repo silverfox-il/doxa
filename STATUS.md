@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-20-count-out-loud` at 2026-12-20 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 1/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -42,7 +42,7 @@
 | 2026-12-21 | `2026-12-21-old-underwear` | ✅ | rendered | — | — |
 | 2026-12-21 | `2026-12-21-card-be-honest` | ✅ | rendered | — | — |
 | 2026-12-20 | `2026-12-20-count-out-loud` | ✅ | rendered | — | — |
-| 2026-12-20 | `2026-12-20-card-go-make-coffee` | ✅ | publishing | — | — |
+| 2026-12-20 | `2026-12-20-card-go-make-coffee` | ✅ | published | [link](https://www.instagram.com/reel/DhKuIuJBXE3/) | — |
 | 2026-12-19 | `2026-12-19-against-the-door` | ✅ | published | [link](https://www.instagram.com/reel/DhI9pTeBMiO/) | — |
 | 2026-12-19 | `2026-12-19-card-five-minutes` | ✅ | published | [link](https://www.instagram.com/reel/DhH49wqhIh-/) | — |
 | 2026-12-18 | `2026-12-18-the-mechanic` | ✅ | published | [link](https://www.instagram.com/reel/DhGY4quBQf9/) | — |
