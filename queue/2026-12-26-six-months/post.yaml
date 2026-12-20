@@ -2,14 +2,12 @@ id: 2026-12-26-six-months
 publish_at: 2026-12-26 15:00
 approved: false
 mode: render
-caption: 'לפני שאתה נותן לה מחויבות, תחכה חצי שנה. הנה למה.
-
+caption: |-
+  לפני שאתה נותן לה מחויבות, תחכה חצי שנה. הנה למה.
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -73,4 +71,14 @@ source:
   section: שלב הבדיקה הראשונית
 format: bold
 pillar: mind
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

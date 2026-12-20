@@ -2,14 +2,12 @@ id: 2026-12-23-give-her-tasks
 publish_at: 2026-12-23 15:00
 approved: false
 mode: render
-caption: 'רוצה לדעת אם היא בשבילך? תן לה משימה קטנה ותסתכל על הפרצוף שלה.
-
+caption: |-
+  רוצה לדעת אם היא בשבילך? תן לה משימה קטנה ותסתכל על הפרצוף שלה.
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -73,4 +71,14 @@ source:
   section: תיתן לה פקודות והוראות
 format: bold
 pillar: status
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
