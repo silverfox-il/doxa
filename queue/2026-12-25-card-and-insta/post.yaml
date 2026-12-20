@@ -1,0 +1,76 @@
+id: 2026-12-25-card-and-insta
+publish_at: 2026-12-25 15:00
+approved: false
+mode: render
+caption: 'תסתכל על הכרטיס אשראי שלה ועל האינסטגרם שלה. שם רואים הכל.
+
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: תסתכל על הכרטיס אשראי שלה ועל האינסטגרם שלה. שם רואים הכל.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: את מה שהיא אומרת אפשר לזייף.
+  accent: ''
+  body: את מה שהיא עושה עם כסף ועם תשומת לב, אי אפשר.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '1'
+  title: קונה כל פעם שרע לה.
+  accent: ''
+  body: בגדים, ציפורניים, טיפולים, עוד שמלה. ככה היא מרגישה טוב לשעה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: החובות שלה יהפכו לחובות שלך.
+  accent: ''
+  body: זה לא אם. זה מתי.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '2'
+  title: מחושבת עם כסף.
+  accent: ''
+  body: רגועה, נינוחה בתוך העור של עצמה, לא צריכה קניות כדי להרגיש טוב. עם אחת כזאת בונים בית.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '3'
+  title: פרופיל ציבורי, תמונות פרובוקטיביות כל שבוע.
+  accent: ''
+  body: היא אוספת לייקים ממאות גברים צמאים. גם לה יש עסק, והמוצר זה היא.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '4'
+  title: פרופיל פרטי, בלי לרדוף אחרי לייקים של גברים.
+  accent: ''
+  body: היא לא צריכה שאלף זרים יגידו לה שהיא יפה. מספיק לה אחד.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אישה ששולטת בדחפים שלה היא אישה שאפשר להביא הביתה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+reel: null
+source:
+  file: old_clean/06_warning.md
+  section: מתנהלת גרוע עם כסף
+format: bold
+pillar: status
+status: queued

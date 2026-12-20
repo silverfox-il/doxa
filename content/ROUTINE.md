@@ -54,6 +54,11 @@ git config user.email 333442913+silverfox-il@users.noreply.github.com
      days, each one book section that is already a list or steps (for example "חמש
      דרכים לעבור כל מבחן"). Titles and bodies are the book's sentences, trimmed.
    Reference week: `2026-12-03` to `2026-12-08`.
+6. **Owner, 2026-12-20, overrides the 3 carousels a week in point 5:** one carousel
+   every day at `15:00`, on top of the 10:00 card and the 20:00 reel (never instead
+   of them). Theme: what an alpha man looks for and demands in a woman, written TO
+   the man ("אתה") so the ~30% women followers read, tag and argue. Never address
+   women directly. Source: first book, ch6 (`old_clean/06_warning.md`).
 
 Stories: the daily 12 to 15 frame sequence in the brief needs stickers, other
 creators' reels and real proof, which the API cannot post. Do not queue it. The

@@ -1,0 +1,83 @@
+id: 2026-12-22-she-burns
+publish_at: 2026-12-22 15:00
+approved: false
+mode: render
+caption: 'אחרי הפעם הראשונה, תוריד הילוך ותסתכל מה היא עושה.
+
+
+  שמור את הפוסט. תחזור אליו כשתצטרך.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: אחרי הפעם הראשונה, תוריד הילוך ותסתכל מה היא עושה.
+  accent: ''
+  body: ככה תדע אם היא בוערת עליך, או שהיית עוד אחד.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: לא רודף אחריה, לא מציף אותה בהודעות.
+  accent: ''
+  body: אתה ממשיך בחיים שלך, ועכשיו היא צריכה לעבוד קצת.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '1'
+  title: היא מחפשת אותך.
+  accent: ''
+  body: כותבת ראשונה, שואלת מתי נתראה, דורשת בשלומך יותר ממה שאתה דורש בשלומה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '2'
+  title: היא רוצה אותך במיטה יותר ממה שאתה רוצה אותה.
+  accent: ''
+  body: היא זאת שמתחילה. אתה לא צריך לשכנע אף אחת.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '3'
+  title: גברים אחרים נהיים שקופים.
+  accent: ''
+  body: היא מפסיקה לענות להם, ומפסיקה לשווק את עצמה ברשתות.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '4'
+  title: היא עושה בשבילך דברים בלי שביקשת.
+  accent: ''
+  body: קפה בבוקר, מסדרת את המיטה, קונה לך משהו קטן כי ראתה ונזכרה בך.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '5'
+  title: היא מקשיבה לך ומבקשת ממך עצות.
+  accent: ''
+  body: פתאום המוזיקה שלך והאוכל שלך נהיים גם שלה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: ואם היא משחקת אותה קרה ומחכה שתרדוף?
+  accent: ''
+  body: היית עוד אחד. אל תתייחס אליה יותר מסטוץ.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אישה שוברת חוקים בשביל גבר שהיא רוצה, ומכתיבה חוקים לגבר שהיא לא רוצה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+reel: null
+source:
+  file: old_clean/06_warning.md
+  section: האם היא עברה את המבחן
+format: bold
+pillar: dating
+status: queued

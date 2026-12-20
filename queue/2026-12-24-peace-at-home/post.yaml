@@ -1,0 +1,76 @@
+id: 2026-12-24-peace-at-home
+publish_at: 2026-12-24 15:00
+approved: false
+mode: render
+caption: 'גבר שחוזר הביתה צריך דבר אחד: שקט. הנה מי שלא תיתן לך אותו.
+
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: 'גבר שחוזר הביתה צריך דבר אחד: שקט. הנה מי שלא תיתן לך אותו.'
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אישה צריכה למלא אותך באנרגיה, לא לרוקן אותך.
+  accent: ''
+  body: יש לך עבודה, מטרות, אימון. אין לך כוח לרדוף אחרי מצבי הרוח שלה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '1'
+  title: מכורה לדרמה.
+  accent: ''
+  body: כשהכל רגוע ומשעמם לה, היא מייצרת ריב מכלום רק בשביל הרגש.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '2'
+  title: קנאה קיצונית.
+  accent: ''
+  body: מחטטת לך בטלפון, שואלת איפה היית ועם מי, בודקת אחרי מי אתה עוקב. רחפן שמצלם אותך כל היום.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '3'
+  title: התפרצויות זעם.
+  accent: ''
+  body: במקום לדבר איתך כמו אישה בוגרת, היא מעלה סטורי עם רמז עליך כדי שכולם יראו.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '4'
+  title: יד מורמת.
+  accent: ''
+  body: אפילו דחיפה אחת. זו לא נורה אדומה, זה פרוז'קטור. אתה קם והולך.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: קצת קנאה זה דווקא טוב.
+  accent: ''
+  body: היא יודעת שיש לך אופציות, אז היא משקיעה. וקצת דרמה תהיה בכל קשר. אתה קובע כמה אתה מוכן להכיל.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: גבר עם מטרה מכיל מעט. גבר שאישה היא מרכז החיים שלו מכיל הכל.
+  accent: ''
+  body: תבחר איפה אתה רוצה להיות.
+  layout: bottom
+  items: []
+reel: null
+source:
+  file: old_clean/06_warning.md
+  section: מכורות לדרמה וקנאה קיצונית
+format: bold
+pillar: mind
+status: queued
