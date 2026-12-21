@@ -31,7 +31,7 @@ pillar: body
 approved_hash: sha256:84d86cccdaed7aa049365903b9364d5727c4f9e988466d4e41494889b27e0c74
 approved_by: owner
 approved_at: '2026-12-18T18:24:21+02:00'
-status: rendered
+status: publishing
 ig_media_id: null
 permalink: null
 published_at: null
