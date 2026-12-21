@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-21-four-things` at 2026-12-21 15:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 2/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -47,7 +47,7 @@
 | 2026-12-22 | `2026-12-22-card-im-the-boss` | ✅ | rendered | — | — |
 | 2026-12-21 | `2026-12-21-old-underwear` | ✅ | rendered | — | — |
 | 2026-12-21 | `2026-12-21-four-things` | ✅ | rendered | — | — |
-| 2026-12-21 | `2026-12-21-card-be-honest` | ✅ | publishing | — | — |
+| 2026-12-21 | `2026-12-21-card-be-honest` | ✅ | published | [link](https://www.instagram.com/reel/DhNClRhBkRe/) | — |
 | 2026-12-20 | `2026-12-20-count-out-loud` | ✅ | published | [link](https://www.instagram.com/reel/DhLkjKwPT85/) | — |
 | 2026-12-20 | `2026-12-20-card-go-make-coffee` | ✅ | published | [link](https://www.instagram.com/reel/DhKuIuJBXE3/) | — |
 | 2026-12-19 | `2026-12-19-against-the-door` | ✅ | published | [link](https://www.instagram.com/reel/DhI9pTeBMiO/) | — |
