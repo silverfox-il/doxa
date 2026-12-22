@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-22-she-burns` at 2026-12-22 15:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -44,7 +44,7 @@
 | 2026-12-23 | `2026-12-23-card-i-have-work` | ✅ | rendered | — | — |
 | 2026-12-22 | `2026-12-22-nice-guy` | ✅ | rendered | — | — |
 | 2026-12-22 | `2026-12-22-she-burns` | ✅ | rendered | — | — |
-| 2026-12-22 | `2026-12-22-card-im-the-boss` | ✅ | publishing | — | — |
+| 2026-12-22 | `2026-12-22-card-im-the-boss` | ✅ | published | [link](https://www.instagram.com/reel/DhPnhxyS-1K/) | — |
 | 2026-12-21 | `2026-12-21-old-underwear` | ✅ | published | [link](https://www.instagram.com/reel/DhOHVMDAQaV/) | — |
 | 2026-12-21 | `2026-12-21-four-things` | ✅ | published | [link](https://www.instagram.com/p/DhNk-cQFHWs/) | — |
 | 2026-12-21 | `2026-12-21-card-be-honest` | ✅ | published | [link](https://www.instagram.com/reel/DhNClRhBkRe/) | — |
