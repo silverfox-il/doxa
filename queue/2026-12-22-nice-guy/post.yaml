@@ -32,10 +32,10 @@ pillar: mind
 approved_hash: sha256:c48dd2d36c9d6dd6c7a233151d67b512ff54b381c592b614ab2266abd857826f
 approved_by: owner
 approved_at: '2026-12-18T18:24:23+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '18130115959902024'
+permalink: https://www.instagram.com/reel/DhREVXLs86k/
+published_at: 2026-12-22T21:56:12+0000
 error: null
 story_id: null
 story_error: null
