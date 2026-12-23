@@ -74,10 +74,10 @@ pillar: status
 approved_hash: sha256:85c1c505a99963112378ceeaed6f446b36b6b7b9d1975602a05e6cc67aff0e4e
 approved_by: owner
 approved_at: '2026-12-20T23:24:48+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '18105383921402340'
+permalink: https://www.instagram.com/p/DhTEVCpI5tb/
+published_at: 2026-12-23T16:34:13+0000
 error: null
 story_id: null
 story_error: null
