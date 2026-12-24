@@ -32,10 +32,10 @@ pillar: dating
 approved_hash: sha256:425966812aced856621d9c35200e70ba91642310382eeb7f4af8bed74cf412f1
 approved_by: owner
 approved_at: '2026-12-16T20:02:46+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '17960658270309707'
+permalink: https://www.instagram.com/reel/DhUzlMahoZ5/
+published_at: 2026-12-24T08:46:50+0000
 error: null
 story_id: null
 story_error: null

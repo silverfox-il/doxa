@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-24-peace-at-home` at 2026-12-24 15:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -38,7 +38,7 @@
 | 2026-12-25 | `2026-12-25-card-whats-up` | ✅ | rendered | — | — |
 | 2026-12-24 | `2026-12-24-steak-sauce` | ✅ | rendered | — | — |
 | 2026-12-24 | `2026-12-24-peace-at-home` | ✅ | rendered | — | — |
-| 2026-12-24 | `2026-12-24-card-the-pyramid` | ✅ | publishing | — | — |
+| 2026-12-24 | `2026-12-24-card-the-pyramid` | ✅ | published | [link](https://www.instagram.com/reel/DhUzlMahoZ5/) | — |
 | 2026-12-23 | `2026-12-23-ten-thousand-times` | ✅ | published | [link](https://www.instagram.com/reel/DhTmsLthWds/) | — |
 | 2026-12-23 | `2026-12-23-give-her-tasks` | ✅ | published | [link](https://www.instagram.com/p/DhTEVCpI5tb/) | — |
 | 2026-12-23 | `2026-12-23-card-i-have-work` | ✅ | published | [link](https://www.instagram.com/reel/DhSQ9jlxQ8C/) | — |
