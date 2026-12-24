@@ -74,10 +74,10 @@ pillar: mind
 approved_hash: sha256:b61bfcdfd72a57be654f1abe5f7b39bac92cc3446ead4ac52b071ada2b578e5d
 approved_by: owner
 approved_at: '2026-12-20T23:24:51+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '18122010718817393'
+permalink: https://www.instagram.com/p/DhVWxT1HLkn/
+published_at: 2026-12-24T13:54:04+0000
 error: null
 story_id: null
 story_error: null
