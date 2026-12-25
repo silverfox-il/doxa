@@ -74,7 +74,7 @@ pillar: status
 approved_hash: sha256:15ee4ce162799993865b78a50910f4b5e499e59799b4c92d8ae0d7ebda860da0
 approved_by: owner
 approved_at: '2026-12-20T23:24:52+02:00'
-status: rendered
+status: publishing
 ig_media_id: null
 permalink: null
 published_at: null
