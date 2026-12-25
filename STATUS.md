@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-25-interest-rate` at 2026-12-25 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -34,7 +34,7 @@
 | 2026-12-26 | `2026-12-26-six-months` | ✅ | rendered | — | — |
 | 2026-12-26 | `2026-12-26-card-openers` | ✅ | rendered | — | — |
 | 2026-12-25 | `2026-12-25-interest-rate` | ✅ | rendered | — | — |
-| 2026-12-25 | `2026-12-25-card-and-insta` | ✅ | publishing | — | — |
+| 2026-12-25 | `2026-12-25-card-and-insta` | ✅ | published | [link](https://www.instagram.com/p/DhX4KuyFUKQ/) | — |
 | 2026-12-25 | `2026-12-25-card-whats-up` | ✅ | published | [link](https://www.instagram.com/reel/DhXVxj9Bnh9/) | — |
 | 2026-12-24 | `2026-12-24-steak-sauce` | ✅ | published | [link](https://www.instagram.com/reel/DhV1tE5uJcc/) | — |
 | 2026-12-24 | `2026-12-24-peace-at-home` | ✅ | published | [link](https://www.instagram.com/p/DhVWxT1HLkn/) | — |
