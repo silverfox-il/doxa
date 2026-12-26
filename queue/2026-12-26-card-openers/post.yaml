@@ -32,7 +32,7 @@ pillar: dating
 approved_hash: sha256:535d1b23e848db364d29ae0c3ebb27769ebd3fb59ef028bd6a99ca9cc0d6ee2b
 approved_by: owner
 approved_at: '2026-12-16T20:02:48+02:00'
-status: rendered
+status: publishing
 ig_media_id: null
 permalink: null
 published_at: null
