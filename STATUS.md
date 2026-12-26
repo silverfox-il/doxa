@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-26-six-months` at 2026-12-26 15:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 2/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -32,7 +32,7 @@
 | 2026-12-27 | `2026-12-27-card-naked-story` | ✅ | rendered | — | — |
 | 2026-12-26 | `2026-12-26-text-buddy` | ✅ | rendered | — | — |
 | 2026-12-26 | `2026-12-26-six-months` | ✅ | rendered | — | — |
-| 2026-12-26 | `2026-12-26-card-openers` | ✅ | publishing | — | — |
+| 2026-12-26 | `2026-12-26-card-openers` | ✅ | published | [link](https://www.instagram.com/reel/DhZ6qlIo4FA/) | — |
 | 2026-12-25 | `2026-12-25-interest-rate` | ✅ | published | [link](https://www.instagram.com/reel/DhYad-JBdi9/) | — |
 | 2026-12-25 | `2026-12-25-card-and-insta` | ✅ | published | [link](https://www.instagram.com/p/DhX4KuyFUKQ/) | — |
 | 2026-12-25 | `2026-12-25-card-whats-up` | ✅ | published | [link](https://www.instagram.com/reel/DhXVxj9Bnh9/) | — |
