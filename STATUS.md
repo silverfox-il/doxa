@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-27-card-naked-story` at 2026-12-27 10:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -30,7 +30,7 @@
 | 2026-12-27 | `2026-12-27-straight-to-yours` | ✅ | rendered | — | — |
 | 2026-12-27 | `2026-12-27-could-cheat` | ✅ | rendered | — | — |
 | 2026-12-27 | `2026-12-27-card-naked-story` | ✅ | rendered | — | — |
-| 2026-12-26 | `2026-12-26-text-buddy` | ✅ | publishing | — | — |
+| 2026-12-26 | `2026-12-26-text-buddy` | ✅ | published | [link](https://www.instagram.com/reel/Dha_OlyI3q4/) | — |
 | 2026-12-26 | `2026-12-26-six-months` | ✅ | published | [link](https://www.instagram.com/p/Dhac9RzIJY3/) | — |
 | 2026-12-26 | `2026-12-26-card-openers` | ✅ | published | [link](https://www.instagram.com/reel/DhZ6qlIo4FA/) | — |
 | 2026-12-25 | `2026-12-25-interest-rate` | ✅ | published | [link](https://www.instagram.com/reel/DhYad-JBdi9/) | — |

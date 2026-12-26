@@ -31,10 +31,10 @@ pillar: status
 approved_hash: sha256:0a0ebe9e197eab50a7b1a9ce0ad2156d1e403fe00f8a085f8f21287c1fe36b5e
 approved_by: owner
 approved_at: '2026-12-18T18:24:31+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '17913898191599223'
+permalink: https://www.instagram.com/reel/Dha_OlyI3q4/
+published_at: 2026-12-26T18:23:58+0000
 error: null
 story_id: null
 story_error: null
