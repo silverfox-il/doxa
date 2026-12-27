@@ -67,10 +67,10 @@ pillar: dating
 approved_hash: sha256:7c552b4792f3e558356685a1fddca64545801d488ac8932b32f0f9f7f63d4dad
 approved_by: owner
 approved_at: '2026-12-20T23:24:58+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '18124252132961455'
+permalink: https://www.instagram.com/p/DhdBw6hIEu1/
+published_at: 2026-12-27T13:24:27+0000
 error: null
 story_id: null
 story_error: null
