@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-28-logistics` at 2026-12-28 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -26,7 +26,7 @@
 | 2026-12-29 | `2026-12-29-interest-signs` | ✅ | rendered | — | — |
 | 2026-12-29 | `2026-12-29-card-get-blocked` | ✅ | rendered | — | — |
 | 2026-12-28 | `2026-12-28-logistics` | ✅ | rendered | — | — |
-| 2026-12-28 | `2026-12-28-card-left-on-seen` | ✅ | publishing | — | — |
+| 2026-12-28 | `2026-12-28-card-left-on-seen` | ✅ | published | [link](https://www.instagram.com/reel/DhfELXgB6pg/) | — |
 | 2026-12-27 | `2026-12-27-straight-to-yours` | ✅ | published | [link](https://www.instagram.com/reel/DhdheynOmYN/) | — |
 | 2026-12-27 | `2026-12-27-could-cheat` | ✅ | published | [link](https://www.instagram.com/p/DhdBw6hIEu1/) | — |
 | 2026-12-27 | `2026-12-27-card-naked-story` | ✅ | published | [link](https://www.instagram.com/reel/DhcfXPvz3Jz/) | — |
