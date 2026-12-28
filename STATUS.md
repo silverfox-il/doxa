@@ -29,6 +29,7 @@
 | 2026-12-31 | `2026-12-31-when-you-are-away` | ✅ | rendered | — | — |
 | 2026-12-31 | `2026-12-31-card-limp-handshake` | ✅ | rendered | — | — |
 | 2026-12-30 | `2026-12-30-dont-lick` | ✅ | rendered | — | — |
+| 2026-12-30 | `2026-12-30-two-doors` | ✅ | rendered | — | — |
 | 2026-12-30 | `2026-12-30-who-pays-decides` | ✅ | rendered | — | — |
 | 2026-12-30 | `2026-12-30-card-the-drawer` | ✅ | rendered | — | — |
 | 2026-12-29 | `2026-12-29-interest-signs` | ✅ | rendered | — | — |
