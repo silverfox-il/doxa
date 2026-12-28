@@ -1,0 +1,76 @@
+id: 2027-01-01-wedding-rush
+publish_at: 2027-01-01 15:00
+approved: false
+mode: render
+caption: 'היא רוצה להתחתן. השאלה אם היא רוצה להתחתן איתך.
+
+
+  תייג חבר שצריך לשמוע את זה.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: היא רוצה להתחתן. השאלה אם היא רוצה להתחתן איתך.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: דייט ראשון, ואתה בראיון עבודה.
+  accent: ''
+  body: '"במה אתה עובד? הדירה שלך או בשכירות? מה אתה מחפש?" עוד רגע היא מבקשת תלוש.'
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: לרצות חתונה זה טבעי.
+  accent: ''
+  body: לרצות חתונה עם מי שבמקרה יושב מולה, זה כבר לחץ. והלחץ הזה נוחת עליך.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: תשים לב על מה היא שואלת.
+  accent: ''
+  body: מה מצחיק אותך ומה עבר עליך, או רק כמה אתה מרוויח ומתי זה קורה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אחרי חודשיים מגיע האולטימטום.
+  accent: ''
+  body: '"או שזה רציני, או שאני הולכת." תענה לה: "אני צריך עוד זמן לראות אם אנחנו מתאימים." ואל תתנצל.'
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: הלכה בגלל זה? תן לה ללכת.
+  accent: ''
+  body: היא חיפשה חתן, ואתה היית הבא בתור.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אישה שבוערת עליך לא סופרת לך חודשים.
+  accent: ''
+  body: היא רוצה אותך גם ביום שלישי בערב, בלי טבעת.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אתה כבר יודע כמה עולה חתונה ממהרת.
+  accent: ''
+  body: הפעם תבחר לאט.
+  layout: bottom
+  items: []
+reel: null
+source:
+  file: old_clean/06_warning.md
+  section: לחוצות חתונה
+format: bold
+pillar: status
+status: queued

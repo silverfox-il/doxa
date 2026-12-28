@@ -1,0 +1,76 @@
+id: 2027-01-03-burnt-schnitzel
+publish_at: 2027-01-03 15:00
+approved: false
+mode: render
+caption: 'לא אכפת לי אם היא מבשלת טוב. אכפת לי אם היא מנסה.
+
+
+  תייג חבר שצריך לשמוע את זה.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: לא אכפת לי אם היא מבשלת טוב. אכפת לי אם היא מנסה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: עברתם לגור ביחד, ורק עכשיו אתה מכיר אותה.
+  accent: ''
+  body: עד היום ראית אותה אחרי מקלחת ועם בושם. עכשיו תראה את הכיור שלה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אחת שרפה לך את השניצלים.
+  accent: ''
+  body: אבל היא חיפשה מתכון, עמדה שעה במטבח וחיכתה שתבוא. תאכל ותגיד תודה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: השנייה מבשלת כמו שף.
+  accent: ''
+  body: ומגישה לך את הצלחת עם פרצוף של מלצרית בסוף משמרת.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אני לוקח את הראשונה.
+  accent: ''
+  body: לבשל לומדים מיוטיוב. את הרצון לפנק אותך אף סרטון לא ילמד אותה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אתה חוזר אחרי יום ארוך.
+  accent: ''
+  body: הבית מסודר, יש ריח של אוכל, והיא שמחה לראות אותך. בשביל זה גבר ממהר הביתה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: ואתה מביא את הצד שלך.
+  accent: ''
+  body: מפרנס, מתקן, סוגר פינות. אתה לא אורח במלון.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: משהו מפריע לך? תגיד אותו באותו יום.
+  accent: ''
+  body: מי ששותק חצי שנה על הכלים, מתפוצץ בסוף על כפית.
+  layout: bottom
+  items: []
+reel: null
+source:
+  file: old_clean/06_warning.md
+  section: איך היא מתפקדת בבית
+format: bold
+pillar: dating
+status: queued

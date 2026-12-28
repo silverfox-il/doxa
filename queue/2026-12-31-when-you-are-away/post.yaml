@@ -1,0 +1,76 @@
+id: 2026-12-31-when-you-are-away
+publish_at: 2026-12-31 15:00
+approved: false
+mode: render
+caption: 'רוצה להכיר אותה באמת? תסתכל מה היא עושה כשאתה לא לידה.
+
+
+  שמור את הפוסט. תחזור אליו כשתצטרך.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: רוצה להכיר אותה באמת? תסתכל מה היא עושה כשאתה לא לידה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: לידך כל אחת מתנהגת יפה.
+  accent: ''
+  body: אתה מזמין, אתה מצחיק, אתה נותן לה את כל הזמן שלך. קל להיות מתוקה ככה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: עכשיו אתה נוסע לשלושה ימים בעבודה.
+  accent: ''
+  body: או יוצא עם החבר'ה לסוף שבוע. אתה לא מדווח כל שעה, ואתה לא מתנצל.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אחת נעלבת ומענישה אותך.
+  accent: ''
+  body: עונה במילה אחת, יוצאת עד ארבע בבוקר, ומעלה סטורי שנועד רק לעיניים שלך.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: השנייה כותבת לך שהיא מתגעגעת.
+  accent: ''
+  body: שואלת איך הולך, שולחת לך תמונה מהמיטה, ומחכה שתחזור.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: ואל תרגל אחריה.
+  accent: ''
+  body: לא לבדוק מתי היא הייתה מחוברת, לא לשלוח חבר שיציץ. מה שצריך לצאת, יוצא לבד.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אישה שאפשר לסמוך עליה מרחוק נותנת לך שקט בראש.
+  accent: ''
+  body: אתה עובד, מתאמן, נוסע, והטלפון נשאר בכיס.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: ואם אתה צריך לשמור עליה כל היום, היא כבר לא שלך.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+reel: null
+source:
+  file: old_clean/06_warning.md
+  section: איך היא מתנהגת כשאתה לא לידה
+format: bold
+pillar: mind
+status: queued

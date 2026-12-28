@@ -1,0 +1,76 @@
+id: 2026-12-29-your-friends
+publish_at: 2026-12-29 15:00
+approved: false
+mode: render
+caption: 'היא לא סובלת את החברים שלך? תדליק נורה אדומה.
+
+
+  מסכים או לא? תכתוב בתגובות.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: היא לא סובלת את החברים שלך? תדליק נורה אדומה.
+  accent: ''
+  body: בדרך כלל זה מתחיל בקטן.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: '"שוב אתה יוצא עם דני?"'
+  accent: ''
+  body: בפעם הראשונה זה נשמע כמו געגוע. בפעם העשירית אתה כבר מבטל לו לבד, רק שיהיה שקט.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: למה דווקא החברים מפריעים לה?
+  accent: ''
+  body: כי הם רואים אותה כמו שהיא. אתה חRמן, הם לא.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: חבר טוב אומר לך את האמת בפרצוף.
+  accent: ''
+  body: '"אחי, היא מדברת אליך כמו לסמרטוט." לא נעים לשמוע. תגיד לו תודה.'
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: חבר חלש יגיד לך שהכל סבבה.
+  accent: ''
+  body: אז תבדוק גם עם מי אתה יושב, לא רק עם מי אתה ישן.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: בלי חברים, נשארת לך רק היא.
+  accent: ''
+  body: ואז היא יכולה לעשות מה שבא לה. לאן תלך?
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אישה שרוצה אותך, רוצה אותך עם החיים שלך.
+  accent: ''
+  body: היא אומרת לך "לך, תיהנה", ושומרת לך צלחת.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: נשים באות והולכות. דני היה שם גם בגירושים.
+  accent: ''
+  body: אל תמחק אותו בשביל אף אחת.
+  layout: bottom
+  items: []
+reel: null
+source:
+  file: old_clean/06_warning.md
+  section: החברים שלך
+format: bold
+pillar: dating
+status: queued

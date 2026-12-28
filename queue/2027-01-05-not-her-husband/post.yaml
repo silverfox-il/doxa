@@ -1,0 +1,69 @@
+id: 2027-01-05-not-her-husband
+publish_at: 2027-01-05 15:00
+approved: false
+mode: render
+caption: 'שבועיים אתם מכירים, ואתה כבר מתנהג כמו בעלה.
+
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: שבועיים אתם מכירים, ואתה כבר מתנהג כמו בעלה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: זר ביום שישי, צימר בצפון, ארוחה אצל אמא שלה.
+  accent: ''
+  body: ומה היא עשתה בינתיים כדי לקבל את כל זה? הגיעה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '1'
+  title: תראה אותה פעם או פעמיים בשבוע.
+  accent: ''
+  body: יש לך עבודה, אימון וחיים. שתתגעגע קצת.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '2'
+  title: אל תעלה תמונה זוגית אחרי חודש.
+  accent: ''
+  body: כל העוקבים שלך כבר יודעים שאתה תפוס. רק היא עוד מתלבטת.
+  layout: bottom
+  items: []
+- background: null
+  kicker: '3'
+  title: אל תרוץ להכיר את המשפחה.
+  accent: ''
+  body: אתה לא יודע אם היא תהיה פה בחודש הבא. מה אתה עושה בשולחן שישי ליד סבתא שלה?
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: היא עושה לך דרמה כי לא לקחת אותה לסוף שבוע?
+  accent: ''
+  body: מצוין. חסכת מלון.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: קודם היא מתנהגת אליך כמו בת זוג. אחר כך אתה נותן לה את המקום.
+  accent: ''
+  body: אצל רוב הגברים זה הפוך, ואז הם לא מבינים למה היא מזלזלת.
+  layout: bottom
+  items: []
+reel: null
+source:
+  file: old_clean/06_warning.md
+  section: בלי וייבים של חבר מונוגמי
+format: bold
+pillar: status
+status: queued

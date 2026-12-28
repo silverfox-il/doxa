@@ -1,0 +1,76 @@
+id: 2026-12-30-who-pays-decides
+publish_at: 2026-12-30 15:00
+approved: false
+mode: render
+caption: 'רוצה להחליט בבית? תשלם על הבית.
+
+
+  מסכים או לא? תכתוב בתגובות.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: רוצה להחליט בבית? תשלם על הבית.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: היא עברה לגור איתך, וחילקתם הכל חצי חצי.
+  accent: ''
+  body: שכירות, סופר, ספה חדשה. נשמע הוגן, נכון?
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: ואז אתה קובע משהו, והיא שואלת מי שם אותך להחליט.
+  accent: ''
+  body: '"גם אני משלמת על הבית הזה."'
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: והאמת? היא צודקת.
+  accent: ''
+  body: שילמה חצי, אז חצי מהבית שלה. זכותה להחליט בדיוק כמוך.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: גם שבעים שלושים לא יעזור לך.
+  accent: ''
+  body: את השלושים שלה היא תזכיר לך בכל ויכוח על הצבע של הקיר.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אתה לא יכול להוביל אישה ולשלוח לה בקשה בביט על החשמל.
+  accent: ''
+  body: רוצה את ההגה? אתה גם ממלא דלק.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אז קח את זה עליך. שכירות, סופר, רהיטים.
+  accent: ''
+  body: ובלי להזכיר לה את זה בכל ריב. גבר שמזכיר כמה הוא שילם נשמע כמו פקיד בבנק.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: לא מוכן לשלם על הכל?
+  accent: ''
+  body: זכותך. רק אל תתלונן שהיא מחליטה איתך.
+  layout: bottom
+  items: []
+reel: null
+source:
+  file: old_clean/06_warning.md
+  section: אתה משלם על הכל, אין שוויון
+format: bold
+pillar: mind
+status: queued
