@@ -1,6 +1,6 @@
 id: 2027-01-03-burnt-schnitzel
 publish_at: 2027-01-03 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   לא אכפת לי אם היא מבשלת טוב. אכפת לי אם היא מנסה.
@@ -71,9 +71,9 @@ source:
   section: איך היא מתפקדת בבית
 format: bold
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:96e6b528db985d862eaf052a836c619b41c95aa1e372d1ebf253326547e8b109
+approved_by: owner
+approved_at: '2026-12-28T18:02:51+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2027-01-05-not-her-husband
 publish_at: 2027-01-05 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   שבועיים אתם מכירים, ואתה כבר מתנהג כמו בעלה.
@@ -64,9 +64,9 @@ source:
   section: בלי וייבים של חבר מונוגמי
 format: bold
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:488dd5c4019bcd02bf5817887577a9ac6bd1c27d1b5e32b1e66df3614ae6e343
+approved_by: owner
+approved_at: '2026-12-28T18:02:55+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

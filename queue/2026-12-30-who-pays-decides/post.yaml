@@ -1,6 +1,6 @@
 id: 2026-12-30-who-pays-decides
 publish_at: 2026-12-30 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   רוצה להחליט בבית? תשלם על הבית.
@@ -71,9 +71,9 @@ source:
   section: אתה משלם על הכל, אין שוויון
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:89394651ccc166f0b1dc3671d6e987f48bb9ecb71f77691aec8ebd7c911b8167
+approved_by: owner
+approved_at: '2026-12-28T18:02:44+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

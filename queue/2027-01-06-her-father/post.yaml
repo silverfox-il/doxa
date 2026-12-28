@@ -1,6 +1,6 @@
 id: 2027-01-06-her-father
 publish_at: 2027-01-06 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   לפני שאתה נכנס איתה לרציני, תכיר את אבא שלה.
@@ -71,9 +71,9 @@ source:
   section: המשפחה שלה
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:c8496cee89725f80c9d4972baa487f5a36a8de3df56f3d27c88bc3f2e6d168ca
+approved_by: owner
+approved_at: '2026-12-28T18:02:57+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

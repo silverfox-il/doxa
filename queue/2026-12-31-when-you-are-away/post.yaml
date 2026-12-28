@@ -1,6 +1,6 @@
 id: 2026-12-31-when-you-are-away
 publish_at: 2026-12-31 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   רוצה להכיר אותה באמת? תסתכל מה היא עושה כשאתה לא לידה.
@@ -71,9 +71,9 @@ source:
   section: איך היא מתנהגת כשאתה לא לידה
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:b44026e05d4ac100bbe472d74564bc80ef3ecdca6911d9b2af82c1ba65778e3f
+approved_by: owner
+approved_at: '2026-12-28T18:02:46+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

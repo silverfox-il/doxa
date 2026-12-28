@@ -1,6 +1,6 @@
 id: 2027-01-02-got-comfortable
 publish_at: 2027-01-02 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   נתת לה קשר רציני, ופתאום היא מדברת אליך אחרת.
@@ -71,9 +71,9 @@ source:
   section: האם השתן עולה לה לראש
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:de834677a19586af28d12d82f5ed00fbb4541537a0c52ae006ee17ddedcad9d7
+approved_by: owner
+approved_at: '2026-12-28T18:02:49+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

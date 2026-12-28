@@ -1,6 +1,6 @@
 id: 2027-01-04-the-sweatpants
 publish_at: 2027-01-04 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   היא הייתה מטופחת עד שנתת לה קשר. ואז הגיע הטרנינג.
@@ -71,9 +71,9 @@ source:
   section: עוברת שינוי פיזי קיצוני
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:42112e8000148444d3f70c00bc2f72244eb485e195868a45d493d5061c504668
+approved_by: owner
+approved_at: '2026-12-28T18:02:53+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
