@@ -2,14 +2,12 @@ id: 2027-01-06-her-father
 publish_at: 2027-01-06 15:00
 approved: false
 mode: render
-caption: 'לפני שאתה נכנס איתה לרציני, תכיר את אבא שלה.
-
+caption: |-
+  לפני שאתה נכנס איתה לרציני, תכיר את אבא שלה.
 
   תייג חבר שצריך לשמוע את זה.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -73,4 +71,14 @@ source:
   section: המשפחה שלה
 format: bold
 pillar: mind
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

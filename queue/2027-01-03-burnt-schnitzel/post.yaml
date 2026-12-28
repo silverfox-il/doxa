@@ -2,14 +2,12 @@ id: 2027-01-03-burnt-schnitzel
 publish_at: 2027-01-03 15:00
 approved: false
 mode: render
-caption: 'לא אכפת לי אם היא מבשלת טוב. אכפת לי אם היא מנסה.
-
+caption: |-
+  לא אכפת לי אם היא מבשלת טוב. אכפת לי אם היא מנסה.
 
   תייג חבר שצריך לשמוע את זה.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -73,4 +71,14 @@ source:
   section: איך היא מתפקדת בבית
 format: bold
 pillar: dating
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

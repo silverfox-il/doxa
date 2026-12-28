@@ -2,14 +2,12 @@ id: 2027-01-01-wedding-rush
 publish_at: 2027-01-01 15:00
 approved: false
 mode: render
-caption: 'היא רוצה להתחתן. השאלה אם היא רוצה להתחתן איתך.
-
+caption: |-
+  היא רוצה להתחתן. השאלה אם היא רוצה להתחתן איתך.
 
   תייג חבר שצריך לשמוע את זה.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -73,4 +71,14 @@ source:
   section: לחוצות חתונה
 format: bold
 pillar: status
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

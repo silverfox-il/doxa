@@ -2,14 +2,12 @@ id: 2026-12-31-when-you-are-away
 publish_at: 2026-12-31 15:00
 approved: false
 mode: render
-caption: 'רוצה להכיר אותה באמת? תסתכל מה היא עושה כשאתה לא לידה.
-
+caption: |-
+  רוצה להכיר אותה באמת? תסתכל מה היא עושה כשאתה לא לידה.
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -73,4 +71,14 @@ source:
   section: איך היא מתנהגת כשאתה לא לידה
 format: bold
 pillar: mind
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

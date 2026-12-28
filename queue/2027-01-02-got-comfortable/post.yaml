@@ -2,14 +2,12 @@ id: 2027-01-02-got-comfortable
 publish_at: 2027-01-02 15:00
 approved: false
 mode: render
-caption: 'נתת לה קשר רציני, ופתאום היא מדברת אליך אחרת.
-
+caption: |-
+  נתת לה קשר רציני, ופתאום היא מדברת אליך אחרת.
 
   מסכים או לא? תכתוב בתגובות.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -73,4 +71,14 @@ source:
   section: האם השתן עולה לה לראש
 format: bold
 pillar: mind
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
