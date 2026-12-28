@@ -31,10 +31,10 @@ pillar: status
 approved_hash: sha256:f598d3500685cccc796ff37b6bc130563d8e9c024e3d38cc793f6a9ddb106f31
 approved_by: owner
 approved_at: '2026-12-18T18:24:34+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '17948855880145575'
+permalink: https://www.instagram.com/reel/DhgI649oWp_/
+published_at: 2026-12-28T18:24:56+0000
 error: null
 story_id: null
 story_error: null
