@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-29-your-friends` at 2026-12-29 15:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 2/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -34,7 +34,7 @@
 | 2026-12-30 | `2026-12-30-card-the-drawer` | ✅ | rendered | — | — |
 | 2026-12-29 | `2026-12-29-interest-signs` | ✅ | rendered | — | — |
 | 2026-12-29 | `2026-12-29-your-friends` | ✅ | rendered | — | — |
-| 2026-12-29 | `2026-12-29-card-get-blocked` | ✅ | publishing | — | — |
+| 2026-12-29 | `2026-12-29-card-get-blocked` | ✅ | published | [link](https://www.instagram.com/reel/DhhpCBZtYeU/) | — |
 | 2026-12-28 | `2026-12-28-logistics` | ✅ | published | [link](https://www.instagram.com/reel/DhgI649oWp_/) | — |
 | 2026-12-28 | `2026-12-28-card-left-on-seen` | ✅ | published | [link](https://www.instagram.com/reel/DhfELXgB6pg/) | — |
 | 2026-12-27 | `2026-12-27-straight-to-yours` | ✅ | published | [link](https://www.instagram.com/reel/DhdheynOmYN/) | — |
