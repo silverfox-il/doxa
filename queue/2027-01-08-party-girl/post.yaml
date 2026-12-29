@@ -1,6 +1,6 @@
 id: 2027-01-08-party-girl
 publish_at: 2027-01-08 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   תמיד תאמין למה שהיא עושה, לא למה שהיא אומרת.
@@ -71,9 +71,9 @@ source:
   section: ילדת מסיבות
 format: bold
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:33b0b3d5c9304c7df213a1bd334c78e20308a8cbb227f959a6c070d9b54e2f44
+approved_by: owner
+approved_at: '2026-12-29T15:36:28+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

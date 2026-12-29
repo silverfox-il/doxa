@@ -1,6 +1,6 @@
 id: 2027-01-13-asleep-on-guard
 publish_at: 2027-01-13 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   אתה מZיין את האישה הלא נכונה ונרדם בשמירה? 21 שנה של מזונות.
@@ -64,9 +64,9 @@ source:
   section: לא להיות בשליטה על אמצעי המניעה
 format: bold
 pillar: second-round
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:d01d69387fbff662afeb7377e6e6cbca46549a4b88db0b5e17ca17143e5e022b
+approved_by: owner
+approved_at: '2026-12-29T15:36:32+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

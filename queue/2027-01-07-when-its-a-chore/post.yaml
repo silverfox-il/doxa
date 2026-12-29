@@ -1,6 +1,6 @@
 id: 2027-01-07-when-its-a-chore
 publish_at: 2027-01-07 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   אישה מאוהבת תרצה להZדיין איתך יותר מאשר אתה תרצה לZיין אותה.
@@ -71,9 +71,9 @@ source:
   section: סקס הופך לעול בשבילה
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:8e08562e30efcda3974a8c8d1705d3bebcdc534cd2782b518bfaf544f7207dda
+approved_by: owner
+approved_at: '2026-12-29T15:36:28+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

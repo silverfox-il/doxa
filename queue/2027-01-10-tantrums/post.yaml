@@ -1,6 +1,6 @@
 id: 2027-01-10-tantrums
 publish_at: 2027-01-10 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   ילדה בת 3 לא מקבלת מה שהיא רוצה? היא צועקת וזורקת את עצמה על הרצפה.
@@ -71,9 +71,9 @@ source:
   section: התפרצויות זעם והתנהגות מניפולטיבית
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:19d12d4a917b6c262f2b68344c37d105de2b50dc4f9383593f028b6da5191592
+approved_by: owner
+approved_at: '2026-12-29T15:36:30+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

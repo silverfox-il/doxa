@@ -1,6 +1,6 @@
 id: 2027-01-09-check-yourself
 publish_at: 2027-01-09 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   הרבה פעמים מערכות יחסים מתפרקות דווקא בגלל הגבר ולא בגלל האישה.
@@ -71,9 +71,9 @@ source:
   section: אתה בודק את עצמך
 format: bold
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:2d9758ce1a5839bb133abde42f00358bfc8b5b7cb8274e4a24d74a2bfe8f7776
+approved_by: owner
+approved_at: '2026-12-29T15:36:29+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

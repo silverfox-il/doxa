@@ -7,6 +7,13 @@
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
+| 2027-01-13 | `2027-01-13-asleep-on-guard` | ✅ | rendered | — | — |
+| 2027-01-12 | `2027-01-12-one-point-guard` | ✅ | rendered | — | — |
+| 2027-01-11 | `2027-01-11-competes-with-you` | ✅ | rendered | — | — |
+| 2027-01-10 | `2027-01-10-tantrums` | ✅ | rendered | — | — |
+| 2027-01-09 | `2027-01-09-check-yourself` | ✅ | rendered | — | — |
+| 2027-01-08 | `2027-01-08-party-girl` | ✅ | rendered | — | — |
+| 2027-01-07 | `2027-01-07-when-its-a-chore` | ✅ | rendered | — | — |
 | 2027-01-06 | `2027-01-06-sun-and-moon` | ✅ | rendered | — | — |
 | 2027-01-06 | `2027-01-06-her-father` | ✅ | rendered | — | — |
 | 2027-01-06 | `2027-01-06-card-guilty-compliment` | ✅ | rendered | — | — |

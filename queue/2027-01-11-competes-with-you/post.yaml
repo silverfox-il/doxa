@@ -1,6 +1,6 @@
 id: 2027-01-11-competes-with-you
 publish_at: 2027-01-11 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   נשים רוצות להיות עם ענק. היא רוצה להסתכל עליך מלמטה.
@@ -64,9 +64,9 @@ source:
   section: מנסה להתחרות בך
 format: bold
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:f0d140eee304e00cb7fb8dfcea1afcdf3201b25dfb36c5adb28dfcd0ec36163b
+approved_by: owner
+approved_at: '2026-12-29T15:36:30+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
