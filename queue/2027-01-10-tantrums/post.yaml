@@ -2,14 +2,12 @@ id: 2027-01-10-tantrums
 publish_at: 2027-01-10 15:00
 approved: false
 mode: render
-caption: 'ילדה בת 3 לא מקבלת מה שהיא רוצה? היא צועקת וזורקת את עצמה על הרצפה.
-
+caption: |-
+  ילדה בת 3 לא מקבלת מה שהיא רוצה? היא צועקת וזורקת את עצמה על הרצפה.
 
   מסכים או לא? תכתוב בתגובות.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -67,9 +65,20 @@ slides:
   body: ''
   layout: bottom
   items: []
+reel: null
 source:
   file: old_clean/06_warning.md
   section: התפרצויות זעם והתנהגות מניפולטיבית
 format: bold
 pillar: mind
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

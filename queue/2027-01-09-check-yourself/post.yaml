@@ -2,14 +2,12 @@ id: 2027-01-09-check-yourself
 publish_at: 2027-01-09 15:00
 approved: false
 mode: render
-caption: 'הרבה פעמים מערכות יחסים מתפרקות דווקא בגלל הגבר ולא בגלל האישה.
-
+caption: |-
+  הרבה פעמים מערכות יחסים מתפרקות דווקא בגלל הגבר ולא בגלל האישה.
 
   איזה משפט פה תפס אותך? תכתוב בתגובות.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -67,9 +65,20 @@ slides:
   body: ''
   layout: bottom
   items: []
+reel: null
 source:
   file: old_clean/06_warning.md
   section: אתה בודק את עצמך
 format: bold
 pillar: status
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

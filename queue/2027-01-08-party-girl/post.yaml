@@ -2,14 +2,12 @@ id: 2027-01-08-party-girl
 publish_at: 2027-01-08 15:00
 approved: false
 mode: render
-caption: 'תמיד תאמין למה שהיא עושה, לא למה שהיא אומרת.
-
+caption: |-
+  תמיד תאמין למה שהיא עושה, לא למה שהיא אומרת.
 
   תייג חבר שצריך לשמוע את זה.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -67,9 +65,20 @@ slides:
   body: ''
   layout: bottom
   items: []
+reel: null
 source:
   file: old_clean/06_warning.md
   section: ילדת מסיבות
 format: bold
 pillar: dating
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

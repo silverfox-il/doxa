@@ -2,14 +2,12 @@ id: 2027-01-12-one-point-guard
 publish_at: 2027-01-12 15:00
 approved: false
 mode: render
-caption: 'כשקבוצת כדורסל עולה למגרש, היא עולה עם רכז אחד.
-
+caption: |-
+  כשקבוצת כדורסל עולה למגרש, היא עולה עם רכז אחד.
 
   מסכים או לא? תכתוב בתגובות.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -60,9 +58,20 @@ slides:
   body: כשגבר אחר שוכב במיטה ומZיין את מי שאמורה להיות האישה שלך.
   layout: bottom
   items: []
+reel: null
 source:
   file: old_clean/06_warning.md
   section: אשת קריירה
 format: bold
 pillar: status
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

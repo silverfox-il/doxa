@@ -2,14 +2,12 @@ id: 2027-01-13-asleep-on-guard
 publish_at: 2027-01-13 15:00
 approved: false
 mode: render
-caption: 'אתה מZיין את האישה הלא נכונה ונרדם בשמירה? 21 שנה של מזונות.
-
+caption: |-
+  אתה מZיין את האישה הלא נכונה ונרדם בשמירה? 21 שנה של מזונות.
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides:
 - background: null
   kicker: ''
@@ -60,9 +58,20 @@ slides:
   body: תדאג לשלוט באמצעי המניעה.
   layout: bottom
   items: []
+reel: null
 source:
   file: old_clean/06_warning.md
   section: לא להיות בשליטה על אמצעי המניעה
 format: bold
 pillar: second-round
-status: queued
+approved_hash: null
+approved_by: null
+approved_at: null
+status: rendered
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
