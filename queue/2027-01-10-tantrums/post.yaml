@@ -1,0 +1,75 @@
+id: 2027-01-10-tantrums
+publish_at: 2027-01-10 15:00
+approved: false
+mode: render
+caption: 'ילדה בת 3 לא מקבלת מה שהיא רוצה? היא צועקת וזורקת את עצמה על הרצפה.
+
+
+  מסכים או לא? תכתוב בתגובות.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: ילדה בת 3 לא מקבלת מה שהיא רוצה? היא צועקת וזורקת את עצמה על הרצפה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אצל אישה בוגרת, התקפי זעם ומניפולציות באים בדרכים מגוונות.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: היא תשכור מאמן אישי כדי "לחזור לגזרה של פעם".
+  accent: ''
+  body: ודווקא את המאמן שאתה יודע שהיה לו עבר איתה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: היא תתלבש סקסי ותגיד שהיא יוצאת עם "חברות", והיא בעצם לא הולכת לשום מקום.
+  accent: ''
+  body: רק כדי לעצבן אותך.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אל תתווכח איתה על זה.
+  accent: ''
+  body: תשומת לב גברית היא הכל בעולמה של אישה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: ברגע שאתה לוקח את זה ממנה, היא מאבדת את דעתה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: בחורה שבאמת מפחדת לאבד אותך לא תתנהג ככה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: היא מתיישרת, או שאתה שולח אותה הביתה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+source:
+  file: old_clean/06_warning.md
+  section: התפרצויות זעם והתנהגות מניפולטיבית
+format: bold
+pillar: mind
+status: queued

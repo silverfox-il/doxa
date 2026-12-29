@@ -1,0 +1,75 @@
+id: 2027-01-08-party-girl
+publish_at: 2027-01-08 15:00
+approved: false
+mode: render
+caption: 'תמיד תאמין למה שהיא עושה, לא למה שהיא אומרת.
+
+
+  תייג חבר שצריך לשמוע את זה.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: תמיד תאמין למה שהיא עושה, לא למה שהיא אומרת.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: אתה לא יכול להיות במערכת יחסים רצינית עם בחורה שיוצאת קבוע למועדונים.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: זה כולל התארגנות של שעתיים.
+  accent: ''
+  body: שיער, איפור, בגדים, נעליים (שכמובן יתאימו להכל).
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: המטרה העיקרית היא לשווק את עצמה לגברים אחרים.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: לפעמים גרושה שהתחתנה מוקדם והייתה עסוקה בלגדל ילדים מרגישה שהיא "פספסה".
+  accent: ''
+  body: מבוגרת אומנם על הנייר, אבל עדיין ילדת מסיבות.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: 'שלא יבלבלו לך במוח: זה לא קנאה.'
+  accent: ''
+  body: רוב הגברים רוצים להיות בטוחים שהאישה שאיתם אקסקלוסיבית.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: היא מתנהגת כרווקה, אבל "מדברת" שהיא בזוגיות איתך.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: תאמין למעשים, לא למילים.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+source:
+  file: old_clean/06_warning.md
+  section: ילדת מסיבות
+format: bold
+pillar: dating
+status: queued

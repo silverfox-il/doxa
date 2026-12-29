@@ -1,0 +1,75 @@
+id: 2027-01-09-check-yourself
+publish_at: 2027-01-09 15:00
+approved: false
+mode: render
+caption: 'הרבה פעמים מערכות יחסים מתפרקות דווקא בגלל הגבר ולא בגלל האישה.
+
+
+  איזה משפט פה תפס אותך? תכתוב בתגובות.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: הרבה פעמים מערכות יחסים מתפרקות דווקא בגלל הגבר ולא בגלל האישה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: בהתחלה היית עקבי, ופתאום התחלת לחפף?
+  accent: ''
+  body: מי שנפל פה במבחן הוא אתה.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: נשים הן יצורים של דפוסים.
+  accent: ''
+  body: היא מזהה שאתה פתאום כבר לא מבקש ממנה דברים מסוימים.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: או שהיא הפסיקה לעשות דברים שהיא נהגה לעשות, ואתה לא הערת לה על כך.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: זה מסמן עבורה חור במנהיגות שלך.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: לפני 6 חודשים אמרת לה לסדר את המיטה.
+  accent: ''
+  body: עכשיו זה לא כזה "חשוב".
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: ככה זה מתחיל, בדברים הקטנים האלה.
+  accent: ''
+  body: והכבוד שלה אליך יתדרדר יותר ויותר.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: נשים תמיד יבחנו אותך, כדי לראות אם אתה ממשיך להיות הגבר.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+source:
+  file: old_clean/06_warning.md
+  section: אתה בודק את עצמך
+format: bold
+pillar: status
+status: queued

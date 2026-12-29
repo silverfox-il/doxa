@@ -1,0 +1,68 @@
+id: 2027-01-11-competes-with-you
+publish_at: 2027-01-11 15:00
+approved: false
+mode: render
+caption: 'נשים רוצות להיות עם ענק. היא רוצה להסתכל עליך מלמטה.
+
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides:
+- background: null
+  kicker: ''
+  title: נשים רוצות להיות עם ענק. היא רוצה להסתכל עליך מלמטה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: בחורות שמנסות להתחרות בך אולי ייראו מגניבות בהתחלה.
+  accent: ''
+  body: זה לא יותר ממבחן למסוגלות שלך כגבר.
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: ברגע שהיא מנסה להתחרות בך, היא חושבת שהיא יותר טובה ממך.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: בחורה כזו לא תכבד אותך, ובסופו של דבר תנסה להחליף אותך.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: היא חייבת להרגיש שהיא עם גבר שנמצא לפחות רמה אחת או שתיים מעליה.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: היא תפסיק להתחרות ברגע שהיא תאמין שהיא מקבלת עסקה מעולה מלהיות איתך.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: במקום להתחרות איתך, היא תעריץ אותך.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+source:
+  file: old_clean/06_warning.md
+  section: מנסה להתחרות בך
+format: bold
+pillar: dating
+status: queued
