@@ -31,7 +31,7 @@ pillar: mind
 approved_hash: sha256:60bc2f55535075b8d93a471e0a3be17dfbe786e3ff28fa56677fc8f837774ca8
 approved_by: owner
 approved_at: '2026-12-18T18:24:36+02:00'
-status: rendered
+status: publishing
 ig_media_id: null
 permalink: null
 published_at: null
