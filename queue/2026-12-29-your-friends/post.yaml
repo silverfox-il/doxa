@@ -74,10 +74,10 @@ pillar: dating
 approved_hash: sha256:0259ca1ca1ef843242cb7721c7f51344d67d5d78547ef897b15ffbeff8252c5a
 approved_by: owner
 approved_at: '2026-12-28T18:02:42+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '17975978961203277'
+permalink: https://www.instagram.com/p/DhiLUloEdgQ/
+published_at: 2026-12-29T13:24:10+0000
 error: null
 story_id: null
 story_error: null
