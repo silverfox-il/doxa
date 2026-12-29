@@ -31,10 +31,10 @@ pillar: mind
 approved_hash: sha256:60bc2f55535075b8d93a471e0a3be17dfbe786e3ff28fa56677fc8f837774ca8
 approved_by: owner
 approved_at: '2026-12-18T18:24:36+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '17871617370694688'
+permalink: https://www.instagram.com/reel/DhitpcVBnZl/
+published_at: 2026-12-29T18:24:17+0000
 error: null
 story_id: null
 story_error: null
