@@ -1,0 +1,44 @@
+id: 2027-01-11-card-she-is-late
+publish_at: 2027-01-11 10:00
+approved: false
+mode: reel
+caption: 'היא לא מופיעה עד שעה מסוימת? אתה נוסע.
+
+
+  שמור את הפוסט. תחזור אליו כשתצטרך.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides: []
+reel:
+  lines:
+  - היא לא מופיעה עד שעה מסוימת? אתה נוסע.
+  - איחרה? אל תיתן לה להיכנס לאוטו בלי שהבהרת לה שאתה לא אוהב שמאחרים לך.
+  - אל תצעק, אל תהיה בוטה. תשמור על נימוס.
+  - היא תבין שאתה גבר עם סטנדרטים.
+  - וזה ירטיב לה את הKוס עוד יותר.
+  music: alex-morgan-dark-trap-lazy-beat-instrumental-587390.mp3
+  per_line: 1.0
+  hold: 9.0
+  stories: null
+  style: card
+  video: null
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: איחורים
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
