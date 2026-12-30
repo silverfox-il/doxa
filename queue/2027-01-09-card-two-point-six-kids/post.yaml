@@ -1,6 +1,6 @@
 id: 2027-01-09-card-two-point-six-kids
 publish_at: 2027-01-09 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "שמעי, זה ברור שאת מתה עליי, אבל אני עדיין לא פנוי להתחתן."
@@ -28,9 +28,9 @@ source:
   section: הגזמה וחיזוי העתיד
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:50317f8d60d157b060093aee6b763ffd3b99731475eee2273758777ba0c01f51
+approved_by: owner
+approved_at: '2026-12-30T10:03:31+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

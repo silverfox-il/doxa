@@ -1,6 +1,6 @@
 id: 2027-01-10-card-push-pull
 publish_at: 2027-01-10 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   תן לה מחמאה, ומיד אחריה תגובה שלילית. שהאגו שלה לא יסבול מאינפלציה.
@@ -28,9 +28,9 @@ source:
   section: Push Pull
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:1e7856aa2e9f7c959d39a06cde85e448a15349efa1279d74730c3d8e9d4b7909
+approved_by: owner
+approved_at: '2026-12-30T10:03:33+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
