@@ -1,6 +1,6 @@
 id: 2027-01-08-the-foodie
 publish_at: 2027-01-08 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "אוסף אותך בשמונה, נוסעים לשתות יין על חוף פלמחים."
@@ -28,9 +28,9 @@ source:
   section: חולת אוכל
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:2618cc67c4c614bc4037c557b58b0ca739277f7ad6f9608ad057439e38a75b29
+approved_by: owner
+approved_at: '2026-12-30T10:20:58+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

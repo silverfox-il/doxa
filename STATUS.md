@@ -7,22 +7,22 @@
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
-| 2027-01-13 | `2027-01-13-how-many` | — | queued | — | — |
+| 2027-01-13 | `2027-01-13-how-many` | ✅ | rendered | — | — |
 | 2027-01-13 | `2027-01-13-asleep-on-guard` | ✅ | rendered | — | — |
-| 2027-01-12 | `2027-01-12-he-hit-on-me` | — | queued | — | — |
+| 2027-01-12 | `2027-01-12-he-hit-on-me` | ✅ | rendered | — | — |
 | 2027-01-12 | `2027-01-12-one-point-guard` | ✅ | rendered | — | — |
-| 2027-01-11 | `2027-01-11-the-earrings` | — | queued | — | — |
+| 2027-01-11 | `2027-01-11-the-earrings` | ✅ | rendered | — | — |
 | 2027-01-11 | `2027-01-11-competes-with-you` | ✅ | rendered | — | — |
 | 2027-01-11 | `2027-01-11-card-she-is-late` | ✅ | rendered | — | — |
-| 2027-01-10 | `2027-01-10-the-gentleman` | — | queued | — | — |
+| 2027-01-10 | `2027-01-10-the-gentleman` | ✅ | rendered | — | — |
 | 2027-01-10 | `2027-01-10-tantrums` | ✅ | rendered | — | — |
 | 2027-01-10 | `2027-01-10-card-push-pull` | ✅ | rendered | — | — |
-| 2027-01-09 | `2027-01-09-the-tv-test` | — | queued | — | — |
+| 2027-01-09 | `2027-01-09-the-tv-test` | ✅ | rendered | — | — |
 | 2027-01-09 | `2027-01-09-check-yourself` | ✅ | rendered | — | — |
 | 2027-01-09 | `2027-01-09-card-two-point-six-kids` | ✅ | rendered | — | — |
-| 2027-01-08 | `2027-01-08-the-foodie` | — | queued | — | — |
+| 2027-01-08 | `2027-01-08-the-foodie` | ✅ | rendered | — | — |
 | 2027-01-08 | `2027-01-08-party-girl` | ✅ | rendered | — | — |
-| 2027-01-07 | `2027-01-07-would-you-go-home` | — | queued | — | — |
+| 2027-01-07 | `2027-01-07-would-you-go-home` | ✅ | rendered | — | — |
 | 2027-01-07 | `2027-01-07-when-its-a-chore` | ✅ | rendered | — | — |
 | 2027-01-06 | `2027-01-06-sun-and-moon` | ✅ | rendered | — | — |
 | 2027-01-06 | `2027-01-06-her-father` | ✅ | rendered | — | — |

@@ -1,6 +1,6 @@
 id: 2027-01-07-would-you-go-home
 publish_at: 2027-01-07 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "היית הולכת הביתה עם בחור שרק הכרת ועושה איתו Sקס?"
@@ -28,9 +28,9 @@ source:
   section: שאלה היפותטית
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:2ee48fb5aeb20e23135cb458019bd9f17f50b6319e61b4f94e3ddf6efd60ac4e
+approved_by: owner
+approved_at: '2026-12-30T10:20:56+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

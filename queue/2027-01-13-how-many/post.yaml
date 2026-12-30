@@ -1,6 +1,6 @@
 id: 2027-01-13-how-many
 publish_at: 2027-01-13 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "עם כמה בחורות שכבת?"
@@ -28,9 +28,9 @@ source:
   section: עם כמה שכבת
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:7f8cbc21aff4b8c682ed1e052a09e6f3d3589e5c48affeda0ce7ac86c72fe555
+approved_by: owner
+approved_at: '2026-12-30T10:21:08+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

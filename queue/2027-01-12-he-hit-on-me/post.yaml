@@ -1,6 +1,6 @@
 id: 2027-01-12-he-hit-on-me
 publish_at: 2027-01-12 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "תראה, הבחור הזה התחיל איתי."
@@ -28,9 +28,9 @@ source:
   section: הבחור הזה התחיל איתי
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:aef45333f25fa98a3d3e9916e1019f84e094a01909ea8b33b4b51abcc1266e91
+approved_by: owner
+approved_at: '2026-12-30T10:21:06+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

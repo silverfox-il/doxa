@@ -1,6 +1,6 @@
 id: 2027-01-10-the-gentleman
 publish_at: 2027-01-10 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "גבר ג'נטלמן פותח את הדלת לדייט שלו."
@@ -28,9 +28,9 @@ source:
   section: גבר ג'נטלמן
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:44ef1514dae9e4ba7b2b1109343f33a2b86f29a74ab84c10385d1d2341395adf
+approved_by: owner
+approved_at: '2026-12-30T10:21:03+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

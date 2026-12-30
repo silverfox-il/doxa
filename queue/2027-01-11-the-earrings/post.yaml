@@ -1,6 +1,6 @@
 id: 2027-01-11-the-earrings
 publish_at: 2027-01-11 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   תזיז את השיער שלה מצד אחד לשני. "וואי, איזה עגילים יפים. של שאנל?"
@@ -28,9 +28,9 @@ source:
   section: נשיקה
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:de2ee74f5372f274c80cb82a0e79acfb171bb25d95caf561790005cd4392ef17
+approved_by: owner
+approved_at: '2026-12-30T10:21:05+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

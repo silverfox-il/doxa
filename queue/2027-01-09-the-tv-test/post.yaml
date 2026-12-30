@@ -1,6 +1,6 @@
 id: 2027-01-09-the-tv-test
 publish_at: 2027-01-09 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   תאר לעצמך שכל ההתכתבות שלך איתה משודרת בטלוויזיה ענקית לכל העיר.
@@ -28,9 +28,9 @@ source:
   section: מבחן הטלוויזיה
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:ad257c86fa68f90105d3d21276351f8671b4e1ade9ab7c29a6ffba4a67e9dce4
+approved_by: owner
+approved_at: '2026-12-30T10:21:00+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
