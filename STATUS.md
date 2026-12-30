@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-30-dont-lick` at 2026-12-30 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -50,7 +50,7 @@
 | 2026-12-31 | `2026-12-31-when-you-are-away` | ✅ | rendered | — | — |
 | 2026-12-31 | `2026-12-31-card-limp-handshake` | ✅ | rendered | — | — |
 | 2026-12-30 | `2026-12-30-dont-lick` | ✅ | rendered | — | — |
-| 2026-12-30 | `2026-12-30-two-doors` | ✅ | publishing | — | — |
+| 2026-12-30 | `2026-12-30-two-doors` | ✅ | published | [link](https://www.instagram.com/reel/DhlBOnEsygj/) | — |
 | 2026-12-30 | `2026-12-30-who-pays-decides` | ✅ | published | [link](https://www.instagram.com/p/DhkwHX5FrWY/) | — |
 | 2026-12-30 | `2026-12-30-card-the-drawer` | ✅ | published | [link](https://www.instagram.com/reel/DhkN0zpBznL/) | — |
 | 2026-12-29 | `2026-12-29-interest-signs` | ✅ | published | [link](https://www.instagram.com/reel/DhitpcVBnZl/) | — |
