@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2026-12-30-who-pays-decides` at 2026-12-30 15:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** unknown
+- **Today's quota:** 3/50 in the last 24h
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -48,7 +48,7 @@
 | 2026-12-30 | `2026-12-30-dont-lick` | ✅ | rendered | — | — |
 | 2026-12-30 | `2026-12-30-two-doors` | ✅ | rendered | — | — |
 | 2026-12-30 | `2026-12-30-who-pays-decides` | ✅ | rendered | — | — |
-| 2026-12-30 | `2026-12-30-card-the-drawer` | ✅ | rendered | — | — |
+| 2026-12-30 | `2026-12-30-card-the-drawer` | ✅ | publishing | — | — |
 | 2026-12-29 | `2026-12-29-interest-signs` | ✅ | published | [link](https://www.instagram.com/reel/DhitpcVBnZl/) | — |
 | 2026-12-29 | `2026-12-29-your-friends` | ✅ | published | [link](https://www.instagram.com/p/DhiLUloEdgQ/) | — |
 | 2026-12-29 | `2026-12-29-card-get-blocked` | ✅ | published | [link](https://www.instagram.com/reel/DhhpCBZtYeU/) | — |
