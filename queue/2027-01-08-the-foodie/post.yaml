@@ -1,0 +1,43 @@
+id: 2027-01-08-the-foodie
+publish_at: 2027-01-08 20:00
+approved: false
+mode: reel
+caption: '"אוסף אותך בשמונה, נוסעים לשתות יין על חוף פלמחים."
+
+
+  הכל כתוב בספר.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides: []
+reel:
+  lines:
+  - '"אוסף אותך בשמונה, נוסעים לשתות יין על חוף פלמחים."'
+  - היא רוצה לצאת לדייט איתך? היא תגיד כן מיד ולא תתווכח.
+  - '"אולי נצא למסעדה ההיא? אני רוצה קוקטייל, יש שם גם מנות מטורפות."'
+  - באותו רגע אתה יודע שהיא חולת אוכל, והיא באה רק לנצל.
+  music: gr0za-rnb-rnb-type-beat-561707.mp3
+  per_line: 0.8
+  hold: 9.0
+  stories: null
+  style: null
+  video: woman-wine-phone-dinner.mp4
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: חולת אוכל
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

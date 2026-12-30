@@ -1,0 +1,43 @@
+id: 2027-01-09-the-tv-test
+publish_at: 2027-01-09 20:00
+approved: false
+mode: reel
+caption: 'תאר לעצמך שכל ההתכתבות שלך איתה משודרת בטלוויזיה ענקית לכל העיר.
+
+
+  שמור את הפוסט. תחזור אליו כשתצטרך.
+
+  .
+
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+slides: []
+reel:
+  lines:
+  - תאר לעצמך שכל ההתכתבות שלך איתה משודרת בטלוויזיה ענקית לכל העיר.
+  - האם תתבייש אם כולם יראו מה אתה שולח לה?
+  - אם התשובה היא כן, אל תשלח.
+  - זה ימנע ממך לצאת סימפ.
+  music: music-for-videos-rnb-hip-hop-beat-150390.mp3
+  per_line: 0.8
+  hold: 9.0
+  stories: null
+  style: null
+  video: man45-pensive-desk.mp4
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: מבחן הטלוויזיה
+format: null
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
