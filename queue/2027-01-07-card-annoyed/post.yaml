@@ -2,14 +2,12 @@ id: 2027-01-07-card-annoyed
 publish_at: 2027-01-07 10:00
 approved: false
 mode: reel
-caption: 'הבחורה מעצבנת וקצת כלבה?
-
+caption: |-
+  הבחורה מעצבנת וקצת כלבה?
 
   תייג חבר שצריך לשמוע את זה.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides: []
 reel:
   lines:
@@ -34,7 +32,7 @@ pillar: dating
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null

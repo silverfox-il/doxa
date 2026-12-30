@@ -2,14 +2,12 @@ id: 2027-01-12-card-how-she-feels
 publish_at: 2027-01-12 10:00
 approved: false
 mode: reel
-caption: 'אם הבחורה חוותה Sקס מצוין איתך, היא תתחיל לפתח רגשות עוצמתיים כלפיך.
-
+caption: |-
+  אם הבחורה חוותה Sקס מצוין איתך, היא תתחיל לפתח רגשות עוצמתיים כלפיך.
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides: []
 reel:
   lines:
@@ -34,7 +32,7 @@ pillar: dating
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null

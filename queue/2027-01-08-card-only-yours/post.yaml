@@ -2,14 +2,12 @@ id: 2027-01-08-card-only-yours
 publish_at: 2027-01-08 10:00
 approved: false
 mode: reel
-caption: 'עמוק בפנים, בחורה שקשורה לך רגשית רוצה להיות "שלך" בלבד.
-
+caption: |-
+  עמוק בפנים, בחורה שקשורה לך רגשית רוצה להיות "שלך" בלבד.
 
   שלח את זה לחבר שחוזר עכשיו למשחק.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides: []
 reel:
   lines:
@@ -33,7 +31,7 @@ pillar: mind
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null
