@@ -2,14 +2,12 @@ id: 2027-01-10-the-gentleman
 publish_at: 2027-01-10 20:00
 approved: false
 mode: reel
-caption: '"גבר ג''נטלמן פותח את הדלת לדייט שלו."
-
+caption: |-
+  "גבר ג'נטלמן פותח את הדלת לדייט שלו."
 
   זה מפורט בספר.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides: []
 reel:
   lines:
@@ -33,7 +31,7 @@ pillar: dating
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null

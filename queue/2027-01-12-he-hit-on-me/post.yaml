@@ -2,14 +2,12 @@ id: 2027-01-12-he-hit-on-me
 publish_at: 2027-01-12 20:00
 approved: false
 mode: reel
-caption: '"תראה, הבחור הזה התחיל איתי."
-
+caption: |-
+  "תראה, הבחור הזה התחיל איתי."
 
   איזה משפט פה תפס אותך? תכתוב בתגובות.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides: []
 reel:
   lines:
@@ -33,7 +31,7 @@ pillar: dating
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null

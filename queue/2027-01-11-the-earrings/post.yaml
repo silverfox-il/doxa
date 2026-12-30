@@ -2,14 +2,12 @@ id: 2027-01-11-the-earrings
 publish_at: 2027-01-11 20:00
 approved: false
 mode: reel
-caption: 'תזיז את השיער שלה מצד אחד לשני. "וואי, איזה עגילים יפים. של שאנל?"
-
+caption: |-
+  תזיז את השיער שלה מצד אחד לשני. "וואי, איזה עגילים יפים. של שאנל?"
 
   תייג חבר שצריך לשמוע את זה.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides: []
 reel:
   lines:
@@ -33,7 +31,7 @@ pillar: mind
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null

@@ -2,14 +2,12 @@ id: 2027-01-08-the-foodie
 publish_at: 2027-01-08 20:00
 approved: false
 mode: reel
-caption: '"אוסף אותך בשמונה, נוסעים לשתות יין על חוף פלמחים."
-
+caption: |-
+  "אוסף אותך בשמונה, נוסעים לשתות יין על חוף פלמחים."
 
   הכל כתוב בספר.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides: []
 reel:
   lines:
@@ -33,7 +31,7 @@ pillar: status
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null

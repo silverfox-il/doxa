@@ -2,14 +2,12 @@ id: 2027-01-09-the-tv-test
 publish_at: 2027-01-09 20:00
 approved: false
 mode: reel
-caption: 'תאר לעצמך שכל ההתכתבות שלך איתה משודרת בטלוויזיה ענקית לכל העיר.
-
+caption: |-
+  תאר לעצמך שכל ההתכתבות שלך איתה משודרת בטלוויזיה ענקית לכל העיר.
 
   שמור את הפוסט. תחזור אליו כשתצטרך.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides: []
 reel:
   lines:
@@ -33,7 +31,7 @@ pillar: mind
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null

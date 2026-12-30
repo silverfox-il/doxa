@@ -2,14 +2,12 @@ id: 2027-01-13-how-many
 publish_at: 2027-01-13 20:00
 approved: false
 mode: reel
-caption: '"עם כמה בחורות שכבת?"
-
+caption: |-
+  "עם כמה בחורות שכבת?"
 
   מסכים או לא? תכתוב בתגובות.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides: []
 reel:
   lines:
@@ -33,7 +31,7 @@ pillar: status
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null
