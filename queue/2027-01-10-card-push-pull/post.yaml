@@ -2,14 +2,12 @@ id: 2027-01-10-card-push-pull
 publish_at: 2027-01-10 10:00
 approved: false
 mode: reel
-caption: 'תן לה מחמאה, ומיד אחריה תגובה שלילית. שהאגו שלה לא יסבול מאינפלציה.
-
+caption: |-
+  תן לה מחמאה, ומיד אחריה תגובה שלילית. שהאגו שלה לא יסבול מאינפלציה.
 
   תייג חבר שצריך לשמוע את זה.
-
   .
-
-  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen'
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
 slides: []
 reel:
   lines:
@@ -33,7 +31,7 @@ pillar: dating
 approved_hash: null
 approved_by: null
 approved_at: null
-status: queued
+status: rendered
 ig_media_id: null
 permalink: null
 published_at: null
