@@ -1,6 +1,6 @@
 id: 2027-01-14-card-i-will-think
 publish_at: 2027-01-14 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא עונה לך "אני אחשוב על זה"? זה מבחן.
@@ -28,9 +28,9 @@ source:
   section: אני אחשוב על זה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:8789f3028f9c4f7d58b9bfce76a9e493130ce088bd7d973fdc1cb5b65c01b847
+approved_by: owner
+approved_at: '2026-12-31T12:35:42+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

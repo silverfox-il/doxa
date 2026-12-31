@@ -1,6 +1,6 @@
 id: 2027-01-14-the-test-after
 publish_at: 2027-01-14 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   אתה מתחיל להכיר אותה רק אחרי שאתה שוכב איתה.
@@ -57,9 +57,9 @@ source:
   section: המבחן שאחרי
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:88a2c819352a63bea1629a79134b2cd81a5c63bb9dc873fcde1b4bc09daa7e44
+approved_by: owner
+approved_at: '2026-12-31T12:35:43+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2027-01-15-card-his-cute-dog
 publish_at: 2027-01-15 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "אז רוצה לבוא אליי הביתה?" זה בוטה מדי, זה ברור מדי.
@@ -29,9 +29,9 @@ source:
   section: תירוץ מקובל חברתית
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:278190c62c1932fb0a98acaeb4926760cf7c8c5041102cac3c6f67f85d688ba3
+approved_by: owner
+approved_at: '2026-12-31T12:35:44+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

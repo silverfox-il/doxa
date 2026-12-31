@@ -1,6 +1,6 @@
 id: 2027-01-19-do-you-love-me
 publish_at: 2027-01-19 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   "אני אוהבת אותך. אתה אוהב אותי?"
@@ -50,9 +50,9 @@ source:
   section: אתה אוהב אותי
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:7c22285217bf9f26eaa68e01f2df11bc0a5ecc8921948743f5a4e805acdcad9a
+approved_by: owner
+approved_at: '2026-12-31T12:35:53+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

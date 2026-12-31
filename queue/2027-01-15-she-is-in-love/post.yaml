@@ -1,6 +1,6 @@
 id: 2027-01-15-she-is-in-love
 publish_at: 2027-01-15 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   ככה נראית אישה עם תשוקה בוערת אליך.
@@ -71,9 +71,9 @@ source:
   section: סימנים לתשוקה בוערת
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:842385544dbd169bffcd4128638b83cb0b77ce75166c5f8bbd23c83958800f38
+approved_by: owner
+approved_at: '2026-12-31T12:35:45+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

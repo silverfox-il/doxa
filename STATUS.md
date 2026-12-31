@@ -7,6 +7,20 @@
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
+| 2027-01-20 | `2027-01-20-how-to-love-her` | ✅ | rendered | — | — |
+| 2027-01-20 | `2027-01-20-card-little-witch` | ✅ | rendered | — | — |
+| 2027-01-19 | `2027-01-19-do-you-love-me` | ✅ | rendered | — | — |
+| 2027-01-19 | `2027-01-19-card-dont-remind-her` | ✅ | rendered | — | — |
+| 2027-01-18 | `2027-01-18-moving-in` | ✅ | rendered | — | — |
+| 2027-01-18 | `2027-01-18-card-another-date` | ✅ | rendered | — | — |
+| 2027-01-17 | `2027-01-17-breaks-rules` | ✅ | rendered | — | — |
+| 2027-01-17 | `2027-01-17-card-date-questions` | ✅ | rendered | — | — |
+| 2027-01-16 | `2027-01-16-your-last-name` | ✅ | rendered | — | — |
+| 2027-01-16 | `2027-01-16-card-with-every-girl` | ✅ | rendered | — | — |
+| 2027-01-15 | `2027-01-15-she-is-in-love` | ✅ | rendered | — | — |
+| 2027-01-15 | `2027-01-15-card-his-cute-dog` | ✅ | rendered | — | — |
+| 2027-01-14 | `2027-01-14-the-test-after` | ✅ | rendered | — | — |
+| 2027-01-14 | `2027-01-14-card-i-will-think` | ✅ | rendered | — | — |
 | 2027-01-13 | `2027-01-13-how-many` | ✅ | rendered | — | — |
 | 2027-01-13 | `2027-01-13-asleep-on-guard` | ✅ | rendered | — | — |
 | 2027-01-13 | `2027-01-13-card-her-movement` | — | rendered | — | — |

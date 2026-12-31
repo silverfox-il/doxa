@@ -1,6 +1,6 @@
 id: 2027-01-17-breaks-rules
 publish_at: 2027-01-17 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   "אני לא שוכבת בדייט הראשון."
@@ -57,9 +57,9 @@ source:
   section: שוברת חוקים
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:79a5064114fd0fa99cb12a70fa9e48281f35f306c0d9c017612c503fac59dcdb
+approved_by: owner
+approved_at: '2026-12-31T12:35:48+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

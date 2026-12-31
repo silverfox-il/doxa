@@ -1,6 +1,6 @@
 id: 2027-01-19-card-dont-remind-her
 publish_at: 2027-01-19 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   קבעת איתה? קבעת. אל תוודא שהיא באה.
@@ -28,9 +28,9 @@ source:
   section: הימים של לפני הדייט
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:550f6fe6df79eb7511a133e892ee0d793d11b209e1ec3d5c9af447b8748f08c6
+approved_by: owner
+approved_at: '2026-12-31T12:35:52+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

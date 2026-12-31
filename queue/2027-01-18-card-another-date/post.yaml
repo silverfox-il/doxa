@@ -1,6 +1,6 @@
 id: 2027-01-18-card-another-date
 publish_at: 2027-01-18 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "אני עמוסה מאוד, אל תשאל." "אולי פעם אחרת."
@@ -29,9 +29,9 @@ source:
   section: הצעה לתאריך אחר
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:dd8795e77d1c3a4f39de7ff268f4274195673575aabb44dffd497e5fe91bbf46
+approved_by: owner
+approved_at: '2026-12-31T12:35:50+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

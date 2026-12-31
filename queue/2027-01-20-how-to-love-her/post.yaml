@@ -1,6 +1,6 @@
 id: 2027-01-20-how-to-love-her
 publish_at: 2027-01-20 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   אתה חושב לעצמך: "אני צריך להיות אלפא. קשוח. קר רוח. רודן."
@@ -57,9 +57,9 @@ source:
   section: איך לאהוב אישה בדרך הבריאה
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:5987c266d0371d3f1c0faf4a543bbf98c5fe7ce8eb991dd2d465fb7ac4e3432f
+approved_by: owner
+approved_at: '2026-12-31T12:35:55+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

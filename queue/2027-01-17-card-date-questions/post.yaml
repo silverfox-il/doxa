@@ -1,6 +1,6 @@
 id: 2027-01-17-card-date-questions
 publish_at: 2027-01-17 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   שאלות לדייט, רק כשהיא כבר חמה עליך:
@@ -29,9 +29,9 @@ source:
   section: שאלות סקסיות
 format: null
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:4b7621a17f0559d3d4d5ebaaa49884e442f7477899098b2421bd8ab4ddc969c5
+approved_by: owner
+approved_at: '2026-12-31T12:35:49+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

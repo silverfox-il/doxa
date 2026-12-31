@@ -1,6 +1,6 @@
 id: 2027-01-16-card-with-every-girl
 publish_at: 2027-01-16 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "אתה מתחיל ככה עם כל בחורה?"
@@ -27,9 +27,9 @@ source:
   section: אתה מתחיל ככה עם כל בחורה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:1e3870778c62d52ded890bef9c46c0f0ee13f54322777b4774527996c83542d5
+approved_by: owner
+approved_at: '2026-12-31T12:35:46+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2027-01-20-card-little-witch
 publish_at: 2027-01-20 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   העלבות פלרטטניות לשלוח לה:
@@ -29,9 +29,9 @@ source:
   section: שלילים
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:f0629de35404dd0b089e2611ee3133a6abd8934a32fddbfcb75dc63d4db684a1
+approved_by: owner
+approved_at: '2026-12-31T12:35:54+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

@@ -1,6 +1,6 @@
 id: 2027-01-18-moving-in
 publish_at: 2027-01-18 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   אתה מכיר אישה באמת רק אחרי שאתה עובר לגור איתה.
@@ -50,9 +50,9 @@ source:
   section: לעבור לגור ביחד
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:db9085383ebe77fcf5504cba5a859d22a8da2ee30b44d61fc8a7b3d0f7df544c
+approved_by: owner
+approved_at: '2026-12-31T12:35:51+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

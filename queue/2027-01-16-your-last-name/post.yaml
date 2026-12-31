@@ -1,6 +1,6 @@
 id: 2027-01-16-your-last-name
 publish_at: 2027-01-16 15:00
-approved: false
+approved: true
 mode: render
 caption: |-
   היא לא מתכוונת לקחת את שם המשפחה שלך? ברח, ומהר.
@@ -57,9 +57,9 @@ source:
   section: שם המשפחה
 format: bold
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:8a2b878ce953e9fb9ad4c2c46de928edbe070a91f5703152026a39740b86ff02
+approved_by: owner
+approved_at: '2026-12-31T12:35:47+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
