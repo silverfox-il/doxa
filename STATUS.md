@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2027-01-01-card-buyer-not-seller` at 2027-01-01 10:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -60,7 +60,7 @@
 | 2027-01-01 | `2027-01-01-cut-her-off` | ✅ | rendered | — | — |
 | 2027-01-01 | `2027-01-01-wedding-rush` | ✅ | rendered | — | — |
 | 2027-01-01 | `2027-01-01-card-buyer-not-seller` | ✅ | rendered | — | — |
-| 2026-12-31 | `2026-12-31-come-here` | ✅ | publishing | — | — |
+| 2026-12-31 | `2026-12-31-come-here` | ✅ | published | [link](https://www.instagram.com/reel/Dhn3LtjA-pM/) | — |
 | 2026-12-31 | `2026-12-31-when-you-are-away` | ✅ | published | [link](https://www.instagram.com/p/DhnYWGokUrZ/) | — |
 | 2026-12-31 | `2026-12-31-card-limp-handshake` | ✅ | published | [link](https://www.instagram.com/reel/Dhm1_dBhDLI/) | — |
 | 2026-12-30 | `2026-12-30-dont-lick` | ✅ | published | [link](https://www.instagram.com/reel/DhlV3zYNMz3/) | — |
