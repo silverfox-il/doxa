@@ -1,0 +1,70 @@
+id: 2027-01-16-your-last-name
+publish_at: 2027-01-16 15:00
+approved: false
+mode: render
+caption: |-
+  היא לא מתכוונת לקחת את שם המשפחה שלך? ברח, ומהר.
+
+  מסכים או לא? תכתוב בתגובות.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides:
+- background: null
+  kicker: ''
+  title: היא לא מתכוונת לקחת את שם המשפחה שלך? ברח, ומהר.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: '"אני לא שייכת לך." "אתה לא הבעלים שלי."'
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: חלקן מתפשרות ומוסיפות את השם שלך לשלהן. זו דחייה רכה יותר.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: היא לא רואה בך "הכי טוב שהיא יכולה להשיג".
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: היא לא באמת אוהבת אותך.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+- background: null
+  kicker: ''
+  title: לא לקחה את שם המשפחה שלך בנישואין? היא בשמחה תיקח את הבית שלך בגירושין.
+  accent: ''
+  body: ''
+  layout: bottom
+  items: []
+reel: null
+source:
+  file: old_clean/06_warning.md
+  section: שם המשפחה
+format: bold
+pillar: mind
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

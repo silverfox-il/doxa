@@ -1,0 +1,42 @@
+id: 2027-01-18-card-another-date
+publish_at: 2027-01-18 10:00
+approved: false
+mode: reel
+caption: |-
+  "אני עמוסה מאוד, אל תשאל." "אולי פעם אחרת."
+
+  שמור את הפוסט. תחזור אליו כשתצטרך.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
+reel:
+  lines:
+  - '"אני עמוסה מאוד, אל תשאל." "אולי פעם אחרת."'
+  - ההצעה שלך היא לא רק הצעה. זה מבחן רצינות.
+  - הציעה מיד תאריך אחר? יש עניין.
+  - סירבה ולא הציעה כלום? אל תדבר איתה עד שהיא מדברת איתך.
+  - אל תאפשר לה לשחק בך כמו יויו.
+  music: vaitsez-dark-dark-trap-beat-595789.mp3
+  per_line: 1.0
+  hold: 11.0
+  stories: null
+  style: card
+  video: null
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: הצעה לתאריך אחר
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

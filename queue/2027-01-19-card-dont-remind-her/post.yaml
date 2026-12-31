@@ -1,0 +1,41 @@
+id: 2027-01-19-card-dont-remind-her
+publish_at: 2027-01-19 10:00
+approved: false
+mode: reel
+caption: |-
+  קבעת איתה? קבעת. אל תוודא שהיא באה.
+
+  זה מפורט בספר.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
+reel:
+  lines:
+  - קבעת איתה? קבעת. אל תוודא שהיא באה.
+  - אין לך צורך לשמור על "האש דולקת", ולא "לתזכר" אותה שחלילה לא תשכח.
+  - 'היא תחשוב: "הוא נלהב לדבר איתי הרבה לפני הדייט. הוא בטח מקבל הרבה גוסטינג."'
+  - 'ביום הדייט, הודעה אחת: "אוסף אותך ב 22:15." זהו.'
+  music: alex-morgan-dark-trap-lazy-beat-instrumental-587390.mp3
+  per_line: 1.0
+  hold: 11.0
+  stories: null
+  style: card
+  video: null
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: הימים של לפני הדייט
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

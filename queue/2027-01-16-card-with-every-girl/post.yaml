@@ -1,0 +1,40 @@
+id: 2027-01-16-card-with-every-girl
+publish_at: 2027-01-16 10:00
+approved: false
+mode: reel
+caption: |-
+  "אתה מתחיל ככה עם כל בחורה?"
+
+  איזה משפט פה תפס אותך? תכתוב בתגובות.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
+reel:
+  lines:
+  - '"אתה מתחיל ככה עם כל בחורה?"'
+  - גבר חסר ביטחון יתנצל ויתחיל להסביר את עצמו.
+  - 'מה שאתה צריך לענות: "לא, רק אם היא בלונדינית, ממושקפת, גרה בחולון, רוקדת ג''אז ושואלת ''אתה מתחיל ככה עם כל בחורה?''"'
+  music: mondamusic-dark-trap-491674.mp3
+  per_line: 1.0
+  hold: 10.0
+  stories: null
+  style: card
+  video: null
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: אתה מתחיל ככה עם כל בחורה
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

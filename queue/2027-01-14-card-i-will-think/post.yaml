@@ -1,0 +1,41 @@
+id: 2027-01-14-card-i-will-think
+publish_at: 2027-01-14 10:00
+approved: false
+mode: reel
+caption: |-
+  היא עונה לך "אני אחשוב על זה"? זה מבחן.
+
+  שמור את הפוסט. תחזור אליו כשתצטרך.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
+reel:
+  lines:
+  - היא עונה לך "אני אחשוב על זה"? זה מבחן.
+  - גבר בעל ערך גבוה לא מתחנן ושואל "מתי את פנויה?" כדי לזכות בזמן של הפרינססה.
+  - הוא מושך את ההצעה, אומר לה לחזור אליו כשתתפנה, וממשיך בחיים שלו.
+  - מבלי לשבת כמו בכלא ליד לוח שנה ולסמן ימים בהמתנה.
+  music: kulakovka-dark-trap-304356.mp3
+  per_line: 1.0
+  hold: 11.0
+  stories: null
+  style: card
+  video: null
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: אני אחשוב על זה
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

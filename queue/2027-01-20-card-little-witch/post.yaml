@@ -1,0 +1,42 @@
+id: 2027-01-20-card-little-witch
+publish_at: 2027-01-20 10:00
+approved: false
+mode: reel
+caption: |-
+  העלבות פלרטטניות לשלוח לה:
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
+reel:
+  lines:
+  - 'העלבות פלרטטניות לשלוח לה:'
+  - '"את מראשון? אוי, רק צרות אתן מביאות."'
+  - '"יש לך פרופיל משעמם. עשיתי לייק רק בגלל הכלבה."'
+  - '"אני אוהב את הסטייל של השיער שלך, את נראית כמו מכשפה קטנה."'
+  - '"אני חתיך מדי בשבילך."'
+  music: vaitsez-dark-dark-beat-620108.mp3
+  per_line: 1.0
+  hold: 10.0
+  stories: null
+  style: card
+  video: null
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: שלילים
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

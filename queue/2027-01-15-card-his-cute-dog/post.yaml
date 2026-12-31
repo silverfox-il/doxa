@@ -1,0 +1,42 @@
+id: 2027-01-15-card-his-cute-dog
+publish_at: 2027-01-15 10:00
+approved: false
+mode: reel
+caption: |-
+  "אז רוצה לבוא אליי הביתה?" זה בוטה מדי, זה ברור מדי.
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
+reel:
+  lines:
+  - '"אז רוצה לבוא אליי הביתה?" זה בוטה מדי, זה ברור מדי.'
+  - היא לא רוצה להגיד לחברות שלה "הוא שאל אם אני רוצה, אז אמרתי כן".
+  - 'תן לה תירוץ: "הלכתי לבית שלו לראות את הכלב החמוד שלו, ודבר אחד הוביל למשנהו."'
+  - '"זה פשוט קרה."'
+  - והיא שומרת לעצמה את הזכות לשנות את דעתה בכל רגע.
+  music: apalonbeats-dark-trap-540578.mp3
+  per_line: 1.0
+  hold: 11.0
+  stories: null
+  style: card
+  video: null
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: תירוץ מקובל חברתית
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
