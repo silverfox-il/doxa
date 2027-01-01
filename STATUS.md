@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2027-01-01-cut-her-off` at 2027-01-01 20:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -58,7 +58,7 @@
 | 2027-01-02 | `2027-01-02-got-comfortable` | ✅ | rendered | — | — |
 | 2027-01-02 | `2027-01-02-card-the-taxi` | ✅ | rendered | — | — |
 | 2027-01-01 | `2027-01-01-cut-her-off` | ✅ | rendered | — | — |
-| 2027-01-01 | `2027-01-01-wedding-rush` | ✅ | publishing | — | — |
+| 2027-01-01 | `2027-01-01-wedding-rush` | ✅ | published | [link](https://www.instagram.com/p/Dhp5riUm_ag/) | — |
 | 2027-01-01 | `2027-01-01-card-buyer-not-seller` | ✅ | published | [link](https://www.instagram.com/reel/DhpXV-QzaCh/) | — |
 | 2026-12-31 | `2026-12-31-come-here` | ✅ | published | [link](https://www.instagram.com/reel/Dhn3LtjA-pM/) | — |
 | 2026-12-31 | `2026-12-31-when-you-are-away` | ✅ | published | [link](https://www.instagram.com/p/DhnYWGokUrZ/) | — |

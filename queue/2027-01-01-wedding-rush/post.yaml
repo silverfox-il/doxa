@@ -74,10 +74,10 @@ pillar: status
 approved_hash: sha256:4d866ac1bf4d3e71e2c386d4e8b1210d5f6d43e16cc98002f956e6995a9d561d
 approved_by: owner
 approved_at: '2026-12-28T18:02:48+02:00'
-status: publishing
-ig_media_id: null
-permalink: null
-published_at: null
+status: published
+ig_media_id: '18120470630137997'
+permalink: https://www.instagram.com/p/Dhp5riUm_ag/
+published_at: 2027-01-01T13:23:56+0000
 error: null
 story_id: null
 story_error: null
