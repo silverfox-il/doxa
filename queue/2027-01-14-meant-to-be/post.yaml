@@ -1,0 +1,41 @@
+id: 2027-01-14-meant-to-be
+publish_at: 2027-01-14 20:00
+approved: false
+mode: reel
+caption: |-
+  "אם נועדתם, אז נועדתם." זה בולשיט מוחלט.
+
+  שמור את הפוסט. תחזור אליו כשתצטרך.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
+reel:
+  lines:
+  - '"אם נועדתם, אז נועדתם." זה בולשיט מוחלט.'
+  - סרטי דיסני הכניסו לך לראש שדברים צריכים לקרות מעצמם.
+  - אתה לא יכול ללכת בחיים כמו עלה נידף ברוח ולראות לאן אתה מגיע.
+  - אתה רוצה שדברים יקרו? תתכנן שהם יקרו.
+  music: the_mountain-hip-hop-soul-317779.mp3
+  per_line: 0.8
+  hold: 9.0
+  stories: null
+  style: null
+  video: runner-beach.mp4
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: נועדתם אז נועדתם
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

@@ -1,0 +1,41 @@
+id: 2027-01-17-how-tall
+publish_at: 2027-01-17 20:00
+approved: false
+mode: reel
+caption: |-
+  היא שואלת מה הגובה שלך.
+
+  מסכים או לא? תכתוב בתגובות.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
+reel:
+  lines:
+  - היא שואלת מה הגובה שלך.
+  - 'הרבה גברים נבהלים: "כמה את שוקלת?" "למה את כזאת שטחית?"'
+  - 'מה שאתה עונה: "175 ס"מ. הכל הלך למטה."'
+  - 'תרגום: יש לי ענק, ואת תפסידי אם תפסלי אותי על זה.'
+  music: keyframe_audio-seductive-chill-hip-hop-instrumental-hear-me-134134.mp3
+  per_line: 0.8
+  hold: 9.0
+  stories: null
+  style: null
+  video: man50-suit-interview.mp4
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: מבחן הגובה
+format: null
+pillar: status
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

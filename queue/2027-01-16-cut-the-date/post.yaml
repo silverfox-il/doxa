@@ -1,0 +1,41 @@
+id: 2027-01-16-cut-the-date
+publish_at: 2027-01-16 20:00
+approved: false
+mode: reel
+caption: |-
+  היא מתעסקת בטלפון באמצע הדייט.
+
+  שמור את הפוסט. תחזור אליו כשתצטרך.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
+reel:
+  lines:
+  - היא מתעסקת בטלפון באמצע הדייט.
+  - מתלוננת על המקום. לא שואלת עליך כלום.
+  - הטמפרטורה שלה נמוכה כמו בקוטב הצפוני.
+  - אל תהסס לחתוך את הדייט.
+  music: nveravetyanmusic-rnb-hip-hop-149310.mp3
+  per_line: 0.8
+  hold: 9.0
+  stories: null
+  style: null
+  video: man45-suit-street.mp4
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: סממני חוסר עניין בדייט
+format: null
+pillar: dating
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null

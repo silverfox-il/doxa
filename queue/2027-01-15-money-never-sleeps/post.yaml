@@ -1,0 +1,41 @@
+id: 2027-01-15-money-never-sleeps
+publish_at: 2027-01-15 20:00
+approved: false
+mode: reel
+caption: |-
+  בחיים אל תגיד לה "לילה טוב, אני הולך לישון". זה מאוד לא גברי.
+
+  שלח את זה לחבר שחוזר עכשיו למשחק.
+  .
+  #גרושים #דייטינג #גבריות #datingafterdivorce #divorcedmen
+slides: []
+reel:
+  lines:
+  - בחיים אל תגיד לה "לילה טוב, אני הולך לישון". זה מאוד לא גברי.
+  - '"אני תמיד עובד. הכסף לא ישן."'
+  - '"עבודה? בשעות האלה? מה לעזאזל אתה עושה?"'
+  - '"אני אענה לך על זה כשניפגש."'
+  music: soulprodmusic-smoke-143172.mp3
+  per_line: 0.8
+  hold: 9.0
+  stories: null
+  style: null
+  video: man-noir-whiskey.mp4
+  prebuilt: null
+  share_story: null
+source:
+  file: old_clean/02_dating.md
+  section: לילה טוב אני הולך לישון
+format: null
+pillar: second-round
+approved_hash: null
+approved_by: null
+approved_at: null
+status: queued
+ig_media_id: null
+permalink: null
+published_at: null
+error: null
+story_id: null
+story_error: null
+urgent: null
