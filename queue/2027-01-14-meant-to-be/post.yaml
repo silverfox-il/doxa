@@ -1,6 +1,6 @@
 id: 2027-01-14-meant-to-be
 publish_at: 2027-01-14 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "אם נועדתם, אז נועדתם." זה בולשיט מוחלט.
@@ -28,9 +28,9 @@ source:
   section: נועדתם אז נועדתם
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:a82c6745c29df547d8d802412287efecbd2ecbac371c5e589d7fa5e1bdb2f83c
+approved_by: owner
+approved_at: '2027-01-01T20:51:54+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

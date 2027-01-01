@@ -1,6 +1,6 @@
 id: 2027-01-13-card-her-movement
 publish_at: 2027-01-13 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   עוד דרך להביע דומיננטיות בSקס: לשלוט בתנועות שלה.
@@ -29,9 +29,9 @@ source:
   section: שליטה בתנועות
 format: null
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:9f49146513f1bb8f8cce155f55e025d315ca9f5984fed73fd967e5c54d3c5991
+approved_by: owner
+approved_at: '2027-01-01T20:51:50+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

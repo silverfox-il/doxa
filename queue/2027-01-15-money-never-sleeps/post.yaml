@@ -1,6 +1,6 @@
 id: 2027-01-15-money-never-sleeps
 publish_at: 2027-01-15 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   בחיים אל תגיד לה "לילה טוב, אני הולך לישון". זה מאוד לא גברי.
@@ -28,9 +28,9 @@ source:
   section: לילה טוב אני הולך לישון
 format: null
 pillar: second-round
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:74cf1060bac023ab9d6b918877002cf4e4c5d0cbe47e4a6159d50db06a0c193d
+approved_by: owner
+approved_at: '2027-01-01T20:51:57+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

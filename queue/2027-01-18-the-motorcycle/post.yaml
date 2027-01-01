@@ -1,6 +1,6 @@
 id: 2027-01-18-the-motorcycle
 publish_at: 2027-01-18 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   על אופנוע במלוא המהירות אין לך זמן לחשוב מה חושבים עליך.
@@ -28,9 +28,9 @@ source:
   section: נוכחות על אופנוע
 format: null
 pillar: body
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:bf18d32a9b5254492a0f4cfafd5b7e54bfd17e0bd0b0413ceb8edf2dcd6284a3
+approved_by: owner
+approved_at: '2027-01-01T20:52:07+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

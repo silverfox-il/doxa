@@ -1,6 +1,6 @@
 id: 2027-01-21-card-shit-test
 publish_at: 2027-01-21 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא אוהבת כסף ומסעדות? תעשה לה שיט טסט.
@@ -26,9 +26,9 @@ reel:
 source: null
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:5f5ae861bd83b68b111002e77d36f784bb6087b640de24f008f78b280fa6f426
+approved_by: owner
+approved_at: '2027-01-01T20:52:15+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

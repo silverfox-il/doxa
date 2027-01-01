@@ -1,6 +1,6 @@
 id: 2027-01-20-not-in-her-pocket
 publish_at: 2027-01-20 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אחרי הדייט הראשון, אתה מדבר איתה אחרי 3 או 4 ימים.
@@ -27,9 +27,9 @@ source:
   section: אחרי הדייט הראשון
 format: null
 pillar: status
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:2222f2dc6c24c92d4465cf5ccefcb2131315ae44d0a2554397a84055575b65b5
+approved_by: owner
+approved_at: '2027-01-01T20:52:14+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

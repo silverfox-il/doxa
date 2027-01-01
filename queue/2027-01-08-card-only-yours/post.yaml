@@ -1,6 +1,6 @@
 id: 2027-01-08-card-only-yours
 publish_at: 2027-01-08 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   עמוק בפנים, בחורה שקשורה לך רגשית רוצה להיות "שלך" בלבד.
@@ -28,9 +28,9 @@ source:
   section: שייכות
 format: null
 pillar: mind
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:c10d523b2298164796dbfe85650925cd853de5b74e4542b18e313bef623eba57
+approved_by: owner
+approved_at: '2027-01-01T20:51:33+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

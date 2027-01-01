@@ -1,6 +1,6 @@
 id: 2027-01-07-card-annoyed
 publish_at: 2027-01-07 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   הבחורה מעצבנת וקצת כלבה?
@@ -29,9 +29,9 @@ source:
   section: מתוך עצבים
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:8737211781412033bbf70cc0d3dcfdb6919ccbd2f90e62b91a5d9ee5f49103a7
+approved_by: owner
+approved_at: '2027-01-01T20:51:30+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

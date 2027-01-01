@@ -1,6 +1,6 @@
 id: 2027-01-19-whatsapp
 publish_at: 2027-01-19 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   "אפשר את המספר שלך בבקשה?" "הייתי שמח לקבל את המספר שלך."
@@ -28,9 +28,9 @@ source:
   section: לבקש את המספר
 format: null
 pillar: second-round
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:4250a8bf1a42db95f563a586f8d73a0f5641e1b05740102ea8234f52913e7f08
+approved_by: owner
+approved_at: '2027-01-01T20:52:11+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

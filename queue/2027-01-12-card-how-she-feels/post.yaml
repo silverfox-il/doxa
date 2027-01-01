@@ -1,6 +1,6 @@
 id: 2027-01-12-card-how-she-feels
 publish_at: 2027-01-12 10:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   אם הבחורה חוותה Sקס מצוין איתך, היא תתחיל לפתח רגשות עוצמתיים כלפיך.
@@ -29,9 +29,9 @@ source:
   section: רגשות אחרי המיטה
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:28a824aa013838d52609ccf7cab75267d6379850fa7677bab4de1f983575fe27
+approved_by: owner
+approved_at: '2027-01-01T20:51:46+02:00'
 status: rendered
 ig_media_id: null
 permalink: null

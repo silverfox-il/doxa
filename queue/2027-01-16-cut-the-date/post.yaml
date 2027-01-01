@@ -1,6 +1,6 @@
 id: 2027-01-16-cut-the-date
 publish_at: 2027-01-16 20:00
-approved: false
+approved: true
 mode: reel
 caption: |-
   היא מתעסקת בטלפון באמצע הדייט.
@@ -28,9 +28,9 @@ source:
   section: סממני חוסר עניין בדייט
 format: null
 pillar: dating
-approved_hash: null
-approved_by: null
-approved_at: null
+approved_hash: sha256:b3950b32d73f14e110acc8c088af764c979c4f2a29a13925c9edf7c071c8a161
+approved_by: owner
+approved_at: '2027-01-01T20:52:00+02:00'
 status: rendered
 ig_media_id: null
 permalink: null
