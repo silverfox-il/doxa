@@ -3,7 +3,7 @@
 
 - **Next scheduled:** `2027-01-02-got-comfortable` at 2027-01-02 15:00 (Asia/Jerusalem)
 - **Token expiry:** unknown
-- **Today's quota:** 3/50 in the last 24h
+- **Today's quota:** unknown
 
 | date | id | approved | status | permalink | error |
 |------|----|----------|--------|-----------|-------|
@@ -64,7 +64,7 @@
 | 2027-01-03 | `2027-01-03-card-i-have-a-boyfriend` | ✅ | rendered | — | — |
 | 2027-01-02 | `2027-01-02-the-teacher` | ✅ | rendered | — | — |
 | 2027-01-02 | `2027-01-02-got-comfortable` | ✅ | rendered | — | — |
-| 2027-01-02 | `2027-01-02-card-the-taxi` | ✅ | publishing | — | — |
+| 2027-01-02 | `2027-01-02-card-the-taxi` | ✅ | published | [link](https://www.instagram.com/reel/Dhr8H0ivsRY/) | — |
 | 2027-01-01 | `2027-01-01-cut-her-off` | ✅ | published | [link](https://www.instagram.com/reel/Dhqag0Lhbqf/) | — |
 | 2027-01-01 | `2027-01-01-wedding-rush` | ✅ | published | [link](https://www.instagram.com/p/Dhp5riUm_ag/) | — |
 | 2027-01-01 | `2027-01-01-card-buyer-not-seller` | ✅ | published | [link](https://www.instagram.com/reel/DhpXV-QzaCh/) | — |
